@@ -6592,6 +6592,487 @@
           "Is there appetite to use analytics or AI tooling for sampling, workpaper preparation or findings tracking, and who owns that?"
         ]
       }
+    },
+    {
+      "id": "pleo-fc-framework-innovations-manager",
+      "title": "Financial Crimes Framework & Innovations Manager",
+      "company": "Pleo",
+      "location": "London / Lisbon / Copenhagen / Madrid (hybrid hubs; manages a fully remote team; Pleo offers hybrid and fully remote options)",
+      "url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
+      "description": "Leads Pleo's fully remote 1LoD KYC Framework & Controls team (5 specialists) owning the KYC, AML/CFT and sanctions framework across UK and EU/EEA, reporting to the MLRO, with a mandate to cut manual effort via AI and automation, a screening-vendor migration and AMLR readiness. Listed hubs are London/Lisbon/Copenhagen/Madrid; the team is fully remote but confirm EU-wide remote eligibility with the recruiter.",
+      "tags": [
+        "compliance-leadership",
+        "ai-automation",
+        "lead-plus",
+        "startup"
+      ],
+      "placement": "remote-europe",
+      "fit": 3,
+      "datePosted": "2026-11-27",
+      "verified": true,
+      "coverLetterDraft": "Dear Pleo Hiring Team,\n\nYour Financial Crimes Framework & Innovations Manager role asks for someone who owns the KYC/AML framework, leads specialists and removes manual effort with AI. That is the combination I am working in now.\n\nAs Compliance Operations Manager at Pliant, a Berlin card-issuing fintech, I lead end-to-end corporate KYC due diligence and sit on an internal AI team automating compliance workflows. Before that, at Moonfare, I co-led the ongoing due-diligence review project and shaped automation improvements with product and engineering. At J.P. Morgan I performed due diligence across Corporate, FI and listed-company risk tiers; at PwC I built AML risk ratings and trained colleagues on AML/KYC standards.\n\nI understand what a screening migration and AMLR preparation mean in practice: alert-volume baselining, tuning, parallel runs and evidencing the change to auditors. I would bring a measurable efficiency mindset to the Pleo Challenge, plus fluent English, native Polish and B1+ German for EU coverage.\n\nI would welcome the chance to discuss how I could lead the team.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you plan and de-risk the screening-vendor migration so go-live in Q1 doesn't create a backlog or a control gap?",
+          "What are the most material changes AMLR (applying July 2027) brings for a 1LoD KYC framework at an EMI operating across UK and EEA?",
+          "Describe an AI or automation improvement you delivered in a compliance workflow. How did you measure the efficiency gain and get 2LoD comfortable with it?",
+          "How do you lead and stay close to quality in a fully remote team of specialists?",
+          "Tell us about a time you had to push back on the business or product on a KYC requirement.",
+          "Where would you look first for manual effort to remove in Pleo's KYC lifecycle?"
+        ],
+        "toAsk": [
+          "Which parts of the KYC lifecycle are still most manual today, and what AI tooling is already approved for use?",
+          "How is ownership split between this team, FinCrime Operations and the MLRO's 2LoD function on framework changes?",
+          "Is the role open to someone based in Berlin working fully remote?"
+        ]
+      }
+    },
+    {
+      "id": "pleo-senior-tm-framework-specialist",
+      "title": "Senior Transaction Monitoring Framework Specialist",
+      "company": "Pleo",
+      "location": "Berlin (hybrid); also Madrid, Lisbon, Copenhagen",
+      "url": "https://jobs.ashbyhq.com/pleo/d7516e92-0f65-4c11-9644-1ee2f34dc80f",
+      "description": "First-line (1LoD) senior specialist in Pleo's Financial Crime Framework & Innovation team, responsible for the transaction monitoring and fraud framework, with a strong push to bring AI into detection and investigation.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "startup"
+      ],
+      "placement": "berlin-based",
+      "fit": 3,
+      "datePosted": "2026-09-04",
+      "verified": true,
+      "coverLetterDraft": "Dear Pleo Hiring Team,\n\nYour Senior Transaction Monitoring Framework Specialist role is about turning a TM and fraud framework into something smarter: AI-assisted triage, rule optimisation and measurable automation. That matches what I am doing now.\n\nAt Pliant, a Berlin card-issuing fintech, I am Compliance Operations Manager, leading end-to-end KYC due diligence and working on an internal AI team that automates compliance workflows. At Moonfare I co-led the ongoing due-diligence review and helped design automation with cross-functional stakeholders. At PwC I built AML risk ratings for individuals and legal entities and delivered AML/KYC training; at J.P. Morgan I worked across multiple client risk tiers.\n\nMy background in mathematics and data analysis (Advanced Excel, SQL) means I am comfortable with rule performance, false-positive analysis and threshold tuning, and I care about the governance side of AI too: explainability, testing evidence and audit readiness. I also bring a card-spend fintech perspective very close to Pleo's model.\n\nI would welcome a conversation about the role in Berlin.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether Pleo's current TM rules are effective, and which metrics would you track?",
+          "Walk us through how you would introduce AI-assisted alert triage while keeping it explainable and audit-ready.",
+          "What fraud and money-laundering typologies are most relevant to a corporate card and spend-management product?",
+          "Tell us about an automation or process change you delivered end to end with Engineering and Ops.",
+          "How do you handle model or rule drift, and when would you retire a rule?",
+          "Describe a time your analysis led to a SAR decision or a change in risk appetite."
+        ],
+        "toAsk": [
+          "What does the current TM stack look like (in-house rules vs vendor), and where is the biggest false-positive burden?",
+          "How does the Framework & Innovation team share ownership of the rule lifecycle with Engineering and Data?",
+          "What would a successful first six months in this role look like?"
+        ]
+      }
+    },
+    {
+      "id": "optiveum-kyc-implementation-consultant-warsaw",
+      "title": "Implementation Consultant - KYC instructions and procedures",
+      "company": "Optiveum (for an unnamed global bank)",
+      "location": "Warszawa, Poland (hybrid, about 75% remote)",
+      "url": "https://rocketjobs.pl/oferta-pracy/optiveum-implementation-consultant-kyc-instructions-and-procedures-warszawa-finanse-analiza",
+      "description": "KYC subject-matter consultant for a global bank. Translates new AML/CTF requirements and internal rules into end-to-end KYC process changes, procedures and guidelines for operations teams.",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 3,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear Optiveum Team,\n\nYour Implementation Consultant role asks for someone who can turn AML/CTF requirements into KYC procedures that operations teams can actually follow. I have spent eight years on both sides of that line.\n\nAt Pliant I lead end-to-end corporate KYC due diligence and write and maintain the procedures behind it, including PEP, adverse media and risk-scoring steps. At Moonfare I co-led the ongoing due-diligence review project, where unclear instructions were a root cause I had to fix. At J.P. Morgan I applied global KYC standards across Corporate, FI and listed-company risk tiers, so I know how a global bank's procedure reads to an analyst; at PwC I built AML risk ratings and trained teams on them.\n\nI am comfortable running gap analyses and change-impact assessments with Financial Crime Prevention stakeholders, and I am currently automating compliance workflows with AI, which helps keep procedures consistent with tooling. I am a native Polish speaker with fluent English, and the B2B setup suits me.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you approach a gap analysis between a new AML/CTF requirement and an existing KYC procedure?",
+          "Walk us through how you would write a procedure for customer risk scoring that analysts apply consistently.",
+          "What triggers should drive ODD review cycles, and how would you set review frequencies by risk tier?",
+          "How do you handle disagreement between Operations and Financial Crime Prevention on how a rule should be implemented?",
+          "Tell us about a procedure change you rolled out. How did you train people and check it was followed?"
+        ],
+        "toAsk": [
+          "Which regulatory changes are driving this engagement, for example EU AMLR or local transposition?",
+          "How is the bank measuring whether the new procedures are adopted correctly, through QA sampling or audit findings?",
+          "What is the expected length of the engagement and the size of the operations teams affected?"
+        ]
+      }
+    },
+    {
+      "id": "citi-cross-disciplinary-controls-lead-analyst-warsaw",
+      "title": "Cross-disciplinary Controls Lead Analyst",
+      "company": "Citi (Citi Solutions Center Poland)",
+      "location": "Warsaw, Poland (hybrid)",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Warsaw--Poland/Cross-disciplinary-Controls-Lead-Analyst_261001036-1",
+      "description": "Senior SME (C13) in the Cross-Border Activities Control Execution team. Leads the design, execution and governance of cross-border compliance controls for Wealth Management globally, owns Corrective Action Plans, and drives control automation.",
+      "tags": [
+        "qa",
+        "ai-automation",
+        "lead-plus",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 2,
+      "datePosted": "2026-11-25",
+      "verified": true,
+      "coverLetterDraft": "Dear Citi Hiring Team,\n\nYour Cross-disciplinary Controls Lead Analyst role combines compliance control design, quality assurance of corrective actions, and moving from manual monitoring to automated control execution. Those are the threads of my career.\n\nAt Pliant I lead end-to-end KYC due diligence under the four-eyes principle and work on an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project, which meant finding root causes of control failures and validating remediation rather than closing tickets. At J.P. Morgan I worked within a global bank's control framework across multiple client risk tiers; at PwC I built AML risk ratings and trained colleagues.\n\nMy mathematics and data-analysis background (Advanced Excel, SQL) supports KRI design and evidence-based testing, and I enjoy coaching junior staff on what good looks like. I am a native Polish speaker with fluent English and eight years in financial services.\n\nI would welcome the chance to discuss how I could support Wealth Management cross-border controls.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you design a control and KRI for cross-border activity in Wealth Management?",
+          "Walk us through how you would perform root-cause analysis on a failed control and validate a Corrective Action Plan before closure.",
+          "Which manual monitoring activities would you prioritise for automation, and how would you evidence the automated control works?",
+          "How do you get non-objections from ICRM and Legal on a policy or SOP change under time pressure?",
+          "Tell us about a time you coached a less experienced colleague on control quality."
+        ],
+        "toAsk": [
+          "Which cross-border controls are currently most manual, and what automation tooling is available?",
+          "How is the Manager's Control Assessment used to prioritise this team's work?",
+          "How large is the team of C11/C12 staff this role would coach?"
+        ]
+      }
+    },
+    {
+      "id": "statestreet-aml-technology-reporting-manager-R-798691",
+      "title": "Technology and Reporting Manager",
+      "company": "State Street",
+      "location": "Gdańsk or Kraków, Poland (hybrid, at least 3 days per week in the office)",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Gdansk-Poland/Technology-and-Reporting-Manager_R-798691",
+      "description": "Subject matter expert for AML and sanctions technology in State Street's Global AML Center. Runs AML technology assessments, gathers and prioritises KYC platform change requests, supports information security controls and delivers KPIs, KRIs and MI to senior stakeholders and governance forums.",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 2,
+      "datePosted": "2026-11-27",
+      "verified": true,
+      "coverLetterDraft": "Dear State Street Hiring Team,\n\nYour Technology and Reporting Manager role sits where AML operations meet technology: KYC platform change requests, MI for governance forums, and automated reporting. I work at exactly that intersection today.\n\nAt Pliant I lead end-to-end KYC due diligence and work on an internal AI team automating compliance workflows, which means turning analyst pain points into precise change requirements. At Moonfare I helped shape automation improvements with cross-functional stakeholders; at J.P. Morgan I used KYC platforms across Corporate, FI and listed-company risk tiers, so I know what users need from them. Earlier, at Thomson Reuters (Refinitiv), I maintained and optimised data files, and at State Street I prepared investment-activity reconciliations, so I already know the firm's culture.\n\nI build KPI/KRI reporting in Advanced Excel and SQL and am comfortable challenging requirements in workshops. I am a native Polish speaker with fluent English.\n\nI would welcome a conversation about supporting the Global AML Center.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you run a requirements workshop with KYC Solutions and prioritise competing change requests?",
+          "Which KPIs and KRIs would you put in front of senior AML governance forums, and why?",
+          "Tell us about a reporting process you automated. What tools did you use and what did it save?",
+          "How do you assess an AML technology change for control or information-security impact?",
+          "How would you coordinate training when a KYC platform change goes live?"
+        ],
+        "toAsk": [
+          "Which KYC and screening platforms does the Global AML Center run, and what is on the change roadmap for 2027?",
+          "How much of the current MI is still manual, and is there appetite for Power BI or other tooling?",
+          "How does this role interact with the FCC Monitoring & Testing team?"
+        ]
+      }
+    },
+    {
+      "id": "hsbc-avp-fc-detection-forward-deployment-engineer-krakow",
+      "title": "AVP, FC Detection and DE (Forward Deployment Engineer)",
+      "company": "HSBC Service Delivery (Polska)",
+      "location": "Kraków (Kapelanka 42A), Poland (hybrid)",
+      "url": "https://rocketjobs.pl/oferta-pracy/hsbc-service-delivery-avp-fc-detection-and-de-forward-deployment-engineer--krakow-bi-data",
+      "description": "AVP in HSBC's Financial Crime Detection area who takes AI use cases for financial-crime investigations from prototype through testing to controlled production release, working with business users, control teams and technology.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 2,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear HSBC Hiring Team,\n\nYour Forward Deployment Engineer role takes AI use cases for financial-crime investigations from prototype to controlled production, working closely with investigators and control teams. I would bring the investigator's side of that partnership, plus hands-on automation experience.\n\nAt Pliant I lead end-to-end corporate KYC due diligence and sit on an internal AI team automating compliance workflows: defining use cases, testing outputs against real cases and getting them adopted by analysts. At Moonfare I helped design automation with cross-functional stakeholders; at J.P. Morgan and PwC I performed due diligence, AML risk ratings and EDD, so I know what a good investigation output looks like and where AI tools fail.\n\nMy mathematics degree and data-analysis background (Advanced Excel, SQL) support evaluation design and quality measures. I am open about building further depth in Python and LLM engineering, and I learn fast. I am a native Polish speaker with fluent English.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you evaluate an LLM tool that summarises adverse media or drafts investigation narratives?",
+          "Walk us through moving an AI prototype into controlled production in a regulated bank. Which controls and sign-offs are needed?",
+          "Explain RAG and when you would use it in a financial-crime context.",
+          "What quality, risk and performance measures would you report for an investigation AI use case?",
+          "Tell us about a time you translated investigators' needs into a technical requirement.",
+          "How comfortable are you writing Python and working with APIs day to day?"
+        ],
+        "toAsk": [
+          "Which financial-crime investigation use cases are in the current pipeline, and which are closest to production?",
+          "How are model-risk and AI-governance reviews handled for these tools?",
+          "What split of time do you expect between engineering and working alongside investigators?"
+        ]
+      }
+    },
+    {
+      "id": "lemonmarkets-ai-automation-lead",
+      "title": "AI & Automation Lead (f/m/x)",
+      "company": "lemon.markets",
+      "location": "Berlin (hybrid; anywhere in Germany, leadership on-site 7+ days/month)",
+      "url": "https://jobs.ashbyhq.com/lemon-markets/a6286c22-f4f4-447a-9b17-00db69fa825e",
+      "description": "Builds and leads the first dedicated AI function at Berlin brokerage-infrastructure fintech lemon.markets, scaling governed AI use cases across Compliance, Operations, Finance and other teams within a regulated financial company.",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "startup"
+      ],
+      "placement": "berlin-based",
+      "fit": 2,
+      "datePosted": "2026-11-04",
+      "verified": true,
+      "coverLetterDraft": "Dear lemon.markets Team,\n\nYour AI & Automation Lead role is about scaling governed AI use cases across Compliance, Operations and Finance in a regulated firm. I would bring a compliance practitioner's view of what makes AI adoption stick outside Engineering.\n\nAt Pliant, a Berlin fintech, I am Compliance Operations Manager and part of an internal AI team automating compliance workflows: identifying use cases, testing outputs against real KYC cases, and earning sign-off from Compliance and Risk. At Moonfare I co-led the ongoing due-diligence review and shaped automation with product and engineering. Earlier roles at J.P. Morgan, PwC and Thomson Reuters gave me depth in KYC/AML and data quality.\n\nI understand the controls that need to surround AI in a brokerage: EU AI Act risk classification, evaluation evidence, access controls and independent review. I would complement your AI engineers by making sure use cases solve real first-line problems and are measured honestly. I speak English fluently and German at B1, progressing to B2.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you decide which AI use cases in the inventory to scale and which to stop?",
+          "What measurement framework would you use to show business value from AI in Compliance and Operations?",
+          "How do you align AI use with EU AI Act requirements and independent review by Risk and Compliance?",
+          "Tell us about an AI or automation solution you took to production and drove adoption of outside Engineering.",
+          "How would you lead AI engineers and data scientists if your own background is more on the business side?",
+          "What are the main security risks of retrieval-based assistants, and how would you control them?"
+        ],
+        "toAsk": [
+          "What does the current governed AI platform include, and which use cases are already live?",
+          "How large is the AI team today, and what hires are planned for 2027?",
+          "Where does the company see the biggest first-line efficiency opportunity in Compliance?"
+        ]
+      }
+    },
+    {
+      "id": "okx-head-of-marketing-compliance-emea",
+      "title": "Head of Marketing Compliance",
+      "company": "OKX",
+      "location": "Remote - EMEA",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8014747003",
+      "description": "Senior compliance lead in OKX's Product Compliance team (remote EMEA): compliance reviews of new products, features, market expansions and financial promotions, with risk assessments covering licensing, AML/CFT, sanctions, KYC and consumer protection. Requires 8+ years and hands-on use of AI-enabled tools; heading says Head of Marketing Compliance but body describes a Senior Compliance Manager.",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "placement": "remote-europe",
+      "fit": 2,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear OKX Hiring Team,\n\nYour Product Compliance role asks for someone who can assess new products and promotions across AML/CFT, sanctions and KYC risk, separate hard blockers from controllable risks, and use AI tools to do it efficiently. That fits my eight years in compliance.\n\nAt Pliant, a Berlin fintech, I am Compliance Operations Manager, leading end-to-end KYC due diligence, escalating regulatory issues and working on an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review and advised product and engineering on automation. At J.P. Morgan I worked across Corporate, FI and listed-company risk tiers; at PwC I built AML risk ratings and trained colleagues.\n\nI write clear, documented recommendations with escalation routes and audit trails, and I am comfortable advising fast-moving teams without slowing them down. My financial promotions experience is lighter than my AML depth, but I learn regulatory regimes quickly. I am fluent in English, native in Polish and B1+ in German.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you structure a compliance risk assessment for launching a new crypto product in an EU market under MiCA?",
+          "How do you distinguish a hard legal blocker from a risk that can be mitigated with controls?",
+          "Which AI-enabled tools have you used in risk assessments, and how did you validate their outputs?",
+          "Walk us through reviewing a financial promotion for a crypto product. What are the red flags?",
+          "Tell us about a time you had to tell a product team 'no' or 'not yet'. How did you handle it?"
+        ],
+        "toAsk": [
+          "How is the Product Compliance team split between marketing promotions and product launches?",
+          "Which AI tools does the team already use for risk assessments?",
+          "Which EMEA markets are the priority for launches in 2027?"
+        ]
+      }
+    },
+    {
+      "id": "aon-dach-compliance-manager-krakow",
+      "title": "DACH Compliance Manager (Central Team)",
+      "company": "Aon",
+      "location": "Kraków, Poland (hybrid)",
+      "url": "https://rocketjobs.pl/oferta-pracy/aon-dach-compliance-manager-central-team--krakow-prawo-specjalisci",
+      "description": "Compliance manager in Aon's central team in Kraków. Advises business teams on regulatory compliance in Germany, Austria and Switzerland, monitors regulatory change, and supports regulatory reporting, reviews and governance.",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 2,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear Aon Hiring Team,\n\nYour DACH Compliance Manager role in the Kraków central team combines regulatory advisory work for Germany, Austria and Switzerland with registers, reporting and stronger controls. I can offer both the compliance depth and the German-market context.\n\nI have eight years in KYC/AML and compliance operations. At Pliant in Berlin I lead end-to-end KYC due diligence and escalate regulatory issues; at Moonfare, also in Berlin, I co-led the ongoing due-diligence review and worked closely with German stakeholders. At J.P. Morgan and PwC I applied global compliance standards and delivered AML/KYC training.\n\nI am used to preparing clear reporting for senior management, keeping registers audit-ready, and using automation to make compliance monitoring less manual. My German is B1 and progressing towards B2, my English is fluent and Polish is my native language, so I would be comfortable based in Kraków while serving DACH businesses. Insurance regulation would be new to me, and I would close that gap quickly.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you keep track of regulatory change across Germany, Austria and Switzerland and turn it into actions for the business?",
+          "What do you know about insurance distribution regulation (IDD) and BaFin/FMA/FINMA expectations for brokers?",
+          "How would you structure a compliance report for a board or committee?",
+          "Tell us about a time you strengthened a control or training programme after an issue.",
+          "Can you handle a business conversation in German? How would you build up your German further?"
+        ],
+        "toAsk": [
+          "Which DACH regulatory topics take up most of the central team's time today?",
+          "How does the Kraków central team work with local compliance officers in Germany, Austria and Switzerland?",
+          "Are there plans to automate registers or regulatory-change monitoring?"
+        ]
+      }
+    },
+    {
+      "id": "aon-emea-central-compliance-senior-analyst-krakow",
+      "title": "EMEA Central Compliance Senior Analyst",
+      "company": "Aon",
+      "location": "Kraków, Poland (hybrid)",
+      "url": "https://rocketjobs.pl/oferta-pracy/aon-emea-central-compliance-senior-analyst-krakow-prawo-specjalisci",
+      "description": "Senior analyst in Aon's EMEA central compliance team. Supports compliance policies and frameworks, advises business partners, monitors regulatory developments, and prepares material for senior management and boards.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 1,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear Aon Hiring Team,\n\nYour EMEA Central Compliance Senior Analyst role supports compliance frameworks, regulatory monitoring and board reporting across the region. I would bring eight years of financial-services compliance experience and a habit of making processes more efficient.\n\nAt Pliant I lead end-to-end KYC due diligence and work on an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project with cross-functional stakeholders. At J.P. Morgan I worked across multiple client risk tiers, and at PwC I built AML risk ratings, trained colleagues and completed a six-month client assignment in the Netherlands, which taught me to work across EMEA cultures.\n\nI am comfortable maintaining compliance registers, preparing concise material for senior management and partnering with Risk and Operations. My data background (Advanced Excel, SQL) helps keep reporting accurate. I am a native Polish speaker, fluent in English and B1+ in German.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you monitor regulatory developments across several EMEA jurisdictions?",
+          "Walk us through how you would maintain a compliance register so it stays audit-ready.",
+          "How would you advise a business partner who wants to move faster than a policy allows?",
+          "Tell us about a report you prepared for senior management. How did you make it concise?",
+          "Which parts of compliance monitoring would you automate first?"
+        ],
+        "toAsk": [
+          "Which EMEA regulatory themes are the central team focused on for 2027?",
+          "How is the team split between policy work and business advisory?",
+          "What progression path exists from Senior Analyst to Manager in the central team?"
+        ]
+      }
+    },
+    {
+      "id": "velobank-ekspert-compliance-warszawa",
+      "title": "Ekspertka / Ekspert ds. Compliance",
+      "company": "VeloBank S.A.",
+      "location": "Warszawa (Rondo Ignacego Daszyńskiego 2C), Poland (hybrid)",
+      "url": "https://rocketjobs.pl/oferta-pracy/velobank-s-a--ekspertka-ekspert-ds-compliance-warszawa-bankowosc-analiza-ryzyko",
+      "description": "Compliance expert at a Polish retail bank. Identifies, assesses and reports compliance risk, supports units in resolving compliance breaches, reviews business initiatives, and represents Compliance at management meetings.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 1,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear VeloBank Hiring Team,\n\nYour Compliance Expert role covers identifying, assessing and reporting compliance risk, reviewing business initiatives and representing Compliance at management meetings. I would bring eight years of compliance experience in banks and fintechs.\n\nAt Pliant I lead end-to-end KYC due diligence and escalate regulatory issues, and I am part of an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project. At J.P. Morgan I applied global bank compliance standards across multiple risk tiers, and at PwC I built AML risk ratings and delivered internal training.\n\nI am comfortable assessing new initiatives for compliance risk, following up on audit and supervisory recommendations and delivering training. My strongest area is AML/KYC; Polish consumer-protection regulation is an area I would deepen quickly. I am a native Polish speaker with fluent English and a Master's in Finance and Accounting.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess a new retail banking product for compliance risk before launch?",
+          "Which Polish consumer-protection regulations are most relevant to a retail bank, and how do they interact with KNF expectations?",
+          "How do you follow up on audit or KNF recommendations so they are actually closed?",
+          "Tell us about a compliance breach you helped resolve. What did you change afterwards?",
+          "How would you present a compliance risk to management who disagree with your assessment?"
+        ],
+        "toAsk": [
+          "What are the main compliance risk areas for the bank in 2027?",
+          "How does the Compliance team divide work between advisory, monitoring and AML?",
+          "Is there appetite to automate regulatory-change monitoring or compliance reporting?"
+        ]
+      }
+    },
+    {
+      "id": "pekao-conext-ekspert-compliance-warszawa",
+      "title": "Ekspert ds. Compliance (z możliwością rozwoju w obszarze Corporate Governance)",
+      "company": "Pekao CoNext (Bank Pekao group)",
+      "location": "Warszawa (Żubra 1), Poland (hybrid)",
+      "url": "https://rocketjobs.pl/oferta-pracy/pekao-conext-ekspert-ds-compliance-z-mozliwoscia-rozwoju-w-obszarze-corporate-governance--warszawa-bankowosc-analiza-ryzyko",
+      "description": "Compliance expert at Pekao CoNext. Identifies and monitors compliance risk, turns regulation into practice, supports internal control and internal regulations, and gradually takes on corporate-governance work supporting the Management and Supervisory Boards.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 1,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear Pekao CoNext Hiring Team,\n\nYour Compliance Expert role combines compliance-risk monitoring, turning regulation into practice and supporting audits, with a path into corporate governance. I would bring eight years of compliance experience across banks and fintechs.\n\nAt Pliant I lead end-to-end KYC due diligence and escalate regulatory issues, and I work on an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project, coordinating with cross-functional stakeholders. At J.P. Morgan I worked within a global bank's control framework, and at PwC I built AML risk ratings and trained colleagues.\n\nI am comfortable translating regulatory requirements into internal procedures, coordinating audit requests and preparing clear material for senior management. Corporate governance and the Commercial Companies Code would be a development area I am keen on. I am a native Polish speaker with fluent English and a Master's in Finance and Accounting.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you identify and monitor compliance risk in a shared-services company within a banking group?",
+          "Walk us through how you would turn a new regulation into internal procedures.",
+          "How do you coordinate an external audit or a regulatory inquiry?",
+          "What do you know about the role of Management and Supervisory Boards under the Commercial Companies Code?",
+          "Tell us about a time you improved an internal control."
+        ],
+        "toAsk": [
+          "How does Pekao CoNext's compliance function work with the Bank Pekao group compliance team?",
+          "What would the corporate-governance part of the role look like in the first year?",
+          "Which compliance processes are you looking to automate?"
+        ]
+      }
+    },
+    {
+      "id": "pfr-starszy-specjalista-ryzyko-braku-zgodnosci",
+      "title": "Starsza Specjalistka / Starszy Specjalista w Zespole Zarządzania Ryzykiem Braku Zgodności",
+      "company": "Polski Fundusz Rozwoju S.A. (PFR)",
+      "location": "Warszawa, Poland (hybrid)",
+      "url": "https://www.karierawfinansach.pl/oferta-pracy/285033,starsza-specjalistka-starszy-specjalista-w-zespole-zarzadzania-ryzykiem-braku-zgodnosci-warszawa",
+      "description": "Senior specialist in PFR's compliance-risk team. Monitors legal and regulatory change, assesses compliance risk and tracks remediation, and coordinates the legislative process for internal regulations.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "poland",
+      "fit": 1,
+      "datePosted": "2026-11-29",
+      "verified": true,
+      "coverLetterDraft": "Dear PFR Hiring Team,\n\nYour Senior Specialist role in the compliance-risk team covers regulatory monitoring, compliance-risk assessment, internal regulations and reporting to the Management Board. I would bring eight years of compliance experience in financial institutions.\n\nAt Pliant I lead end-to-end KYC due diligence and escalate regulatory issues, and I am part of an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and tracked remediation through to closure. At J.P. Morgan I applied global compliance standards, and at PwC I built AML risk ratings and delivered internal training.\n\nI write clear procedures, prepare concise reporting for senior management and support audits and inspections. Whistleblowing and anti-corruption policies would broaden my experience beyond AML/KYC, which I would welcome. I am a native Polish speaker with fluent English and a Master's in Finance and Accounting.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess compliance risk in a state development institution compared with a commercial bank?",
+          "Walk us through how you would coordinate the drafting and approval of an internal regulation.",
+          "How would you run a whistleblowing or anti-corruption training so it is practical?",
+          "How do you track remediation of compliance risks so actions are closed on time?",
+          "Tell us about reporting you prepared for a management board."
+        ],
+        "toAsk": [
+          "What are the main compliance risks for PFR in 2027?",
+          "How is compliance work split between the compliance-risk team and AML?",
+          "Which processes would you most like to make more efficient?"
+        ]
+      }
+    },
+    {
+      "id": "jpmc-chase-germany-compliance-officer-wphg-vp",
+      "title": "Chase Germany Compliance Officer (focus WpHG) – Vice President (all genders)",
+      "company": "J.P. Morgan Chase (Chase Germany)",
+      "location": "Berlin, Germany",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793039",
+      "description": "VP-level independent second-line compliance coverage for Chase's new German retail investment business in Berlin, focused on investor protection under WpHG and MiFID II, plus broader compliance advisory work.",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "placement": "berlin-based",
+      "fit": 1,
+      "datePosted": "2026-09-24",
+      "verified": true,
+      "coverLetterDraft": "Dear J.P. Morgan Hiring Team,\n\nYour Chase Germany Compliance Officer role provides second-line coverage for a new digital retail investment business in Berlin. I would bring Berlin fintech experience, a J.P. Morgan background and a strong compliance foundation.\n\nI worked at J.P. Morgan Chase as a KYC Analyst, performing due diligence across Corporate, FI and listed-company risk tiers, so I know the firm's control culture. Since then, at Moonfare (a Berlin private-markets investment platform) and now Pliant, I have worked in German regulated fintechs, leading end-to-end KYC due diligence, escalating regulatory issues and working on an AI team automating compliance workflows.\n\nMy core expertise is AML/KYC rather than WpHG, but Moonfare gave me hands-on exposure to investor onboarding and suitability-adjacent processes for investment products, and I learn regulatory regimes quickly. I am comfortable reviewing customer journeys and new products in change-governance forums. I speak English fluently and German at B1, progressing to B2.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you review a new digital investment customer journey for WpHG and MiFID II suitability or appropriateness requirements?",
+          "What do you see as the main conflicts-of-interest and inducement risks for a self-directed retail investing platform?",
+          "How would you prepare for a BaFin inquiry into product governance?",
+          "Your background is AML/KYC. How would you build WpHG depth quickly?",
+          "Tell us about a time you advised a product team on a regulatory requirement."
+        ],
+        "toAsk": [
+          "Where is the Chase Germany investment product on its launch timeline?",
+          "How is Germany Compliance split between WpHG, AML and general advisory?",
+          "How much does the role interact with the UK Chase compliance team?"
+        ]
+      }
+    },
+    {
+      "id": "lloyds-bank-gmbh-regulatory-compliance-manager-berlin",
+      "title": "Regulatory Compliance Manager (m/f/d)",
+      "company": "Lloyds Bank GmbH (Lloyds Bank / Bank of Scotland)",
+      "location": "Berlin Mitte, Germany",
+      "url": "https://www.stepstone.de/stellenangebote--Regulatory-Compliance-Manager-m-f-d-Berlin-Lloyds-Bank-Bank-of-Scotland--14608523-inline.html",
+      "description": "Second-line regulatory compliance manager at Lloyds Bank GmbH's Berlin office (1M+ German customers), serving as the key Compliance contact for MaRisk and leading regulatory change.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "placement": "berlin-based",
+      "fit": 1,
+      "datePosted": "2026-11-25",
+      "verified": true,
+      "coverLetterDraft": "Dear Lloyds Bank GmbH Hiring Team,\n\nYour Regulatory Compliance Manager role is the bank's Compliance contact for MaRisk and regulatory change. I would bring eight years of compliance experience in banks and Berlin fintechs.\n\nAt Pliant I lead end-to-end KYC due diligence, escalate regulatory issues and work on an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project, including gap analysis and validating remediation. At J.P. Morgan and PwC I worked within large control frameworks, built AML risk ratings and trained colleagues.\n\nI am comfortable running risk assessments and thematic reviews and giving documented compliance opinions in new-product processes. My depth is in AML/KYC rather than MaRisk specifically, so I would be honest that this would be a step into broader regulatory compliance. My German is B1 and progressing to B2; I know the posting asks for fluency. I am fluent in English, and Lloyds' international team appeals to me.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which MaRisk modules are most relevant to a compliance function, and how would you assess the bank's alignment?",
+          "How would you run a thematic review and validate remediation?",
+          "How do DORA and the CRR/CRD updates affect compliance's role in new product approvals?",
+          "Tell us about a documented compliance opinion you gave and how it was received.",
+          "The role asks for fluent German. How would you handle governance forums in German?"
+        ],
+        "toAsk": [
+          "What regulatory change topics dominate 2027 for Lloyds Bank GmbH?",
+          "How large is the Compliance team in Berlin, and how does it work with the UK group?",
+          "Is the German fluency requirement firm, or is strong B1/B2 workable?"
+        ]
+      }
     }
   ]
 }
