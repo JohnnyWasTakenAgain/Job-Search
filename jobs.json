@@ -7581,6 +7581,39 @@
           "Would you consider candidates whose reconciliation and controls experience comes from outside trade reporting?"
         ]
       }
+    },
+    {
+      "id": "statestreet-aml-program-manager-gcc-officer-R-801723",
+      "title": "AML Program Manager – Group of Connected Clients, Officer",
+      "company": "State Street",
+      "location": "Kraków or Gdańsk, Poland",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Krakow-Poland/AML-Program-Manager---Group-of-Connected-Clients--Officer_R-801723",
+      "description": "Founding role in a new Global AML Center team. It performs Groups of Connected Clients (GCC) assessments during onboarding and periodic reviews under ECB/EBA rules, builds the SOPs and controls, and defines FenX requirements for workflow automation and reporting. Applications close 22 Dec 2026.",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-02",
+      "verified": true,
+      "coverLetterDraft": "Dear State Street Global AML Center team,\n\nA new GCC function needs someone who can run the assessments and also build the process around them. That is the work I do now.\n\nAs Compliance Operations Manager at Pliant, I run end-to-end KYC due diligence for corporate clients, which means mapping ownership and control structures and documenting how I reached each decision. I am also part of the internal AI team that automates our compliance workflows, so I am used to writing business requirements, testing tooling and tightening controls around it. At J.P. Morgan I reviewed Corporate, Financial Institution and Publicly Traded clients across risk tiers. At State Street, as a Derivatives Specialist, I reconciled investment activity and resolved breaks with counterparties, so I know the firm's data discipline from the inside.\n\nI would bring structured judgement on control and economic-dependency links, solid SOP writing, and practical experience turning manual reviews into automated data capture that FenX could support. I am a native Polish speaker and fluent in English.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you determine whether two corporate clients form a group of connected clients through economic interdependency rather than control?",
+          "Walk us through how you would embed GCC questions into onboarding and periodic-review questionnaires without slowing down client-facing teams.",
+          "What business requirements would you define first for FenX to support GCC data capture and workflow automation?",
+          "Which KPIs and control metrics would you report to senior management for a new GCC process?",
+          "Tell us about a time you built or rewrote an SOP and got sign-off through a governance forum.",
+          "How would you handle disagreement with Credit Risk about whether a grouping is needed?"
+        ],
+        "toAsk": [
+          "How large will the GCC team become, and does the role grow into managing it?",
+          "What is the timeline for moving from RDL/RWS to FenX, and how much say will this role have in that roadmap?",
+          "Which regulatory reporting deadlines does the GCC output feed into first?"
+        ]
+      }
     }
   ]
 }
