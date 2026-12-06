@@ -8353,6 +8353,232 @@
           "How long is the engagement expected to run?"
         ]
       }
+    },
+    {
+      "id": "jpmorganchase-fraud-ops-team-lead-sar-filing-berlin",
+      "title": "Fraud Operations Team Lead - SAR Filing (all genders)",
+      "company": "JPMorgan Chase (Chase Germany)",
+      "location": "Berlin-Kreuzberg, Germany",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811568",
+      "description": "People-lead role for Chase Germany's FCOI specialist team that runs AML/fraud investigations and SAR filing through goAML. You would track productivity and quality metrics, coach specialists, give policy guidance on hard cases, and lead process improvement and regulatory change. Fluent German and English are required.",
+      "placement": "berlin-based",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-11-24",
+      "verified": true,
+      "coverLetterDraft": "Dear Chase Germany hiring team,\n\nThe FCOI Team Lead role combines two things I have done for eight years: making sound financial-crime calls and helping other people make them consistently.\n\nI am a Compliance Operations Manager at Pliant, where I run corporate KYC end to end, handle regulatory escalations and work with the internal AI team on automating compliance workflows. At J.P. Morgan Chase I worked on KYC due diligence across Corporate, FI and publicly traded clients, so I know the firm's control standards from the inside. At PwC I built AML risk ratings and delivered internal AML/KYC training, which is what coaching a specialist team draws on.\n\nI would bring a four-eyes mindset to quality metrics, root-cause analysis of errors to feed back into the team, and a practical approach to process and tooling improvement as the Berlin operation grows. My German is B1 and improving towards B2; I am fluent in English and native in Polish.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you decide whether an alert or case justifies a SAR, and what a well-written SAR narrative contains.",
+          "How would you balance productivity targets against investigation quality in a specialist team?",
+          "Describe a time you coached an underperforming analyst. What changed?",
+          "How would you run root-cause analysis on recurring QC errors and feed the findings back to the team?",
+          "What is your experience with goAML or with FIU communication in Germany or another EU country?",
+          "How have you used automation or AI to cut manual work in a compliance process?"
+        ],
+        "toAsk": [
+          "How big is the FCOI specialist team today, and how do you expect it to grow over the next year?",
+          "Which quality and productivity metrics does the team lead own, and how are they reported to management?",
+          "Which process or technology initiatives are planned for SAR filing that this role would support as SME?"
+        ]
+      }
+    },
+    {
+      "id": "credit-agricole-menedzer-zespolu-analiz-transakcji-aml-wroclaw",
+      "title": "Menadżerka / Menadżer Zespołu Analiz Transakcji AML",
+      "company": "Credit Agricole Bank Polska S.A.",
+      "location": "Wrocław, Poland (hybrid, 2 office days/week)",
+      "url": "https://www.pracuj.pl/praca/menadzerka-menadzer-zespolu-analiz-transakcji-aml-wroclaw-legnicka-48,oferta,1005213446",
+      "description": "Manager of the first-line AML transaction-analysis team: organising analysts' work, supervising alert handling for timeliness and quality, deciding escalations, and driving process improvement and automation of AML transaction analysis. The posting is listed as valid until 10 Dec 2026.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "ai-automation",
+        "lead-plus"
+      ],
+      "fit": 3,
+      "datePosted": "2026-12-06",
+      "verified": true,
+      "coverLetterDraft": "Szanowni Państwo,\n\nI am applying for the AML Transaction Analysis Team Manager role. It covers the three things I want to keep doing: leading analysts, holding a high quality bar on case work, and automating what should not be manual.\n\nI have 8+ years in KYC/AML. At Pliant I am Compliance Operations Manager, running end-to-end due diligence and escalations and working with the internal AI team on automating compliance workflows. Before that I was at J.P. Morgan Chase (KYC across risk tiers), at PwC (AML risk ratings, internal AML training, a six-month client assignment) and at Moonfare, where I co-led an ongoing due-diligence review project.\n\nFor your team I would bring clear escalation criteria, four-eyes quality checks with feedback loops for analysts, and practical automation ideas for alert triage and documentation that keep the final decision with a person. I studied mathematics and finance, so working with data for AML reporting comes naturally to me. I am a native Polish speaker and fluent in English.\n\nZ wyrazami szacunku,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Jak organizuje Pan/Pani pracę zespołu analityków przy dużej kolejce alertów i terminach regulacyjnych?",
+          "What criteria do you use to decide whether to escalate an alert or close it?",
+          "Describe a process improvement or automation you introduced in AML/KYC and what it changed.",
+          "How would you measure and raise the quality of analysts' decisions?",
+          "How do you handle an analyst who repeatedly misses deadlines or quality standards?",
+          "Which money-laundering typologies have you seen most often in retail and SME transactions?"
+        ],
+        "toAsk": [
+          "Which transaction-monitoring system does the team use, and how much room is there for automation or rule tuning?",
+          "How large is the team, and what are its current SLA and quality metrics?",
+          "How does the team work with the second line and the AML Officer when deciding on reports to GIIF?"
+        ]
+      }
+    },
+    {
+      "id": "provident-polska-aml-reporting-officer-warszawa",
+      "title": "AML Reporting Officer",
+      "company": "Provident Polska",
+      "location": "Warsaw, Poland (hybrid 2 days/week or remote)",
+      "url": "https://www.pracuj.pl/praca/aml-reporting-officer-warszawa,oferta,1005230631",
+      "description": "Senior AML/CFT lead role that owns policies and procedures, the institution-wide risk assessment, oversight of KYC/CDD/EDD, screening and transaction monitoring, and GIIF reporting decisions. The role reports to the Management Board and manages the AML team, its budget and its tooling. It requires 8+ years in AML/CFT.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-06",
+      "verified": true,
+      "coverLetterDraft": "Dear Provident Polska team,\n\nYour AML Reporting Officer role pairs ownership of the AML/CFT framework with leading the team that runs it. That matches where my 8+ years in KYC/AML have taken me.\n\nAt Pliant I am Compliance Operations Manager, responsible for end-to-end corporate KYC, EDD and regulatory escalations, and I work with the internal AI team on automating compliance workflows. I have done due diligence across risk tiers at J.P. Morgan Chase, built AML risk ratings and run internal AML training at PwC, and co-led an ongoing due-diligence review at Moonfare.\n\nI would focus first on two things: keeping the risk assessment and procedures closely tied to what the first line actually does, and improving monitoring and screening tools so analysts spend their time on real risk. I have not yet been the formally appointed AMLRO, and I would plan to close that gap quickly with your Board and Group. I am a native Polish speaker and fluent in English.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you build or refresh an institution-wide AML/CFT risk assessment for a consumer-lending business?",
+          "Walk us through how you decide whether to file a GIIF notification or freeze a transaction.",
+          "How would you prepare for a KNF or GIIF inspection, and how would you close the findings afterwards?",
+          "Which AMLR/AMLA changes matter most for a non-bank lender, and how would you prepare for them?",
+          "How do you report AML risk and KRIs to a Management Board in a way that drives decisions?",
+          "Describe how you have led or developed a compliance team."
+        ],
+        "toAsk": [
+          "What were the main findings of the last audit or regulatory inspection in AML?",
+          "How big is the AML team, and which monitoring and screening tools does it use today?",
+          "How much does the Group set the AML framework, and how much is decided locally?"
+        ]
+      }
+    },
+    {
+      "id": "alior-menedzer-zespolu-regulacji-i-nadzoru-aml-w-grupie",
+      "title": "Menedżer Zespołu Regulacji i Nadzoru AML w Grupie (K/M)",
+      "company": "Alior Bank SA",
+      "location": "Warsaw, Poland (hybrid)",
+      "url": "https://www.pracuj.pl/praca/menedzer-zespolu-regulacji-i-nadzoru-aml-w-grupie-k-m-warszawa-chmielna-69,oferta,1005259341",
+      "description": "Leads the bank's AML Regulation and Group Oversight team: monitors AML/CFT regulatory change (GIIF, KNF, EBA, AMLR), owns internal AML regulations, and coordinates AML/CFT across Group entities. The role requires a law degree and 5+ years in AML/CFT, sanctions or compliance.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-06",
+      "verified": true,
+      "coverLetterDraft": "Szanowni Państwo,\n\nI am interested in leading Alior Bank's AML Regulation and Group Oversight team. I would come at it from operations: I have spent 8+ years applying AML/CFT rules to real client files, and I know how internal regulations hold up, or fail, once analysts apply them.\n\nAt Pliant I lead end-to-end corporate KYC and regulatory escalations and help automate compliance workflows. At J.P. Morgan Chase, PwC and Moonfare I worked on due diligence, AML risk rating, internal AML training and a group-wide due-diligence review project. That experience is useful for turning AMLR and EBA requirements into procedures that people can follow and that systems can enforce.\n\nI should be clear that my degrees are in finance and mathematics, not law. I would offset that with close work with the Legal Department and a strong operational view of how procedures get implemented. I am a native Polish speaker and fluent in English.\n\nZ wyrazami szacunku,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which AMLR provisions will have the biggest impact on the bank and its Group entities, and how would you sequence the changes?",
+          "How would you run a regulatory gap analysis and turn it into workable internal procedures?",
+          "How do you coordinate AML/CFT standards across subsidiaries with different business models?",
+          "Describe a time you had to give an AML opinion on a new product or process.",
+          "How do you lead a team of experts with strong legal backgrounds?"
+        ],
+        "toAsk": [
+          "Which Group entities fall under the team's oversight, and how mature are their AML frameworks?",
+          "What are the team's top priorities for the AMLR transition over the next 12 months?",
+          "How is the work split between this team and the operational AML units?"
+        ]
+      }
+    },
+    {
+      "id": "leasingteam-manager-kyc-aml-rzeszow",
+      "title": "Manager KYC/AML (K/M/Inni)",
+      "company": "LeasingTeam Professional (client: banking-sector services firm)",
+      "location": "Rzeszów, Poland (on-site/hybrid)",
+      "url": "https://www.pracuj.pl/praca/manager-kyc-aml-k-m-inni-rzeszow,oferta,1005251988",
+      "description": "Agency search for a manager of a team of KYC/AML analysts doing Corporate Onboarding and Periodic Review for a banking client. The role covers UBO, PEP and sanctions oversight, KPI/SLA and quality standards, and client relationship meetings. Pay is PLN 14,000-17,000 gross per month on an employment contract.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "qa",
+        "lead-plus"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-06",
+      "verified": true,
+      "coverLetterDraft": "Dear LeasingTeam Professional team,\n\nI am applying for the Manager KYC/AML role. Corporate onboarding and periodic review are the core of my experience, and I want to move into leading a team that does this work.\n\nI have 8+ years in KYC/AML. At Pliant I run end-to-end corporate KYC: ownership structures, UBO, PEP and sanctions screening, EDD and regulatory escalations. At J.P. Morgan Chase I worked on due diligence for Corporate, FI and publicly traded clients. At Moonfare I co-led the ongoing due-diligence (periodic review) project and guided institutional clients through documentation.\n\nI am used to the four-eyes principle and to reviewing other people's files. I would bring clear quality standards and feedback, steady attention to KPIs and SLAs, and practical automation that saves analysts time. I am also comfortable presenting results to clients and discussing their needs. I am a native Polish speaker and fluent in English.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you analyse a complex multi-layered corporate structure to identify the UBO?",
+          "How would you set up quality control for the onboarding and periodic-review team?",
+          "What would you do if the team was consistently missing SLA?",
+          "Describe a difficult conversation with a client about results or delays.",
+          "Which elements of a periodic review are most often done badly, and how would you prevent that?"
+        ],
+        "toAsk": [
+          "Who is the end client, and which markets or business segments does the team support?",
+          "How big is the team, and what is the split between onboarding and periodic review?",
+          "What quality metrics and SLAs does the client expect, and how are they reported?"
+        ]
+      }
+    },
+    {
+      "id": "pzu-ekspert-regulacji-procesow-aml-sankcji",
+      "title": "Ekspertka / Ekspert ds. Regulacji i Procesów AML i Sankcji Międzynarodowych",
+      "company": "Grupa PZU (PZU Życie SA)",
+      "location": "Warsaw, Poland (hybrid)",
+      "url": "https://www.pracuj.pl/praca/ekspertka-ekspert-ds-regulacji-i-procesow-aml-i-sankcji-miedzynarodowych-warszawa,oferta,1005251035",
+      "description": "Senior expert role in PZU Życie's AML function: writing AML/sanctions procedures, preparing the institutional risk assessment and management reports, and building customer risk-scoring algorithms and suspicious-transaction scenarios. It also includes AML training and support for analysts on hard cases. The role requires 3+ years in AML/CFT.",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "ai-automation",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-06",
+      "verified": true,
+      "coverLetterDraft": "Szanowni Państwo,\n\nThis role caught my attention because of its algorithm side. Designing customer risk scoring and detection scenarios is where my mathematics background and 8+ years of AML/KYC work meet.\n\nAt PwC I built KYC profiles and AML risk ratings for individuals and legal entities and delivered internal AML/KYC training. At J.P. Morgan Chase I did due diligence across risk tiers, and at Pliant I lead end-to-end KYC while working with the internal AI team on automating compliance workflows. I am comfortable with Excel and SQL fundamentals for testing how a scoring model or rule behaves on real data.\n\nInsurance products would be new to me. I would start by learning the typologies specific to life insurance, such as early surrender and overfunding, and turn them into concrete scenarios and procedures. I am a native Polish speaker and fluent in English.\n\nZ wyrazami szacunku,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you design a customer risk-scoring methodology for a life insurer?",
+          "Which money-laundering typologies involving insurance products do you know, and how would you detect them?",
+          "How would you prepare an institutional AML risk assessment (Ocena Ryzyka Instytucji Obowiązanej)?",
+          "How do you test whether a detection scenario is effective and not generating too many false positives?",
+          "Describe how you prepared AML training or e-learning material."
+        ],
+        "toAsk": [
+          "Which tools does PZU Życie use for transaction monitoring and sanctions screening, and how much of the scenario logic does the team own?",
+          "What are the main AMLR-related changes planned in the insurance business?",
+          "How does the expert team work with operational analysts on hard cases?"
+        ]
+      }
+    },
+    {
+      "id": "alior-starszy-specjalista-ds-sankcji",
+      "title": "Starszy Specjalista ds. Sankcji (K/M)",
+      "company": "Alior Bank SA",
+      "location": "Warsaw, Poland (hybrid)",
+      "url": "https://rocketjobs.pl/oferta-pracy/alior-bank-sa-starszy-specjalista-ds-sankcji-k-m--warszawa-bankowosc-analiza-ryzyko-4c73fc60",
+      "description": "Senior sanctions specialist screening clients and transactions against EU/UN/OFAC lists, reviewing trade finance for dual-use goods risk, and doing PEP checks and suspicious-transaction analysis. The role also supports AML/sanctions projects and training. It requires 3+ years in AML/sanctions and Russian at B1.",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-06",
+      "verified": true,
+      "coverLetterDraft": "Szanowni Państwo,\n\nI am applying for the Senior Sanctions Specialist role. Sanctions and PEP screening have run through my entire 8+ years in KYC/AML.\n\nAt Pliant I handle end-to-end corporate due diligence, including sanctions and PEP screening, adverse media and regulatory escalations. At J.P. Morgan Chase I did due diligence for Corporate and Financial Institution clients across risk tiers. At PwC I built AML risk ratings and delivered internal AML/KYC training, which is relevant to the training and project-support parts of this role.\n\nI work carefully under the four-eyes principle and explain my recommendations clearly to business units. I should be open that I do not speak Russian. If that requirement is flexible, I would bring strong English, native Polish and solid analytical experience with complex ownership structures and sanctions exposure.\n\nZ wyrazami szacunku,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you handle a potential sanctions hit on a client with a complex ownership structure, including the EU 50% rule?",
+          "What red flags do you look for in trade-finance documents when assessing dual-use goods risk?",
+          "What are the main differences between EU, UN and OFAC sanctions regimes in practice?",
+          "Describe a case where you had to give the business a clear recommendation they did not want to hear.",
+          "How do you keep up with frequent sanctions-list updates?"
+        ],
+        "toAsk": [
+          "What share of the work is trade-finance review versus client and payment screening?",
+          "Which screening tools does the team use, and is any automation of hit review planned?",
+          "How much of the work is in Russian-language documents in practice?"
+        ]
+      }
     }
   ]
 }
