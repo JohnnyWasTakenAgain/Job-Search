@@ -8579,6 +8579,132 @@
           "How much of the work is in Russian-language documents in practice?"
         ]
       }
+    },
+    {
+      "id": "antal-aml-compliance-senior-officer-warsaw",
+      "title": "AML Compliance Officer (Senior Specialist)",
+      "company": "Antal Banking & Insurance (for the Polish branch of an international corporate bank)",
+      "location": "Warsaw, Poland",
+      "url": "https://www.pracuj.pl/praca/aml-compliance-officer-warszawa,oferta,1005211795",
+      "description": "Senior second-line role at the Polish branch of an international corporate bank. It covers compliance/AML advisory, risk assessments, oversight of AML/KYC activities, process and product reviews, and reporting to local and group stakeholders, and asks for 5+ years in banking compliance or financial crime plus an AML certification.",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-11-23",
+      "verified": false,
+      "coverLetterDraft": "Dear Hiring Team,\n\nYour client is looking for a senior AML Compliance Officer to advise the business, oversee AML/KYC activities and run compliance risk assessments at its Warsaw branch. My 8+ years in KYC, AML and financial operations fit that scope.\n\nAt Pliant I run end-to-end KYC due diligence for corporate clients, including EDD, PEP, sanctions and adverse media screening and regulatory escalations. I am also automating compliance workflows with AI there. At J.P. Morgan I reviewed Corporate, Financial Institution and listed clients across risk tiers. At PwC I built KYC profiles and AML risk ratings and delivered internal AML/KYC training. At Moonfare I co-led an ongoing due diligence review project.\n\nI am used to reviewing processes from a compliance angle, explaining regulatory requirements to business teams, and escalating issues clearly to senior stakeholders. I hold a Master's in Finance and Accounting, am a native Polish speaker and work fluently in English.\n\nI would welcome a conversation about the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you structure an AML/CFT business-wide risk assessment for the branch of a foreign corporate bank in Poland?",
+          "Which Polish AML Act (ustawa o przeciwdziałaniu praniu pieniędzy i finansowaniu terroryzmu) requirements differ most from group standards, and how would you reconcile them?",
+          "Walk us through how you would review a new product or process from an AML/KYC perspective.",
+          "How do you oversee first-line KYC quality without doing the work yourself?",
+          "Describe a time you had to push back on a senior business stakeholder on a compliance matter.",
+          "How do you track regulatory change (AMLR, AMLA, KNF guidance) and turn it into framework updates?"
+        ],
+        "toAsk": [
+          "How is responsibility for AML split between the Warsaw branch and the group, for example policies, screening tools and MLRO reporting?",
+          "What are the branch's main open regulatory or audit findings that this role would be expected to address?",
+          "Is there appetite to automate parts of KYC review or compliance monitoring at the branch?"
+        ]
+      }
+    },
+    {
+      "id": "santander-consumer-bank-kierownik-zespolu-operacji-aml-wroclaw",
+      "title": "Kierownik / Kierowniczka Zespołu Operacji AML (AML Operations Team Manager)",
+      "company": "Santander Consumer Bank S.A.",
+      "location": "Wrocław (Fabryczna), Poland – hybrid",
+      "url": "https://pracodawcy.pracuj.pl/company/16964996?pid=1005216399",
+      "description": "Hybrid team-manager role leading Santander Consumer Bank's AML operations team in Wrocław. It is accountable for the team's quality, timeliness and backlog targets and for planning the team's work.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-08",
+      "verified": false,
+      "coverLetterDraft": "Szanowni Państwo,\n\nI am applying for the AML Operations Team Manager role in Wrocław. I have 8+ years in KYC, AML and financial operations, and my current work centres on running compliance operations to quality and SLA targets.\n\nAs Compliance Operations Manager at Pliant I own end-to-end KYC due diligence for corporate clients, including EDD, sanctions and PEP screening and escalations. As part of our internal AI team I am also automating compliance workflows, cutting manual effort without lowering review standards. At Moonfare I co-led an ongoing due diligence review project and worked with cross-functional teams on automation. At PwC I built AML risk ratings and trained colleagues on AML/KYC.\n\nI would bring the same approach to your team: clear four-eyes quality standards, calibration of case decisions, workload planning based on backlog data, and practical process improvements. I am a native Polish speaker, fluent in English, and comfortable working with group stakeholders.\n\nI would be glad to discuss how I could support your AML operations.\n\nZ wyrazami szacunku,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you plan capacity and prioritise work to bring an AML alert or case backlog under control while keeping quality?",
+          "Which quality metrics and QA sampling approach would you use for an AML operations team, and how would you calibrate analysts' decisions?",
+          "Describe a process improvement or automation you introduced in compliance operations and its measurable effect.",
+          "How would you handle an experienced analyst whose quality scores are dropping?",
+          "What AML risks are typical for a consumer-finance bank (loans, cards, instalment products), and how should operations address them?",
+          "How do you balance the requirements of the Polish AML Act with group (Santander) standards in day-to-day operations?"
+        ],
+        "toAsk": [
+          "What are the team's current size, structure and key KPIs, and where is the biggest gap today: quality, timeliness or backlog?",
+          "Which monitoring and case-management tools does the team use, and are any automation or AI initiatives planned for AML operations?",
+          "How does the team work with the second-line compliance function and the group AML function?"
+        ]
+      }
+    },
+    {
+      "id": "aduna-global-senior-use-case-lead-kyc-remote",
+      "title": "Senior Use-Case Lead – KYC",
+      "company": "Aduna Global",
+      "location": "Remote – Poland (Warsaw/Łódź), Spain, Croatia, US, Canada",
+      "url": "https://jobs.lever.co/adunaglobal/8a40bde2-d7e1-41af-ac98-fce330280e7c",
+      "description": "Senior KYC subject-matter lead at a telecom Network-API platform: owns the KYC/onboarding/identity-assurance use-case family, advises Sales and partners on fintech and bank onboarding problems, and mentors Content & Enablement Specialists and validates their work. Fully remote, with Poland among the eligible countries; requires 7+ years in KYC, onboarding or compliance.",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist",
+        "startup"
+      ],
+      "fit": 1,
+      "datePosted": "2026-10-30",
+      "verified": true,
+      "coverLetterDraft": "Dear Aduna Hiring Team,\n\nYou need someone who has dealt with KYC and onboarding problems from the inside. I have worked on them for 8+ years and can explain them credibly to banks and fintechs.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of those workflows. Before that I ran multi-tier due diligence at J.P. Morgan (Corporate, FI and listed clients), built KYC profiles and AML risk ratings at PwC, and co-led an ongoing due-diligence review project at Moonfare. I know where onboarding breaks: identity verification friction, false positives, and manual document chasing. Those are the points where network signals such as SIM-swap, number verification and device data add measurable value.\n\nI have also trained teams on AML/KYC and reviewed others' case work. That matches the part of the role where you define expertise and validate what Content & Enablement Specialists produce. I am based in Poland, which is one of your eligible locations.\n\nI would welcome a conversation about turning onboarding pain points into Lighthouse use cases.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through a typical bank or fintech onboarding flow. Where do mobile network signals (number verification, SIM swap, device status) reduce fraud or friction, and how would you quantify that?",
+          "How would you build an ROI narrative for a KYC use case that a Head of Compliance and a Head of Product would both accept?",
+          "What regulatory limits apply to using telco data in KYC/CDD under the EU AML framework (AMLR, eIDAS 2.0, GDPR), and how would you address them with a skeptical compliance buyer?",
+          "Tell us about a time you translated a compliance process into requirements for an automation or tooling change. What changed in the measurable outcomes?",
+          "How would you review and calibrate the work of Content & Enablement Specialists so that domain claims stay accurate?",
+          "Describe a presentation or workshop where you had to persuade senior stakeholders who disagreed with you."
+        ],
+        "toAsk": [
+          "Which KYC Lighthouse opportunities are furthest along today, and which operators or partners are involved?",
+          "How is success measured for this role in the first year: pipeline influenced, partner-built solutions, or content output?",
+          "How much of the role is hands-on with banks' compliance teams, versus enabling telco partners who build the solutions?"
+        ]
+      }
+    },
+    {
+      "id": "bitfinex-aml-investigator-remote",
+      "title": "AML Investigator (100% remote Worldwide – European Timezone)",
+      "company": "Bitfinex",
+      "location": "Remote – worldwide, European time zone",
+      "url": "https://careers.bitfinex.com/o/aml-investigator-100-remote-worldwide-european-timezone",
+      "description": "Experienced AML investigator in Bitfinex's Investigations Team, reporting to the Head of Investigations with a dotted line to the CCO. Independently adjudicates unusual-activity referrals, makes SAR, account-closure and fund-freeze decisions, and supports Legal and Help Desk on crypto ML/TF and sanctions cases.",
+      "placement": "remote-europe",
+      "tags": [],
+      "fit": 1,
+      "datePosted": "2026-10-29",
+      "verified": true,
+      "coverLetterDraft": "Dear Bitfinex Compliance Team,\n\nThe role calls for someone who can close referrals independently, with a written rationale that stands up to review. That is how I have worked for 8+ years in KYC and AML.\n\nAt Pliant I lead end-to-end due diligence on corporate clients as Compliance Operations Manager. I handle EDD, PEP and adverse-media screening, and decide when to escalate to regulators. I also help automate those workflows with AI, so investigators spend time on judgment rather than data gathering. At J.P. Morgan I worked through due diligence across Corporate, FI and listed-company risk tiers. At PwC I built AML risk ratings for individuals and legal entities and trained colleagues on AML/KYC.\n\nWhat I would bring to the team: consistent SAR-or-close rationale, a four-eyes mindset, and practical ideas to cut manual effort in case preparation. I am committed to building depth in on-chain analytics such as Chainalysis, TRM and Elliptic, as the role expects.\n\nI work in CET and am comfortable with flexible hours.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you would investigate a referral of a customer depositing funds from a mixer-exposed address and withdrawing quickly to fiat. What evidence would push you to a SAR versus a close?",
+          "How do you write a SAR narrative that is concise, reasoned and useful to an FIU? What must it always contain?",
+          "Which typologies are specific to crypto exchanges (chain-hopping, nested exchanges, sanctions evasion via OTC desks), and how would you detect them?",
+          "When would you recommend freezing funds or closing an account, and how do you document that decision for the CCO?",
+          "Tell us about a time you disagreed with a first-line or peer assessment of a case. How did you resolve it?",
+          "How have you used automation or AI to speed up investigations without weakening the quality of decisions?"
+        ],
+        "toAsk": [
+          "What volume of referrals does each investigator handle, and how are quality and turnaround measured?",
+          "Which blockchain analytics and case-management tools does the team use, and is there room to automate parts of case preparation?",
+          "Since several identical postings are open, how is the investigations team structured, and is there a path to a senior or QA role within it?"
+        ]
+      }
     }
   ]
 }
