@@ -8705,6 +8705,105 @@
           "Since several identical postings are open, how is the investigations team structured, and is there a path to a senior or QA role within it?"
         ]
       }
+    },
+    {
+      "id": "vivid-senior-fincrime-prevention-specialist-onboarding-edd-2026-12",
+      "title": "Senior FinCrime Prevention Specialist – Onboarding & EDD",
+      "company": "Vivid Money",
+      "location": "Remote (posting lists \"Limassol, Remote\"; eligible countries not specified)",
+      "url": "https://vivid.jobs.personio.com/job/2926556",
+      "description": "Senior individual contributor running EDD on high-risk business clients (crypto/VASPs, gaming, regulated financial firms), with four-eyes reviews of medium- and high-risk files, support for junior analysts, and EDD memos to the CCO and Client Acceptance Committee. Building AI agents or automated KYC/KYB routines is listed as a plus. Salary is €35–40k, which is low for the candidate's level.",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist",
+        "qa",
+        "startup"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-08",
+      "verified": true,
+      "coverLetterDraft": "Dear Vivid Hiring Team,\n\nThe role combines high-risk EDD with four-eyes reviews of other analysts' files. That matches the work I do now.\n\nAs Compliance Operations Manager at Pliant I lead end-to-end KYC due diligence on corporate clients: UBO and control structures, source of funds and wealth, PEP and adverse-media screening, and decisions on when to escalate to regulators. I am also on Pliant's internal AI team, automating parts of those workflows. You list that experience as a plus, and it is the area I most want to grow.\n\nBefore Pliant I co-led Moonfare's ongoing due-diligence review project and handled institutional-client KYC. At J.P. Morgan I reviewed Corporate, Financial Institution and listed-company clients across risk tiers. At PwC I built AML risk ratings and trained colleagues on AML/KYC.\n\nI would bring clear, decision-ready EDD memos, consistent second-pair-of-eyes reviews, and practical ideas for automating KYB data collection on crypto and gaming applicants.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through your EDD on a newly licensed crypto exchange with a layered ownership structure across three jurisdictions. Which documents do you need, and what would make you decline?",
+          "How do you verify an iGaming operator's licence and assess the licensing regime behind it?",
+          "What do you check first in a four-eyes review of a medium-risk file, and how do you give feedback to a junior analyst whose work keeps missing the mark?",
+          "How do MiCA and the Travel Rule change onboarding checks for VASP clients?",
+          "Tell us about an automation or AI tool you helped build for KYC/KYB. What did it change in turnaround and quality?",
+          "Describe a time you recommended rejecting a commercially important client. How did you handle pushback from Sales?"
+        ],
+        "toAsk": [
+          "The posting says Limassol and remote. Which countries can the role be held from, and how is it split between the Cyprus entity and the Berlin team?",
+          "What KYB tooling exists today, and how much room is there to build the AI agents mentioned in the posting?",
+          "How are four-eyes review findings tracked, and do they feed into quality metrics or analyst training?"
+        ]
+      }
+    },
+    {
+      "id": "revolut-fcc-manager-2lod-remote-2026-12",
+      "title": "Financial Crime Compliance Manager",
+      "company": "Revolut",
+      "location": "Remote: Poland, Portugal, Spain",
+      "url": "https://www.revolut.com/careers/position/62762f50-a5c8-415b-9b9f-b9332b9e788a/",
+      "description": "Second-line role overseeing and challenging financial-crime risk, including anti-fraud frameworks and regulatory engagement. The search snippet lists PLN 21,300–23,600 gross a month for Poland. The page could not be opened directly (403), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "compliance-leadership",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-09",
+      "verified": false,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nThis second-line role is about overseeing and challenging financial-crime controls. My 8+ years in KYC and AML have been spent on both sides of that line.\n\nAt Pliant I lead end-to-end KYC due diligence on corporate clients as Compliance Operations Manager. That covers EDD, sanctions and PEP screening, and regulatory escalation. I also work on Pliant's internal AI team, automating compliance workflows, so I know where controls break once volumes grow. At Moonfare I co-led an ongoing due-diligence review project. At J.P. Morgan and PwC I built and checked client risk assessments for corporates, financial institutions and individuals, and delivered AML/KYC training.\n\nI would bring a practical view of where first-line processes really fail, evidence-based challenge rather than box-ticking, and experience using automation to make monitoring and testing scale. I am a native Polish speaker, fluent in English, and work in CET.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you set up second-line oversight of a first-line fraud and AML control framework at a fast-growing fintech? What would you test first?",
+          "Give an example of challenging a first-line risk assessment. What evidence did you use, and what changed?",
+          "How do you prepare for a regulator's information request or on-site inspection on financial crime?",
+          "Which metrics would show you that onboarding and transaction-monitoring controls are working?",
+          "How can automation or AI help second-line monitoring without adding new model risk?",
+          "Tell us about a time you had to deliver an unwelcome compliance finding to a senior business stakeholder."
+        ],
+        "toAsk": [
+          "Which entity or regulator does this role mainly cover, and how is oversight split between second-line managers?",
+          "How mature is the first-line fraud framework today? Is the focus on building controls or on testing ones that already exist?",
+          "What tooling does second line have for independent data analysis and control testing?"
+        ]
+      }
+    },
+    {
+      "id": "revolut-fcc-manager-private-banking-investments-remote-2026-12",
+      "title": "Financial Crime Compliance Manager (Private Banking & Investments)",
+      "company": "Revolut",
+      "location": "Remote: Lithuania, Poland, Portugal, Spain",
+      "url": "https://www.revolut.com/careers/position/a3fe6a07-95b6-4ca3-893a-c95a8de17c6c/",
+      "description": "Second-line AML/CTF manager overseeing financial-crime risk in Revolut's private banking and investments products. Also listed as \"Financial Crime Compliance Manager (AML/CTF)\". The page could not be opened directly (403), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "compliance-leadership",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-09",
+      "verified": false,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nPrivate banking and investment clients bring the hardest due-diligence questions: complex wealth, layered ownership and cross-border funds. Most of my 8+ years in KYC and AML have been spent on exactly those cases.\n\nAt Moonfare, a private-markets investment platform, I handled KYC/AML for institutional and high-net-worth investors and co-led the ongoing due-diligence review project. At J.P. Morgan I reviewed Corporate, Financial Institution and listed-company clients across risk tiers. Today, as Compliance Operations Manager at Pliant, I lead end-to-end due diligence, EDD and regulatory escalation for corporate clients, and help automate those workflows on the internal AI team.\n\nIn a second-line role I would bring a clear sense of what good source-of-wealth evidence looks like, firm but practical challenge to first line, and ideas for making periodic reviews scale. I also have a Master's in Finance and Accounting and a background in fund operations at State Street and Refinitiv.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which financial-crime risks are specific to private banking and investment products, as opposed to retail payments?",
+          "How do you judge whether a client's source-of-wealth evidence is enough? Give an example where it was not.",
+          "How would you oversee first-line periodic reviews of high-risk investment clients, and what sample-testing approach would you use?",
+          "How do market abuse and AML monitoring overlap for trading clients?",
+          "Describe a time your fund-operations or investment background helped you spot a financial-crime risk.",
+          "How would you use automation to keep EDD quality high as the client base grows?"
+        ],
+        "toAsk": [
+          "What does the private banking client base look like today in size, jurisdictions and typical wealth profile?",
+          "Which control gaps or regulatory findings is this role expected to address first?",
+          "How do second line and the private banking first line work together on client-acceptance decisions?"
+        ]
+      }
     }
   ]
 }
