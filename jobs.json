@@ -8804,6 +8804,105 @@
           "How do second line and the private banking first line work together on client-acceptance decisions?"
         ]
       }
+    },
+    {
+      "id": "payu-senior-compliance-operations-analyst-warsaw-2026-12",
+      "title": "Senior Compliance Operations Analyst",
+      "company": "PayU GPO",
+      "location": "Warsaw or Poznań, Poland (hybrid, 2 office days/week)",
+      "url": "https://jobs.lever.co/payugpo/bf767005-f3b1-4de1-a058-a39e61a34223",
+      "description": "Senior IC in PayU's Compliance Operations Infrastructure & Modernization team: runs audit and regulatory requests end-to-end, leads cross-company compliance projects (migrations, offboarding waves, new onboarding flows), and designs, builds and QAs AI agents and automations for Compliance Ops. Asks for 8+ years in compliance/risk/FinCrime operations or audit.",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 3,
+      "datePosted": "2026-12-10",
+      "verified": true,
+      "coverLetterDraft": "Dear PayU Hiring Team,\n\nYour posting asks for someone who will both run compliance operations and build the AI agents that speed them up. That is the job I do now.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients. I also sit on the internal AI team, where I define compliance workflows for automation, test the outputs, and feed corrections back until the results can be trusted. Earlier, at Moonfare, I co-led the ongoing due-diligence review project, a cross-functional programme with Operations, Product and Engineering. At PwC and J.P. Morgan I worked within audit-ready, four-eyes control frameworks, and at PwC I delivered internal AML/KYC training.\n\nI bring 8+ years across KYC, AML and financial operations, a Mathematics and Finance background, and strong Excel and SQL skills for measuring hours saved. I write clearly and work comfortably with Compliance, Risk, Data and R&D. Polish is my native language and my English is fluent, so I can represent Compliance Operations to auditors, regulators and card schemes in either language.\n\nI would welcome a conversation about your modernisation roadmap.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through an AI agent or automation you helped design for a compliance workflow. How did you test and QA its outputs, and how did you measure the time saved?",
+          "Tell us about an external or regulatory audit request you supported end-to-end. How did you gather evidence and manage deadlines?",
+          "How would you plan a merchant offboarding wave or an entity migration so that no KYC, monitoring or scheme obligations are missed?",
+          "An auditor finds a control gap in an onboarding hand-off owned by another team. How do you drive the fix?",
+          "How do you decide which Compliance Ops processes to automate first, and where do you keep a human in the loop?",
+          "Describe a time you had to influence Sales or RevOps to change a ticket flow or SLA without having authority over them."
+        ],
+        "toAsk": [
+          "Which Compliance Ops AI agents are already live, and which one would I own or build first?",
+          "How does the team work with Product/R&D on automations: who owns prompts, evaluation sets and production monitoring?",
+          "Which audit or card-scheme deliverables are the biggest pain points today, and what would a successful first six months look like?"
+        ]
+      }
+    },
+    {
+      "id": "coinbase-screening-manager-berlin-2026-12",
+      "title": "Screening Manager",
+      "company": "Coinbase",
+      "location": "Berlin, Germany (remote-first company, quarterly in-person sessions)",
+      "url": "https://www.coinbase.com/careers/positions/8460725?gh_jid=8460725",
+      "description": "Owns Coinbase's global sanctions, PEP and adverse-media screening programme: framework and policies, incident management, regulator exams and audits, vendor and system tuning, and QA standards with Financial Crime Ops. Builds a multi-year roadmap for AI automation (auto-disposition, ML-assisted triage). Requires 7+ years in screening, including leading a programme or team. Confirmed live via Coinbase's Greenhouse job board, first published 2026-12-09.",
+      "placement": "berlin-based",
+      "tags": [
+        "compliance-leadership",
+        "ai-automation",
+        "lead-plus"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-09",
+      "verified": true,
+      "coverLetterDraft": "Dear Coinbase Hiring Team,\n\nThe Screening Manager role combines two things I care about: a screening programme with tight quality standards, and the automation that makes it scale.\n\nI have handled PEP, sanctions and adverse-media screening hits for over eight years. At J.P. Morgan I worked across Corporate, Financial Institution and listed-company risk tiers. At PwC I built AML risk ratings for individuals and legal entities. At Moonfare I covered institutional and high-net-worth investors. Today, as Compliance Operations Manager at Pliant, I lead end-to-end due diligence and regulatory escalations for corporate clients. I am also part of the internal AI team that automates these workflows, which means defining the decision logic, testing the outputs against analyst judgement, and keeping humans in the loop.\n\nYour roadmap targets auto-disposition, smarter matching and false-positive KPIs. That suits my background: a Mathematics degree, strong Excel and SQL skills, and a habit of using root-cause analysis on the alert backlog instead of just clearing it. I am based in Berlin, speak English fluently and German at B1 (moving to B2), and would value discussing how screening could evolve at Coinbase.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether our screening match logic is too loose or too tight? Which metrics would you look at first?",
+          "Walk us through an auto-disposition or ML-assisted triage design for sanctions alerts. What guardrails and validation would you require before going live?",
+          "Tell us about a screening-related incident or regulator or audit finding you handled. What was the root cause and how did you remediate it?",
+          "How do you set QA standards and SLAs with an operations team you don't directly manage?",
+          "How would screening for on-chain and travel-rule data differ from traditional fiat name screening?",
+          "Describe how you have selected, tuned or challenged a screening vendor."
+        ],
+        "toAsk": [
+          "What are today's false-positive rates and backlog levels, and which product line drives the most screening volume?",
+          "How much of the screening roadmap is already funded with engineering capacity, and who owns the models: Compliance, or ML Engineering?",
+          "Is the Berlin role focused on EU/MiCA entities or on the global programme, and which teams would report to it?"
+        ]
+      }
+    },
+    {
+      "id": "revolut-fcc-lead-remote-42af5ac2-2026-12",
+      "title": "Financial Crime Compliance Lead",
+      "company": "Revolut",
+      "location": "Remote: Lithuania, Poland, Portugal, Spain, UK",
+      "url": "https://www.revolut.com/careers/position/42af5ac2-1c89-44ee-b0eb-bad4124ec2ab/",
+      "description": "Second-line FinCrime compliance lead maintaining group-wide financial-crime policies, reviewing entity MLROs' quarterly performance, and supporting the handling of financial-crime risk incidents. This is a separate posting from the existing Revolut FCC Lead entry. The page could not be opened directly (bot check), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-10",
+      "verified": false,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nA second-line FinCrime lead has to turn policy into controls that operations teams can actually apply. I have spent 8+ years on the operational side of those controls.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence, EDD and regulatory escalations for corporate clients. I also help automate those workflows with our internal AI team. At J.P. Morgan I performed due diligence across Corporate, Financial Institution and listed-company risk tiers. At PwC I built AML risk ratings, delivered internal AML/KYC training, and spent six months on site with a client in the Netherlands. At Moonfare I co-led the ongoing due-diligence review project.\n\nThis background lets me test whether group FinCrime policies hold up in practice. I can judge where MLRO reporting needs sharper metrics, and I can help run incidents through to root cause and remediation. I bring strong analytical skills (Mathematics BSc, Finance MSc, Excel and SQL), native Polish and fluent English, and I am comfortable working remotely across entities.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you structure a quarterly review of an entity MLRO's performance? Which KPIs and KRIs matter most?",
+          "Walk us through a financial-crime incident you helped manage, from detection to root cause, remediation and regulatory communication.",
+          "How do you keep a group-wide policy consistent while respecting local regulatory differences between EU entities?",
+          "What does effective second-line challenge of first-line KYC/EDD operations look like in practice?",
+          "How would you use data or automation to monitor policy adherence across many entities?",
+          "Tell us about a time you had to push back on a business stakeholder over a FinCrime risk decision."
+        ],
+        "toAsk": [
+          "How is ownership split between the group FinCrime policy team and entity MLROs, and where do most escalations come from today?",
+          "Which entities or products currently carry the highest FinCrime risk in your assessment?",
+          "How does the 2LoD team use automation or data tooling for oversight today?"
+        ]
+      }
     }
   ]
 }
