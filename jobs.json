@@ -8903,6 +8903,168 @@
           "How does the 2LoD team use automation or data tooling for oversight today?"
         ]
       }
+    },
+    {
+      "id": "revolut-fcc-assurance-manager-remote-5b0af960-2026-12",
+      "title": "Financial Crime Compliance Assurance Manager",
+      "company": "Revolut",
+      "location": "Remote: Lithuania, Poland, Portugal, Spain",
+      "url": "https://www.revolut.com/careers/position/5b0af960-38b0-4c3f-b53f-2627ab92fbd4/",
+      "description": "Second-line assurance role that runs end-to-end reviews of FinCrime processes and controls with limited oversight, testing how well AML/KYC frameworks hold up in practice. Listed pay for Poland is PLN 17,000-23,600 gross per month. Some aggregator copies are older, so the posting may have closed. The page could not be opened directly (bot check), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 3,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nAn assurance review is only useful if the reviewer understands how the control actually runs day to day. I have spent 8+ years running and checking KYC/AML controls from the inside.\n\nAs Compliance Operations Manager at Pliant, I own end-to-end KYC due diligence and EDD for corporate clients, apply four-eyes review to case work, and help automate those workflows with our internal AI team. At J.P. Morgan I performed due diligence across Corporate, Financial Institution and listed-company risk tiers. At PwC I built AML risk ratings and delivered internal AML/KYC training. At Moonfare I co-led the ongoing due-diligence review project, which meant re-testing a whole population of client files against updated standards.\n\nThat combination fits assurance work well. I know where KYC files typically fail, how to sample and test a process rather than individual cases, and how to write findings that operations teams can act on. I also use Excel and SQL to work with data at scale. I am a native Polish speaker, fluent in English, and comfortable working remotely.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you would plan and scope an end-to-end assurance review of a KYC/EDD process.",
+          "How do you choose a sample size and testing approach for a FinCrime control, and how do you rate the severity of findings?",
+          "Tell us about a time a review you ran found a systemic issue rather than isolated errors. What did you do?",
+          "How would you use data analytics or automated queries to make assurance testing more efficient?",
+          "How do you handle pushback from a first-line owner who disagrees with your finding?",
+          "Which FinCrime risks do you think are hardest to assure in a fast-growing digital bank?"
+        ],
+        "toAsk": [
+          "Which FinCrime processes are in scope for assurance next year, and how is the review plan prioritised?",
+          "How much of the testing is data-driven today, and what tooling does the team use?",
+          "How are assurance findings tracked to remediation, and who owns sign-off on closure?"
+        ]
+      },
+      "datePosted": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "revolut-fincrime-risk-manager-wealth-trading-remote-7e1193f9-2026-12",
+      "title": "FinCrime Risk Manager (Wealth & Trading)",
+      "company": "Revolut",
+      "location": "Remote: Poland (Revolut offices in Kraków, Barcelona, Lisbon, Madrid)",
+      "url": "https://www.revolut.com/careers/position/7e1193f9-5724-459f-842c-605b61220adb/",
+      "description": "Works with first-line FinCrime teams in Wealth & Trading to design and improve AML controls that are safe and effective. Listed pay for Poland is PLN 20,900-25,800 gross per month. The page could not be opened directly (bot check), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nGood AML controls in a trading business have to stop real risk without slowing every customer down. I have worked on both sides of that balance for 8+ years.\n\nAt Moonfare, a private-markets investment platform, I guided institutional investors through KYC/AML documentation and co-led the ongoing due-diligence review project. As Compliance Operations Manager at Pliant, I run end-to-end KYC and EDD for corporate clients and help automate those workflows with our internal AI team. Earlier, at J.P. Morgan and PwC, I handled due diligence across several risk tiers and built AML risk ratings for individuals and entities. At State Street and Refinitiv I worked with investment-activity reconciliations and fund-holdings data, so trading products and data are familiar ground.\n\nI can help your first-line teams turn risk assessments into practical controls, measure whether they work, and automate the manual steps. I am a native Polish speaker, fluent in English, and comfortable working remotely.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which money-laundering typologies are most relevant to retail wealth and trading products, and how would you control for them?",
+          "How would you assess whether an existing AML control is both effective and proportionate?",
+          "Describe a control or process you redesigned. How did you measure the improvement?",
+          "How do you work with first-line teams who see controls as friction for customers?",
+          "What role can automation or AI play in first-line AML controls for a trading platform?",
+          "Tell us about a time you had to make a risk decision with incomplete information."
+        ],
+        "toAsk": [
+          "Which Wealth & Trading products or markets are currently the main focus for control improvements?",
+          "How is the split between first-line FinCrime teams and this role defined in practice?",
+          "What does success look like for this role in the first six months?"
+        ]
+      },
+      "datePosted": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "revolut-fincrime-risk-manager-correspondent-banking-remote-d8bba57c-2026-12",
+      "title": "FinCrime Risk Manager (Correspondent Banking)",
+      "company": "Revolut",
+      "location": "Remote: Poland, Portugal, Spain, UAE",
+      "url": "https://www.revolut.com/careers/position/d8bba57c-5088-48f0-8a75-2b675ae4fd3c/",
+      "description": "Oversees due diligence and risk-based decisions on Revolut's banking partners, working with first- and second-line stakeholders across several jurisdictions. Asks for 5+ years in FinCrime compliance or risk, including 3+ years in correspondent banking. The page could not be opened directly (bot check), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nCorrespondent banking risk comes down to judging another institution's controls quickly and defensibly. Much of my 8+ years in KYC has been spent doing exactly that for financial-institution clients.\n\nAt J.P. Morgan I performed due diligence across Corporate, Financial Institution and listed-company risk tiers for a global portfolio. At PwC I built KYC profiles and AML risk ratings for legal entities and spent six months on site with a Dutch client. As Compliance Operations Manager at Pliant, I lead end-to-end KYC and EDD for corporate clients, manage regulatory escalations, and help automate those workflows with our internal AI team.\n\nI am used to reviewing ownership structures, AML programmes and adverse media for regulated counterparties, and to documenting clear risk decisions for senior approval. I would bring that discipline, plus strong data skills (Excel, SQL), to ongoing oversight of your banking partners. I am a native Polish speaker, fluent in English, and comfortable working remotely.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess a respondent or partner bank's AML programme? Which parts of the Wolfsberg questionnaire matter most to you?",
+          "Walk us through a financial-institution due diligence case you escalated, and the outcome.",
+          "What red flags would lead you to recommend exiting a banking relationship?",
+          "How do you calibrate ongoing monitoring of partners by risk level?",
+          "How do you handle disagreement with a business team that wants to keep a high-risk partner?",
+          "How could automation support periodic reviews of banking partners?"
+        ],
+        "toAsk": [
+          "How many banking partners does the team oversee, and how is the portfolio split by risk tier?",
+          "Which jurisdictions currently drive the most risk or regulatory attention?",
+          "How does this role interact with the Financial Crime Compliance Manager for correspondent banking?"
+        ]
+      },
+      "datePosted": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "revolut-business-risk-manager-fincrime-remote-00b04181-2026-12",
+      "title": "Business Risk Manager (FinCrime)",
+      "company": "Revolut",
+      "location": "Remote: India, Poland, Portugal, Spain, UAE",
+      "url": "https://www.revolut.com/careers/position/00b04181-7436-4cad-8928-1592f3077f0d/",
+      "description": "First-line FinCrime business risk manager responsible for identifying, assessing and controlling financial-crime risk in the business's own processes. Revolut has several postings with this title, and some mirrors are marked closed. The page could not be opened directly (bot check), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nA first-line FinCrime risk manager needs to understand how operational processes really run, not just how policy says they should. That is where I have spent most of my 8+ years.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC and EDD for corporate clients, manage regulatory escalations, and help automate compliance workflows with our internal AI team. At Moonfare I co-led the ongoing due-diligence review project and worked with cross-functional stakeholders on automation improvements. At J.P. Morgan and PwC I handled due diligence across multiple risk tiers, built AML risk ratings and delivered internal AML/KYC training.\n\nI can map FinCrime risks to concrete process steps, design controls that operations teams will actually follow, and use data (Excel, SQL) and automation to monitor whether they work. I am a native Polish speaker, fluent in English, and comfortable working remotely.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you build a first-line FinCrime risk and control assessment for a new product?",
+          "Give an example of a process weakness you identified and the control you put in place.",
+          "Which KRIs would you track to show that first-line FinCrime controls are working?",
+          "How have you used automation or AI to reduce manual effort in compliance operations?",
+          "How do you keep the relationship with second line constructive while challenging their requirements?",
+          "Tell us about a time you had to influence senior stakeholders without direct authority."
+        ],
+        "toAsk": [
+          "Which business areas would this role cover, and where are the biggest FinCrime control gaps today?",
+          "How mature is the first-line risk and control self-assessment process?",
+          "How does the team use automation or data tooling for control monitoring?"
+        ]
+      },
+      "datePosted": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "revolut-fcc-investigation-expert-wealth-trading-remote-d63d8770-2026-12",
+      "title": "Financial Crime Compliance Investigation Expert (Wealth & Trading)",
+      "company": "Revolut",
+      "location": "Remote: Lithuania, Poland",
+      "url": "https://www.revolut.com/careers/position/d63d8770-e018-4619-b46b-feca0a4fafed/",
+      "description": "Senior investigator role running risk-based investigations and EDD for Wealth & Trading customers, with authority to make the final decision on whether to accept the risk. The page could not be opened directly (bot check), so this was confirmed from search results only.",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nMaking the final call on a high-risk customer requires sound EDD and the confidence to document a clear decision. I have done both for 8+ years.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence and EDD for corporate clients and manage regulatory escalations. At Moonfare, a private-markets investment platform, I worked through KYC/AML documentation with institutional and high-net-worth investors and co-led the ongoing due-diligence review project. At J.P. Morgan I performed due diligence across multiple risk tiers. At PwC I built AML risk ratings for individuals and legal entities.\n\nI am experienced with source-of-wealth and source-of-funds analysis, PEP and adverse-media screening, and complex ownership structures. I write risk rationales that stand up to review. My background at State Street and Refinitiv also means investment products and trading data are familiar. I am a native Polish speaker, fluent in English, and comfortable working remotely.\n\nI would welcome the chance to discuss the role.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you verify source of wealth for a high-net-worth investor with complex holdings.",
+          "Which red flags are specific to wealth and trading customers compared with retail banking?",
+          "Describe a case where you decided to reject or exit a customer. How did you justify it?",
+          "How do you balance thoroughness with case throughput when investigating?",
+          "How do you decide when an investigation should become a suspicious activity report?",
+          "How could automation support EDD investigations without weakening judgement?"
+        ],
+        "toAsk": [
+          "What share of cases reach this team after automated screening, and what typically triggers them?",
+          "How are risk-acceptance decisions reviewed or quality-checked?",
+          "How does the team work with the Wealth & Trading FinCrime risk and compliance managers?"
+        ]
+      },
+      "datePosted": "2026-12-11",
+      "verified": false
     }
   ]
 }
