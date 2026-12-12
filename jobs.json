@@ -9065,6 +9065,136 @@
       },
       "datePosted": "2026-12-11",
       "verified": false
+    },
+    {
+      "id": "fiserv-senior-aml-analyst-first-line-remote-de-r10408452-2026-12",
+      "title": "Senior AML Analyst (m/w/d) – First Line",
+      "company": "Fiserv",
+      "location": "Remote, Germany (listed under Berlin)",
+      "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-Germany/Senior-AML-Analyst--m-w-d----First-Line_R-10408452",
+      "description": "Senior first-line AML role handling complex KYC, CDD and EDD cases for merchants and corporate clients, including UBO and ownership-structure analysis, sanctions/PEP/adverse-media hits and escalation of suspicious activity, plus coaching less experienced colleagues. Requires 5+ years in AML/KYC and business-fluent German and English.",
+      "placement": "berlin-based",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-08",
+      "verified": true,
+      "coverLetterDraft": "Dear Fiserv Hiring Team,\n\nYour Senior AML Analyst role centres on complex merchant and corporate due diligence: unpicking ownership structures, validating screening hits and documenting risk-based decisions. That is the core of my last 8+ years.\n\nAs Compliance Operations Manager at Pliant, a Berlin card-issuing fintech, I lead end-to-end KYC due diligence for corporate clients, including EDD and regulatory escalations. At J.P. Morgan I performed due diligence across corporate, financial-institution and listed-company clients in several risk tiers. At PwC I built KYC profiles and AML risk ratings for legal entities and delivered internal AML/KYC training.\n\nTwo things I would add beyond case work. First, I help drive AI-assisted automation of compliance workflows, which is relevant to your goal of developing onboarding processes and controls. Second, I enjoy coaching and quality-reviewing colleagues' cases. My German is at B1 and improving toward B2, and I am comfortable working with German registry and corporate documents.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you identify the UBO of a merchant with a multi-layered, cross-border holding structure.",
+          "How do you decide whether a potential sanctions or PEP hit is a true match, and how do you document it?",
+          "Which merchant-acquiring red flags would make you escalate a case or file a suspicious activity report?",
+          "Describe a complex case where you disagreed with the commercial team. How did you resolve it?",
+          "How do you coach a less experienced analyst whose case files keep coming back with gaps?",
+          "Where would you apply automation in merchant onboarding without weakening the risk-based assessment?"
+        ],
+        "toAsk": [
+          "What share of merchant onboarding cases reach the senior level, and what typically makes them complex?",
+          "How is the first-line AML team expected to contribute to control and risk-model improvements in the first year?",
+          "Since the role is remote in Germany, how does the team handle collaboration and four-eyes review?"
+        ]
+      }
+    },
+    {
+      "id": "soprasteria-manager-afc-models-analytics-transformation-berlin-744000164748419-2026-12",
+      "title": "Manager Anti-Financial Crime – Models, Analytics & Transformation (m/w/d)",
+      "company": "Sopra Steria (Sopra Steria Next)",
+      "location": "Germany-wide hybrid (incl. Berlin office)",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164748419--manager-anti-financial-crime-models-analytics-transformation-m-w-d-",
+      "description": "Consulting manager role leading AFC transformation and remediation projects for financial institutions. It covers designing and tuning monitoring scenarios, rules, risk classification and thresholds, running model-effectiveness analyses, and building AI-supported solutions and automation. Requires German at C1 or above.",
+      "placement": "berlin-based",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-02",
+      "verified": true,
+      "coverLetterDraft": "Dear Sopra Steria Next Team,\n\nYour role combines anti-financial-crime expertise with data and AI to make AFC functions more effective. That is the direction I have taken my career.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients. I am part of an internal AI team automating compliance workflows, so I translate operational requirements into automated solutions and judge where AI genuinely adds value. At Moonfare I co-led an ongoing due-diligence review project and shaped automation improvements with cross-functional stakeholders.\n\nMy analytical base supports the model side of the role. I hold a Bachelor's in Mathematics and a Master's in Finance and Accounting. I worked as a data analyst at Refinitiv and built AML risk ratings at PwC. I also understand how alert volumes, false positives and risk coverage look from the operations floor, because I have worked those queues.\n\nMy German is B1, progressing to B2. I am open about that, and I am working on it actively.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether a transaction-monitoring scenario is effective? Which metrics beyond the false-positive rate matter?",
+          "Describe how you would structure a threshold-tuning exercise so that it holds up under BaFin or audit review.",
+          "Give an example of AI or automation you introduced in a compliance process. How did you measure its value and control its risks?",
+          "How would you lead a remediation project where the client's data quality is poor?",
+          "How do you explain model limitations to a non-technical MLRO or management board?",
+          "Tell us about a time you steered an interdisciplinary team toward a deadline."
+        ],
+        "toAsk": [
+          "Which client types and AFC model topics make up most of the current project pipeline?",
+          "How much of the work is hands-on analysis compared with project leadership and client management?",
+          "Given the C1 German requirement, are there English-language engagements where I could contribute while my German improves?"
+        ]
+      }
+    },
+    {
+      "id": "accenture-aml-tm-analyst-warsaw-25076106-2026-12",
+      "title": "AML / Transaction Monitoring Analyst",
+      "company": "Accenture",
+      "location": "Warsaw, Poland",
+      "url": "https://www.efinancialcareers.com/jobs-Poland-Warsaw-AML__Transaction_Monitoring_Analyst.id25076106",
+      "description": "Consulting role in Accenture's Market Wide Risk practice, improving clients' AML and transaction-monitoring processes and implementing financial-crime platforms such as Actimize, Fenergo and Quantexa with analytics, AI and automation. Requires 4+ years in AML/TM and English plus German, Spanish or French.",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "ai-automation",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-12",
+      "verified": true,
+      "coverLetterDraft": "Dear Accenture Risk Practice Team,\n\nThis role sits where AML operations meet technology and process improvement. That is the work I want to do more of.\n\nI have 8+ years in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead corporate KYC due diligence and am part of an internal AI team automating compliance workflows. At PwC, I built AML risk ratings for individuals and legal entities. I also spent six months on site with a client in the Netherlands, so I know the consulting delivery model. At J.P. Morgan, I performed due diligence across corporate and financial-institution clients.\n\nI combine this with a data background: a Bachelor's in Mathematics, Refinitiv data analysis, and reconciliation work at State Street. That helps me analyse transactional data, spot patterns and turn findings into process changes a client can adopt.\n\nI am a native Polish speaker, fluent in English, with German at B1 progressing to B2.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you diagnose why a client's transaction-monitoring system produces a 98% false-positive rate?",
+          "Which typologies would you prioritise when designing TM scenarios for a retail bank compared with a payments firm?",
+          "Where can AI or machine learning realistically help in AML alert handling, and where should humans stay in the loop?",
+          "Tell us about a process improvement you delivered in a compliance operation and how you measured it.",
+          "Describe your client-facing experience at PwC. How did you handle a demanding stakeholder?",
+          "Which financial-crime platforms have you worked with, and how quickly do you learn a new one?"
+        ],
+        "toAsk": [
+          "Which clients and platforms (Actimize, Fenergo, Quantexa) are the current Warsaw projects focused on?",
+          "How is the work split between advisory and hands-on operational delivery such as alert handling or QA?",
+          "What does the progression path to Consultant or Manager look like in the Market Wide Risk practice?"
+        ]
+      }
+    },
+    {
+      "id": "astek-pm-aml-compliance-warszawa-2026-12",
+      "title": "Project Manager – AML / Compliance (K/M)",
+      "company": "ASTEK Polska (financial-services client)",
+      "location": "Warsaw, Poland (hybrid)",
+      "url": "https://nofluffjobs.com/pl/job/project-manager-aml-compliance-k-m-astek-polska-warszawa",
+      "description": "Senior hybrid B2B role (PLN 900-1,040 per day) leading medium-to-high-complexity AML, KYC, transaction-monitoring and fraud initiatives for a financial-services client. It covers turning regulatory requirements into delivery plans and coordinating teams across business units and legal entities. Polish is mandatory.",
+      "placement": "poland",
+      "tags": [
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-04",
+      "verified": true,
+      "coverLetterDraft": "Dear ASTEK Polska Team,\n\nThis role asks for someone who can turn AML and KYC regulatory requirements into concrete delivery plans and keep several teams moving toward them. I bring the subject-matter depth that makes that translation reliable.\n\nI have 8+ years in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end corporate KYC due diligence and help drive AI-based automation of compliance workflows with product and engineering colleagues. At Moonfare, I co-led the firm's ongoing due-diligence review project, coordinating cross-functional stakeholders on scope, timelines and automation improvements. Earlier roles at J.P. Morgan and PwC gave me hands-on experience of how KYC and TM processes work in large banks and in client delivery.\n\nI am comfortable presenting status and risks to management, escalating early, and keeping decisions consistent across teams. I am a native Polish speaker and fluent in English.\n\nI would welcome a conversation about the client's programme.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you turn a new AML regulatory requirement, such as an AMLR provision, into a delivery plan with clear owners?",
+          "Describe a cross-functional project you led. How did you manage dependencies and escalations?",
+          "What would you put in a steering-committee status report for an AML programme that is slipping?",
+          "How do you handle a business stakeholder who disagrees with a compliance requirement in scope?",
+          "Which KYC or transaction-monitoring process changes tend to be underestimated in effort?",
+          "What project-governance tools and methods are you most comfortable with?"
+        ],
+        "toAsk": [
+          "Which AML/KYC initiatives in the client's programme would I own first, and how mature are they?",
+          "How many legal entities and teams does the programme span, and who is the main sponsor?",
+          "What is the expected contract length and office presence for this B2B engagement?"
+        ]
+      }
     }
   ]
 }
