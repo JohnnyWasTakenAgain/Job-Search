@@ -9195,6 +9195,105 @@
           "What is the expected contract length and office presence for this B2B engagement?"
         ]
       }
+    },
+    {
+      "id": "jit-team-financial-crime-process-analyst-lodz-2026-12",
+      "title": "Financial Crime Process Analyst",
+      "company": "Jit Team (Nordic banking client)",
+      "location": "Łódź / Warsaw / Gdańsk / Gdynia, Poland (hybrid, 3 office days/week; B2B)",
+      "url": "https://rocketjobs.pl/oferta-pracy/jit-team-financial-crime-process-analyst-lodz-finanse-analiza",
+      "description": "Senior B2B role (PLN 1,000-1,300/day) designing, documenting and improving Financial Crime processes for a Nordic bank's Life & Pension products. It also covers training-needs analysis and quality-management governance. It requires 6+ years in financial crime investigations plus process-analysis experience.",
+      "placement": "poland",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-07",
+      "verified": true,
+      "coverLetterDraft": "Dear Jit Team,\n\nThis role sits where I have spent most of my career: making financial crime processes clear, consistent and trainable.\n\nI have 8+ years in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I run end-to-end corporate KYC due diligence and help redesign compliance workflows, including AI-driven automation, which starts with documenting exactly how a process works today. At Moonfare, I co-led the ongoing due-diligence review project and turned lessons from case work into updated procedures. At PwC, I built KYC profiles and AML risk ratings and delivered internal AML/KYC training, so I know how to turn a procedure into something analysts can apply consistently. My J.P. Morgan work across corporate, FI and listed-company risk tiers gave me a feel for where processes break under volume.\n\nI separate process, procedure, control and work instruction in practice, and I am comfortable running workshops with SMEs and Risk/Compliance stakeholders. I am a native Polish speaker and fluent in English.\n\nI would welcome a conversation about the Life & Pension scope.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you distinguish a process, a procedure, a control and a work instruction? Give an example from financial crime.",
+          "Walk us through how you would map an EDD or investigation workflow you have never seen before.",
+          "How would you run a training-needs analysis for a financial crime operations team?",
+          "Which financial crime risks are specific to life and pension products compared with retail banking?",
+          "Describe a time your documentation or process change measurably improved case quality.",
+          "How do you handle SMEs who disagree on how a process actually works?"
+        ],
+        "toAsk": [
+          "Which Financial Crime processes in Life & Pension are least documented today, and what triggered this project?",
+          "How will success be measured: audit findings, quality-check results, or training completion?",
+          "Will the documentation feed into any automation or tooling changes later in the programme?"
+        ]
+      }
+    },
+    {
+      "id": "jit-team-senior-pm-aml-tm-data-warszawa-2026-12",
+      "title": "Senior Project Manager (AML Transaction Monitoring & Data Initiatives)",
+      "company": "Jit Team (Nordic financial group client)",
+      "location": "Warsaw / Gdańsk / Gdynia / Łódź, Poland (hybrid, 3 office days/week; B2B)",
+      "url": "https://justjoin.it/job-offer/jit-team-senior-project-manager-aml-transaction-monitoring-data-initiatives--warszawa-pm",
+      "description": "Senior B2B role (PLN 900-1,200/day) leading delivery of AML and transaction-monitoring initiatives, covering data sourcing, reporting requirements and onboarding new regulatory requirements into existing processes. It asks for 6+ years of project management in banking with AML/TM/KYC domain knowledge.",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-10-27",
+      "verified": true,
+      "coverLetterDraft": "Dear Jit Team,\n\nYou are looking for a project lead who understands AML and transaction monitoring well enough to keep business, compliance and technology teams aligned. My strength is the domain side of that equation, combined with hands-on delivery of compliance process changes.\n\nI have 8+ years in KYC, AML and financial operations. At Pliant, I lead corporate KYC due diligence and help deliver AI-driven automation of compliance workflows with product and engineering colleagues, from defining requirements to rollout. At Moonfare, I co-led the firm's ongoing due-diligence review project and coordinated cross-functional stakeholders on scope and automation improvements. Earlier, at J.P. Morgan, PwC and Thomson Reuters, I worked with large KYC data sets and resolved data-quality discrepancies, which is directly relevant to TM data sourcing.\n\nI translate regulatory requirements into concrete process and data needs, and I escalate early. I am a native Polish speaker and fluent in English.\n\nI would welcome a conversation about the programme.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you scope a project to onboard a new data source into a transaction-monitoring system?",
+          "Which data-quality issues most often undermine TM alert quality, and how would you surface them early?",
+          "Describe a cross-functional compliance project you delivered. How did you handle slipping dependencies?",
+          "How would you turn an AMLR requirement into user stories that engineering can deliver?",
+          "What would you include in a steering-committee status report for an AML data initiative?",
+          "Tell us about a time you had to push back on a stakeholder's scope request."
+        ],
+        "toAsk": [
+          "Which TM data-sourcing gaps are the highest priority for the client, and how were they identified?",
+          "How is delivery split between this role, the Programme Manager and the workstream leads?",
+          "Is there room to introduce automation or analytics tooling into reporting as part of this work?"
+        ]
+      }
+    },
+    {
+      "id": "emagine-amla-project-manager-warszawa-2026-12",
+      "title": "AMLA Project Manager",
+      "company": "emagine Polska (banking client)",
+      "location": "Warsaw / Łódź / Gdańsk / Gdynia, Poland (hybrid, 3 onsite / 2 remote; B2B)",
+      "url": "https://justjoin.it/job-offer/emagine-polska-amla-project-manager-warszawa-pm",
+      "description": "Long-term B2B role (up to PLN 140/h) leading AMLA/AMLR initiatives at a bank, from hands-on delivery to programme oversight, across KYC, transaction monitoring, data sourcing and information sharing. It includes change and risk management and coaching teams. Applications close 25 Dec 2026.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-10-26",
+      "verified": true,
+      "coverLetterDraft": "Dear emagine Team,\n\nThe AMLA programme needs project leads who understand what the new requirements mean for KYC and monitoring operations, not only for the project plan. That is where I can add the most.\n\nI have 8+ years in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end corporate KYC due diligence and help drive AI-based automation of compliance workflows across product, engineering and operations. At Moonfare, I co-led the firm's ongoing due-diligence review project, coordinating stakeholders on scope, timelines and process improvements. My earlier roles at J.P. Morgan and PwC gave me first-hand experience of how CDD, EDD and risk rating run in large banks, and at PwC I trained analysts on AML/KYC standards.\n\nThe posting mentions coaching individuals and teams and coordinating interconnected areas. Both are central to how I work. I am a native Polish speaker and fluent in English.\n\nI would welcome a conversation about which AMLA workstream fits best.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which AMLR changes do you expect to have the biggest operational impact on KYC teams, and why?",
+          "How would you plan rollout of a new CDD requirement across several business areas and legal entities?",
+          "Describe how you have managed risks and escalations on a compliance change project.",
+          "How do you coach a team through a process change it does not initially support?",
+          "What governance and reporting setup would you put in place for an AMLA workstream?",
+          "Which of the listed areas (KYC/TM, data sourcing, information sharing, outsourcing) suits you best, and why?"
+        ],
+        "toAsk": [
+          "Which AMLA workstream is this hire intended for, and what stage is it at?",
+          "How does the bank split responsibility between project leads and its first- and second-line compliance owners?",
+          "Is automation or tooling change in scope, or is the focus purely on process and policy?"
+        ]
+      }
     }
   ]
 }
