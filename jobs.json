@@ -9638,6 +9638,104 @@
           "Which AI Act obligations is the bank prioritising for 2027?"
         ]
       }
+    },
+    {
+      "id": "credit-agricole-cib-deputy-head-compliance-berlin-2026-117697",
+      "title": "Compliance Generalist - Stellvertretender Leiter Compliance (w/m/d)",
+      "company": "Crédit Agricole CIB",
+      "location": "Berlin, Germany",
+      "url": "https://www.efinancialcareers.com/jobs-Germany-Berlin-Compliance_Generalist_-_Stellvertretender_Leiter_Compliance_W_-_M_-_D_HF.id25079202",
+      "description": "Deputy Head of Compliance for the Berlin branch: runs the AML/CTF programme (preventive controls, ongoing transaction monitoring), sanctions screening, MiFID and GDPR compliance, and reports to local management and Paris HQ. Requires multi-year AML/CFT and sanctions experience plus fluent German and English (French a plus).",
+      "placement": "berlin-based",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-11-25",
+      "verified": true,
+      "coverLetterDraft": "Dear Crédit Agricole CIB Hiring Team,\n\nYour deputy head role combines running the AML/CTF programme with covering the Head of Compliance. That is a step up from what I do today, and close to it.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients, own regulatory escalations, and drive AI-based automation of our compliance workflows. Before that, I co-led Moonfare's ongoing due-diligence review project and performed multi-tier due diligence on corporate and financial-institution clients at J.P. Morgan. At PwC, I built AML risk ratings and delivered internal AML/KYC training.\n\nI have eight years in KYC, AML and sanctions screening across banks and fintechs, a Master's in Finance and Accounting, fluent English and native Polish. My German is at B1 and moving to B2, and I am being upfront about that because you require fluent German. I would bring a practical, controls-first approach to transaction monitoring and screening, and an eye for where automation can strengthen a small branch team.\n\nI would welcome a conversation.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you structure the AML/CTF risk assessment for a CIB branch whose clients are mainly corporates and financial institutions?",
+          "Walk us through how you would tune transaction monitoring scenarios for a wholesale banking client base without flooding the team with false positives.",
+          "A sanctions screening hit involves a counterparty with indirect ownership by a listed person. How do you assess it, and when do you escalate?",
+          "How would you split compliance reporting between local German management (BaFin expectations) and Paris HQ?",
+          "Tell us about a time you had to stand in for your manager on a regulatory decision. How did you handle it?",
+          "Your German is B1. How would you manage German-language regulatory correspondence in the meantime?"
+        ],
+        "toAsk": [
+          "How is compliance work split between the Head of Compliance and the deputy day to day, and how large is the Berlin team?",
+          "Which AML monitoring and screening systems does the branch use, and are they run locally or centrally from Paris?",
+          "What did the last BaFin or internal audit review flag for the branch, and what is the remediation priority for the next year?"
+        ]
+      }
+    },
+    {
+      "id": "alior-leasing-ekspert-aml-cft-amlro-krakow-katowice-2026-12",
+      "title": "Ekspert ds. AML i CFT (AMLRO)",
+      "company": "Alior Leasing Sp. z o.o.",
+      "location": "Kraków or Katowice, Poland",
+      "url": "https://pl.linkedin.com/jobs/view/4501978692",
+      "description": "Expert-level AML/CFT role at Alior Bank's leasing arm: monitoring and analysing AML/CFT processes, identifying and reporting risks, drafting policies and procedures, reviewing clients and transactions, regulatory reporting, staff training, and supporting AML monitoring tooling projects. Requires 3+ years in AML/CFT, compliance or regulatory risk, plus KYC/CDD and transaction-monitoring knowledge.",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-14",
+      "verified": true,
+      "coverLetterDraft": "Szanowni Państwo,\n\nI am applying for the AML/CFT Expert (AMLRO) role at Alior Leasing. The role spans risk identification, procedures, client and transaction review, and staff training, and I have done each of these in regulated institutions.\n\nAt Pliant, as Compliance Operations Manager, I lead end-to-end KYC/CDD and EDD for corporate clients, manage regulatory escalations, and build AI-driven automation into compliance workflows. At PwC, I built AML risk ratings for individuals and legal entities and ran internal AML/KYC training. At J.P. Morgan, I handled due diligence across risk tiers for corporates and financial institutions, and at Moonfare I co-led an ongoing due-diligence review project.\n\nLeasing and factoring clients raise specific risks: asset-based structures, third-party payments and complex ownership. I would apply eight years of KYC and AML experience to them, together with a practical interest in improving monitoring tools. I am a native Polish speaker, fluent in English, and hold a Master's in Finance and Accounting.\n\nI would be glad to discuss how I can support the AMLRO function.\n\nZ poważaniem,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "What ML/TF typologies are specific to leasing and factoring, and how would you reflect them in the client risk assessment?",
+          "How would you update AML/CFT procedures to meet the new EU AMLR requirements before 2027?",
+          "Describe how you assess beneficial ownership for a corporate lessee with a multi-layered structure.",
+          "What would you put in a GIIF reporting process to make sure suspicious transactions are reported on time and completely?",
+          "Tell us about AML training you delivered. How did you measure whether it worked?",
+          "Give an example of process improvement or automation you introduced into a compliance workflow."
+        ],
+        "toAsk": [
+          "How is the AMLRO function split between Alior Leasing and the Alior Bank group compliance team?",
+          "Which AML monitoring tools does the company use now, and which tooling projects is this role expected to support?",
+          "What are the main AML/CFT priorities for 2027, for example AMLR readiness or remediating earlier review findings?"
+        ]
+      }
+    },
+    {
+      "id": "vivid-transaction-monitoring-assistant-team-lead-remote-2936009",
+      "title": "Transaction Monitoring Assistant Team Lead",
+      "company": "Vivid Money",
+      "location": "Remote (Europe)",
+      "url": "https://vivid.jobs.personio.de/job/2936009",
+      "description": "Temporary full-time remote role as assistant lead of Vivid's transaction monitoring team: investigating complex fiat, card and crypto alerts, running periodic and trigger-based reviews of high-risk customers, drafting SARs/STRs for the MLRO, and feeding findings into rule tuning. Requires 3+ years in TM/AML investigations; building AI agents or automated alert-triage routines is a stated plus.",
+      "placement": "remote-europe",
+      "tags": [
+        "lead-plus",
+        "ai-automation",
+        "startup"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-14",
+      "verified": true,
+      "coverLetterDraft": "Dear Vivid Hiring Team,\n\nYour Transaction Monitoring Assistant Team Lead posting lists building AI agents and automated routines for alert triage as a plus. That is the part of my current job I care about most.\n\nAs Compliance Operations Manager at Pliant, a Berlin card-issuing fintech, I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team that automates compliance workflows. I also handle the escalations that come out of high-risk reviews. Before Pliant, I co-led Moonfare's ongoing due-diligence review project. At J.P. Morgan and PwC I reviewed clients across risk tiers and built AML risk ratings.\n\nThe role combines investigating complex alerts, preparing SAR drafts for the MLRO, and feeding findings back into rule tuning. I can do the casework, and I can also help the team reduce false positives through structured triage and automation. I have eight years in KYC and AML and speak fluent English, native Polish and German at B1.\n\nI would welcome a conversation.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you investigate a crypto-to-fiat alert where funds arrive from a high-risk exchange.",
+          "Which typologies are specific to gaming and betting payments, and how would you spot them in card data?",
+          "How would you design an AI-assisted triage step for TM alerts, and which human-oversight controls would you keep?",
+          "How do you decide whether a case reaches the SAR threshold, and what makes a SAR draft strong for the MLRO?",
+          "As an assistant team lead, how would you handle a teammate whose case quality keeps falling short?",
+          "Give an example of investigation findings that led to a change in monitoring rules."
+        ],
+        "toAsk": [
+          "How long is the temporary contract, and is there a path to a permanent role?",
+          "Which TM system does Vivid use, and how much freedom does the team have to build its own automation or AI tools on top of it?",
+          "What are the current alert volume and false-positive rate, and what improvement would count as success in this role?"
+        ]
+      }
     }
   ]
 }
