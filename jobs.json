@@ -10121,6 +10121,39 @@
           "How does QA work with the compliance team on regulated journeys?"
         ]
       }
+    },
+    {
+      "id": "tp-polska-kyc-ops-assistant-manager-warsaw-1dmphs",
+      "title": "KYC Operations Assistant Manager",
+      "company": "TP Polska",
+      "location": "Warsaw, Poland (Mokotów, on-site)",
+      "url": "https://www.olx.pl/oferta/praca/kyc-operations-assistant-manager-CID4-ID1dmPhs.html",
+      "description": "Supports the Operations Manager of a KYC/AML outsourcing operation: manages Team Leaders and Analysts, owns KPI/SLA tracking, quality and regulatory standards, and takes part in client calibration meetings and escalations. On-site in Warsaw, employment contract; a BPO/SSC setting rather than an in-house bank or fintech.",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "qa",
+        "lead-plus"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-04",
+      "verified": true,
+      "coverLetterDraft": "Dear TP Polska Hiring Team,\n\nYour KYC Operations Assistant Manager role combines leading Team Leaders and Analysts with owning KPIs, SLAs and quality standards, and taking part in client calibration. That matches what I do now.\n\nAs Compliance Operations Manager at Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows, which is how I approach staffing and throughput problems: fix the process before adding headcount. At Moonfare I co-led the ongoing due-diligence review project, setting review criteria and checking files against them. At J.P. Morgan I worked across risk tiers for Corporate, Financial Institution and Publicly Traded clients under a four-eyes model, and at PwC I delivered internal AML/KYC training and spent six months on-site with a client, which taught me how to manage client expectations in an outsourced setup.\n\nI am a native Polish speaker with fluent English, and I would bring 8+ years of KYC/AML experience to your Warsaw team.\n\nI would welcome a conversation.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you set up KPIs and SLAs for a KYC team, and what would you do when a team misses them for several weeks?",
+          "How do you run a calibration meeting with a client when their reviewers and ours disagree on a case outcome?",
+          "Walk us through how you would review a high-risk corporate onboarding file with a complex ownership structure.",
+          "How do you develop Team Leaders so they can handle escalations without you?",
+          "Tell us about a process improvement you introduced that reduced handling time without hurting quality.",
+          "How would you plan staffing and training when a client increases volumes at short notice?"
+        ],
+        "toAsk": [
+          "Which clients and KYC processes (onboarding, periodic review, remediation) does this team cover, and how are quality targets agreed with them?",
+          "How many Team Leaders and Analysts would report into this role, and how is the work split with the Operations Manager?",
+          "What tooling and automation does the team use today, and is there room to introduce AI-assisted review?"
+        ]
+      }
     }
   ]
 }
