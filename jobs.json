@@ -10154,6 +10154,103 @@
           "What tooling and automation does the team use today, and is there room to introduce AI-assisted review?"
         ]
       }
+    },
+    {
+      "id": "capco-business-analyst-kyc-aml-krakow-8456858",
+      "title": "Business Analyst - KYC/AML",
+      "company": "Capco Poland",
+      "location": "Kraków, Poland (hybrid)",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8456858",
+      "description": "Senior business analyst (6+ years) on a bank KYC/AML transformation programme: translating compliance needs into requirements, assessing the impact of changes on processes, data and systems, and working with the transformation lead to deliver change. A consulting role on the change side of KYC/AML rather than case work.",
+      "fit": 2,
+      "datePosted": "2026-12-07",
+      "verified": true,
+      "coverLetterDraft": "Dear Capco Hiring Team,\n\nYour Business Analyst – KYC/AML role asks for someone who can turn regulatory requirements into workable process and system changes. I have spent 8+ years on the operational side of those requirements, and I now work on changing them.\n\nAs Compliance Operations Manager at Pliant I run end-to-end corporate KYC and sit in an internal AI team automating compliance workflows: mapping the current process, defining what the tool must do, and testing it against real cases. At Moonfare I co-led an ongoing due-diligence review project with cross-functional stakeholders, and at J.P. Morgan I reviewed Corporate, Financial Institution and Publicly Traded clients across risk tiers, so I know where KYC processes break in large banks. My Thomson Reuters data work and SQL fundamentals help me trace requirements down to data.\n\nI am a native Polish speaker with fluent English, based for a Kraków hybrid role. I would welcome a conversation.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you would gather and document requirements for a new KYC periodic-review workflow in a global bank.",
+          "How would you assess the impact of a change request (e.g. a new EDD trigger) on process, data, systems and timeline?",
+          "Tell us about a time you had to reconcile conflicting requirements from compliance and operations stakeholders.",
+          "Which parts of the KYC lifecycle are best suited to automation, and where would you keep human review?",
+          "How do you run a requirements workshop with senior stakeholders who disagree?",
+          "How do you work in Agile versus Waterfall delivery on a regulatory programme?"
+        ],
+        "toAsk": [
+          "Which client and which part of the KYC/AML lifecycle is this transformation programme focused on?",
+          "How is the BA role split between Capco and the client's own change team, and who signs off requirements?",
+          "What does progression from this role towards a lead or SME position look like at Capco Poland?"
+        ]
+      }
+    },
+    {
+      "id": "payabl-client-due-diligence-manager-krakow-a218ae04b3",
+      "title": "Client Due Diligence Manager (Onboarding)",
+      "company": "payabl.",
+      "location": "Kraków, Poland (hybrid) or Limassol, Cyprus",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "startup"
+      ],
+      "url": "https://apply.workable.com/payabl/j/A218AE04B3/",
+      "description": "Payments/e-money fintech: owns end-to-end CDD for new merchants and partners, approves low/medium-risk cases and escalates high-risk ones to MLROs, and helps standardise the global onboarding process. Requires 5+ years in AML/CDD; the posting is primarily for Cyprus but lists Kraków (hybrid) as a location.",
+      "fit": 2,
+      "datePosted": "2026-07-06",
+      "verified": true,
+      "coverLetterDraft": "Dear payabl. Hiring Team,\n\nYour Client Due Diligence Manager role centres on standardising onboarding across products and entities while personally handling complex merchant cases. I do both today.\n\nAs Compliance Operations Manager at Pliant I lead end-to-end KYC due diligence for corporate clients, decide on low- and medium-risk cases, escalate the complex ones with a written rationale, and work in an internal AI team automating parts of the onboarding workflow. At J.P. Morgan I reviewed Corporate, Financial Institution and Publicly Traded clients across risk tiers, and at PwC I built KYC profiles and AML risk ratings for individuals and legal entities. At Moonfare I guided institutional clients through KYC documentation, which is the client-facing part of this role.\n\nI bring 8+ years of KYC/AML experience, PEP and adverse-media screening, and fluent English with native Polish, and I am interested in the Kraków option. I would welcome a conversation.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through your review of a high-risk merchant with a multi-layered ownership structure in a higher-risk MCC.",
+          "Where do you draw the line between approving a medium-risk merchant yourself and escalating to the MLRO?",
+          "How would you standardise onboarding across several entities and products that currently run different processes?",
+          "How do you keep a merchant engaged when onboarding stalls on missing documents?",
+          "Tell us about a case where you identified something that led to a SAR or a declined relationship.",
+          "Which onboarding steps would you automate first, and how would you measure the result?"
+        ],
+        "toAsk": [
+          "How many people in the CDD team would be in Kraków, and how is work split with Cyprus?",
+          "Which entities and licences does the onboarding process cover, and where are the biggest differences today?",
+          "What tooling (screening, case management, automation) does the CDD team use, and is there budget to change it?"
+        ]
+      }
+    },
+    {
+      "id": "bnp-paribas-aml-kyi-team-leader-krakow-5-2026-12",
+      "title": "AML/KYI Team Leader",
+      "company": "BNP Paribas (Securities Services / fund industry)",
+      "location": "Kraków, Poland (permanent, full-time)",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "url": "https://group.bnpparibas/en/careers/job-offer/aml-kyi-team-leader-5",
+      "description": "Leads a team that checks investor due-diligence documentation against KYI/AML policy, prepares periodic review scopes and management reporting, and coaches direct reports; asks for 4+ years of AML/KYC experience in corporate financial services or the fund industry. A separate requisition from the AML/KYI Team Leader already listed, with a French-language update dated 1 Dec 2026; seen only via search snippets because the careers site blocked direct loads.",
+      "fit": 3,
+      "datePosted": "2026-12-01",
+      "verified": false,
+      "coverLetterDraft": "Dear BNP Paribas Hiring Team,\n\nYour AML/KYI Team Leader role combines oversight of investor due diligence with day-to-day team leadership and coaching. That matches my last several years of work.\n\nAs Compliance Operations Manager at Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows. At Moonfare, a private-markets investment platform, I co-led the ongoing due-diligence review project and guided institutional investors through KYC/AML documentation, which is the fund-side investor work this team does. At J.P. Morgan I reviewed Corporate, Financial Institution and Publicly Traded clients across risk tiers under a four-eyes model, and at PwC I delivered internal AML/KYC training, which is how I approach coaching: clear standards, worked examples and regular feedback on real files.\n\nI bring 8+ years of KYC/AML experience, native Polish and fluent English. I would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you scope a periodic review for a fund investor portfolio with mixed risk ratings?",
+          "Walk us through how you would identify the ultimate beneficial owner behind a nominee or fund-of-funds investor.",
+          "How do you run quality checks on your team's KYI files without slowing throughput?",
+          "Tell us about a time you coached an underperforming analyst; what changed?",
+          "What management information would you report weekly to show the team's backlog, quality and risk?",
+          "Where do you see room for automation in investor onboarding and periodic review?"
+        ],
+        "toAsk": [
+          "How large is the team, how is it split between Warsaw and Kraków, and what is the mix of onboarding versus periodic review?",
+          "Which jurisdictions and fund types does the team cover, and which regulator's expectations drive the KYI policy?",
+          "Is there an ongoing project to automate document checks or screening, and would this role contribute to it?"
+        ]
+      }
     }
   ]
 }
