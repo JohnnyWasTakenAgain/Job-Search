@@ -10251,6 +10251,72 @@
           "Is there an ongoing project to automate document checks or screening, and would this role contribute to it?"
         ]
       }
+    },
+    {
+      "id": "finom-fincrime-risk-manager-fraud-aml-remote-poland-5084111101",
+      "title": "FinCrime Risk Manager (Fraud/AML) - Remote",
+      "company": "Finom",
+      "location": "Remote, Poland",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "startup"
+      ],
+      "url": "https://job-boards.eu.greenhouse.io/finom/jobs/5084111101",
+      "description": "Owns AML/TF/sanctions risk management end to end for an SME neobank serving DE/FR/IT/NL/ES: SIRA and risk appetite, KRIs to the Risk Committee, detection tuning with the team, account-closure methodology, and pushing AI tooling and automation into the function. Asks for 7+ years in FinCrime/fraud risk, 5+ in 2nd line or an equivalent risk-owning role.",
+      "fit": 3,
+      "datePosted": "2026-12-18",
+      "verified": true,
+      "coverLetterDraft": "Dear Finom Hiring Team,\n\nYou describe this role as hands-on risk ownership rather than advisory work, with a clear mandate to make the function more efficient through AI and automation. That is how I work now.\n\nAs Compliance Operations Manager at Pliant, a B2B card and payments fintech, I lead end-to-end KYC due diligence for corporate clients and sit in an internal AI team automating compliance workflows: defining the flow, testing outputs and measuring the effect. Before that I co-led Moonfare's ongoing due-diligence review, reviewed Corporate, FI and listed clients across risk tiers at J.P. Morgan under a four-eyes model, and built AML risk ratings for individuals and legal entities at PwC.\n\nI am comfortable in the data: advanced Excel, working SQL, and a mathematics and finance background that helps when judging whether a rule or model actually works. Your SME customer base across five EU markets matches the corporate and small-business risk I review daily.\n\nI am Polish-native, fluent in English with B1 German, and would welcome a conversation.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you would build the AML portion of a SIRA for a neobank serving freelancers and micro-SMEs across five EU markets.",
+          "An AML KRI has moved out of the green zone for two months. How do you diagnose the cause and what goes into your remediation plan?",
+          "How would you decide whether a transaction-monitoring rule is worth keeping? Which metrics and what backtesting would you use?",
+          "Describe a compliance process you automated or redesigned with AI tooling. How did you measure the result and control the risk of the tool itself?",
+          "How would you define account-closure criteria that minimise both wrongful closures and missed financial crime?",
+          "Tell us about a time you pushed back on a business or product decision on risk grounds. How did it end?"
+        ],
+        "toAsk": [
+          "Which parts of the AML control set are rule-based today versus model-driven, and where do you see the biggest gap in detection performance?",
+          "How is the work split between this role and the Fraud and CDD risk managers, and who owns the AI tooling roadmap?",
+          "Which regulator's expectations drive the SIRA, and what did the last supervisory review or audit flag?"
+        ]
+      }
+    },
+    {
+      "id": "capco-business-analyst-transaction-monitoring-warsaw-8457113",
+      "title": "Business Analyst - Transaction Monitoring",
+      "company": "Capco Poland",
+      "location": "Warsaw, Poland (hybrid, B2B contract)",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8457113",
+      "description": "Consulting BA role improving transaction-monitoring capability for a global payment service provider: requirements, rule/scenario and threshold optimisation, alert and false-positive analysis, data mapping and UAT, as part of Capco's AI and automation work. Asks for 3-5+ years as a BA in financial services or financial crime transformation with hands-on AML TM experience and SQL.",
+      "fit": 2,
+      "datePosted": "2026-12-07",
+      "verified": true,
+      "coverLetterDraft": "Dear Capco Hiring Team,\n\nYour Transaction Monitoring BA role asks for someone who can translate financial crime typologies and regulation into system requirements and then measure whether the controls work. I come at that from the operations side.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate payments clients and sit in an internal AI team automating compliance workflows, which means writing process flows, defining what good output looks like and testing it before rollout. At Moonfare I co-led the ongoing due-diligence review project and shaped automation changes with product and engineering. At J.P. Morgan and PwC I worked the cases that monitoring and risk rating produce, so I know what poor alert quality costs an operations team.\n\nI bring advanced Excel and working SQL, a Mathematics degree, and earlier data roles at Refinitiv and State Street reconciling large datasets. I am Polish-native and fluent in English, and the payments-sector focus of this engagement suits my background.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether a payment service provider's transaction-monitoring scenarios cover its merchant-acquiring typologies?",
+          "Alert volumes are high and the true-positive rate is low. Walk us through your analysis and the changes you would propose.",
+          "How do you turn a regulatory requirement into user stories and acceptance criteria an engineering team can build?",
+          "What data would you need for source-to-target mapping into a TM platform, and what data-quality checks would you run?",
+          "Tell us about a time you had to align compliance, operations and engineering stakeholders with conflicting priorities.",
+          "Where could AI or machine learning realistically improve transaction monitoring, and what are the risks?"
+        ],
+        "toAsk": [
+          "Which TM platform does the client use, and is the engagement focused on tuning the current setup or on a migration?",
+          "How do the AI and automation initiatives mentioned in the posting connect to this engagement?",
+          "How long is the engagement expected to run, and what happens on the B2B contract after it ends?"
+        ]
+      }
     }
   ]
 }
