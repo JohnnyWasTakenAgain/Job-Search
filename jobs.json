@@ -10317,6 +10317,327 @@
           "How long is the engagement expected to run, and what happens on the B2B contract after it ends?"
         ]
       }
+    },
+    {
+      "id": "pzu-kierownik-monitoringu-systemow-compliance-4502019021",
+      "title": "Kierowniczka / Kierownik Zespołu Monitoringu i Systemów Compliance",
+      "company": "PZU",
+      "location": "Warsaw, Poland (hybrid, 3 office days)",
+      "placement": "poland",
+      "tags": [
+        "compliance-leadership",
+        "ai-automation",
+        "lead-plus"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4502019021",
+      "description": "Leads the team running compliance monitoring and compliance IT systems for the PZU Group, including automation projects, low-code/AI tooling and AI governance monitoring. Asks for 10+ years in compliance, control, audit or risk with 3+ in management, plus hands-on Power Platform and Copilot, so the experience minimums are a stretch.",
+      "fit": 2,
+      "datePosted": "2026-12-17",
+      "verified": true,
+      "coverLetterDraft": "Dear PZU Compliance Team,\n\nThis role puts compliance monitoring and the automation of compliance processes under one manager. That combination is the work I am looking for.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows. I define what a process should produce, where human review has to stay and how we check the output. At Moonfare I co-led the ongoing due-diligence review project and shaped automation improvements with cross-functional stakeholders. At PwC I delivered internal AML/KYC training.\n\nI bring 8+ years in KYC, AML and financial operations across banks, fintechs and asset managers, a Mathematics degree and a Master's in Finance and Accounting. My background is AML/KYC rather than insurance compliance, and I would be glad to discuss how my experience compares with your management and tenure requirements. I am a native Polish speaker and fluent in English.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you build an annual compliance monitoring plan for an insurance group, and how would you prioritise tests?",
+          "Which compliance process would you automate first with Power Automate or AI Builder, and how would you control the risk?",
+          "How would you monitor AI systems for compliance with the EU AI Act and internal rules? Which indicators would you use?",
+          "What belongs in a non-compliance risk report for the Management Board and Supervisory Board?",
+          "Describe how you have led people or a project team through a change in process and quality standards.",
+          "Tell us about defining business requirements with IT and running UAT."
+        ],
+        "toAsk": [
+          "How large is the team, and how is its time split between monitoring and systems development?",
+          "Which low-code or AI solutions already run in Compliance, and which are still ideas?",
+          "Who owns AI governance across the PZU Group, and where does this team's remit end?"
+        ]
+      }
+    },
+    {
+      "id": "pzu-koordynator-administrator-systemu-aml-4502002700",
+      "title": "Koordynator - Administrator Biznesowy Systemu AML",
+      "company": "PZU",
+      "location": "Warsaw, Poland (hybrid, 3 office days)",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4502002700",
+      "description": "Business owner-style role for PZU's AML system: tuning analytical models and rules, designing monitoring scenarios, measuring model effectiveness and coordinating system changes. Asks for 4+ years of data analytics in financial services and practical SAS, including Enterprise Guide.",
+      "fit": 2,
+      "datePosted": "2026-12-17",
+      "verified": true,
+      "coverLetterDraft": "Dear PZU Compliance Team,\n\nYour AML system coordinator needs to understand both the money-laundering risk and the data behind each rule. I have worked on both sides.\n\nAt Pliant I lead KYC due diligence for corporate clients and automate compliance workflows as part of an internal AI team. At J.P. Morgan and PwC I handled due diligence across risk tiers and built AML risk ratings, so I know what a useful risk signal looks like to the analyst who receives it. Earlier, at Refinitiv and State Street, I maintained and reconciled large financial datasets and resolved discrepancies.\n\nI bring a Mathematics degree, advanced Excel and SQL fundamentals. I have not worked in SAS Enterprise Guide, but the underlying query and data logic is familiar and I would expect to learn the tool quickly. I am a native Polish speaker and fluent in English.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether an AML monitoring scenario is effective, and when would you change its threshold?",
+          "Which laundering typologies are specific to life and non-life insurance?",
+          "What is your experience with SAS or comparable analytical tools?",
+          "How would you document and test a change to an AML rule before it goes live?",
+          "How do you review a new product for AML/CFT requirements?",
+          "Tell us about a data anomaly you found and how you investigated it."
+        ],
+        "toAsk": [
+          "Which AML system is in use, and are major changes planned ahead of the AMLR?",
+          "How are model tuning decisions approved and documented today?"
+        ]
+      }
+    },
+    {
+      "id": "nexi-aml-officer-poland-4503969898",
+      "title": "AML Officer",
+      "company": "Nexi Group",
+      "location": "Warsaw, Kraków, Poznań or Rzeszów, Poland",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4503969898",
+      "description": "Second-line AML role at a European payments group: company-wide AML risk assessment, control activities, training, regulatory change, management reporting and FIU reporting. Asks for 3+ years in financial-sector AML/CFT, English at C1 and fluent Polish.",
+      "fit": 2,
+      "datePosted": "2026-12-18",
+      "verified": true,
+      "coverLetterDraft": "Dear Nexi Hiring Team,\n\nYour AML Officer covers risk assessment, second-line controls, training and advice to the business. I have 8+ years in KYC, AML and financial operations, currently in payments.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and help automate compliance workflows as part of an internal AI team. At PwC I built KYC profiles and AML risk ratings for individuals and legal entities, and delivered internal AML/KYC training. At J.P. Morgan I conducted due diligence across several risk tiers for corporate, financial-institution and listed clients.\n\nThat gives me a practical view of controls: I know which ones analysts can apply consistently and which only look good in a policy. I have also worked with cross-functional stakeholders on process changes, which should help when new products need an AML opinion.\n\nI am a native Polish speaker, fluent in English, and hold a Master's in Finance and Accounting.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you structure an AML risk assessment covering the whole of a payments company?",
+          "Which second-line controls would you run over merchant onboarding and transaction monitoring?",
+          "When must a transaction be reported to GIIF, and how do you document the decision?",
+          "How would you assess the impact of the EU AMLR on existing procedures?",
+          "Describe a time you had to tell a business team that a product could not launch as designed.",
+          "How do you make mandatory AML training useful?"
+        ],
+        "toAsk": [
+          "Which Nexi entities in Poland does the role cover, and who is the appointed AML officer under the Act?",
+          "What are the main findings or changes the team wants to address in 2027?"
+        ]
+      }
+    },
+    {
+      "id": "nordea-senior-ba-financial-crime-prevention-4501990322",
+      "title": "Data-driven Senior Business Analyst to Financial Crime Prevention",
+      "company": "Nordea",
+      "location": "Warsaw, Poland",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4501990322",
+      "description": "Leads analysis for transaction-monitoring change and regulatory programmes in Nordea's Group Financial Crime Prevention: requirements, impact assessments, user stories and implementation support in an Agile/SAFe setup. AML experience, SQL and Quantexa are listed as advantages; proven senior BA delivery is the core requirement.",
+      "fit": 2,
+      "datePosted": "2026-12-14",
+      "verified": true,
+      "coverLetterDraft": "Dear Nordea Hiring Team,\n\nTransaction monitoring change succeeds when the people writing requirements understand how alerts are worked. I would bring that operational view to your team.\n\nAt Pliant I lead end-to-end KYC due diligence and work in an internal AI team that automates compliance workflows. I translate regulatory and process needs into something engineers can build and operations will use. At Moonfare I co-led the ongoing due-diligence review project and helped shape automation improvements with cross-functional stakeholders. At J.P. Morgan and PwC I conducted due diligence and built AML risk ratings.\n\nMy formal titles have been in compliance rather than business analysis, but process analysis, stakeholder alignment and improvement have been central to my recent roles. I add a Mathematics degree, advanced Excel, SQL fundamentals and earlier data work at Refinitiv and State Street.\n\nI am fluent in English and a native Polish speaker.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through turning a regulatory requirement into epics, features and user stories.",
+          "How would you run an impact assessment for a new transaction-monitoring scenario across process, data and controls?",
+          "Which data would you analyse to show that a monitoring change improved effectiveness?",
+          "How do you handle stakeholders in risk and technology who disagree on a requirement?",
+          "What is your experience of Agile or SAFe delivery?",
+          "What do you know about contextual monitoring tools such as Quantexa?"
+        ],
+        "toAsk": [
+          "Which transaction-monitoring initiatives would this role lead in its first six months?",
+          "How far along is Nordea with contextual monitoring, and what is the main obstacle?",
+          "How is the success of a monitoring change measured after release?"
+        ]
+      }
+    },
+    {
+      "id": "standard-chartered-senior-specialist-fcso-qa-4501146225",
+      "title": "Senior Specialist, FCSO Quality Assurance",
+      "company": "Standard Chartered",
+      "location": "Warsaw, Poland (hybrid, min. 2 office days)",
+      "placement": "poland",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4501146225",
+      "description": "Digital asset surveillance QA and control role in Financial Crime Surveillance Operations: blockchain-based investigations, AML alert review, staff training and control improvement. Asks for 3+ years including crypto investigations and tools such as Chainalysis or Elliptic, which is the main gap.",
+      "fit": 2,
+      "datePosted": "2026-12-16",
+      "verified": true,
+      "coverLetterDraft": "Dear Standard Chartered Hiring Team,\n\nQuality assurance in financial crime work depends on judging whether another analyst's conclusion is supported by the evidence. That judgement is the part of this role I am best prepared for.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients, working to the four-eyes principle, and automate compliance workflows as part of an internal AI team. At Moonfare I co-led the ongoing due-diligence review project. At J.P. Morgan I handled cases across multiple risk tiers, and at PwC I built AML risk ratings and delivered internal AML/KYC training.\n\nI have not worked day to day with blockchain analytics platforms. I would close that gap quickly, building on sanctions, PEP and adverse media screening experience and a data background from Refinitiv and State Street.\n\nI am a native Polish speaker and fluent in English.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you design a QA sample and scoring scale for digital asset surveillance alerts?",
+          "An analyst closed an alert on a wallet with indirect mixer exposure. What would you check?",
+          "How do you give feedback on a failed case so that the error is not repeated?",
+          "Which crypto typologies concern you most for a global bank?",
+          "What experience do you have with Chainalysis, Elliptic or similar tools?",
+          "Tell us about a trend you found across cases that led to a process change."
+        ],
+        "toAsk": [
+          "How is the role's time split between quality assurance and live investigations?",
+          "Which blockchain analytics tools does the team use, and is training provided?"
+        ]
+      }
+    },
+    {
+      "id": "instant-impact-senior-analyst-compliance-monitoring-krakow-4500719675",
+      "title": "Senior Analyst, Compliance Monitoring",
+      "company": "Instant Impact (for an unnamed global financial services firm)",
+      "location": "Kraków, Poland",
+      "placement": "poland",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4500719675",
+      "description": "Plans and runs risk-based compliance monitoring reviews across several jurisdictions, testing AML/CTF, CDD, EDD and sanctions controls, reporting findings to senior stakeholders and mentoring junior analysts. Experience in corporate or fiduciary services and offshore regimes is preferred.",
+      "fit": 3,
+      "datePosted": "2026-12-15",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nThis role tests whether CDD, EDD and sanctions controls work in practice, and helps junior analysts raise their standard. Both match what I do well.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and help automate compliance workflows as part of an internal AI team. At Moonfare, a private equity platform, I co-led the firm's ongoing due-diligence review project and guided institutional clients through KYC/AML documentation. That is close to the investor and fund context your client serves. At J.P. Morgan and PwC I conducted due diligence across risk tiers, built AML risk ratings and delivered internal training.\n\nHaving done the work under review, I can tell a documentation gap from a real control weakness and suggest a remedy the team can apply. I write clearly, work comfortably with data in Excel and SQL, and hold a Master's in Finance and Accounting.\n\nI am a native Polish speaker and fluent in English.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you plan a risk-based monitoring review of EDD files across three jurisdictions?",
+          "What is the difference between design effectiveness and operating effectiveness? Give a CDD example.",
+          "How do you rate a finding, and what evidence do you need before you report it?",
+          "A business leader disputes your finding. How do you respond?",
+          "Which risks are typical for trust and company service providers?",
+          "How have you supported less experienced analysts in improving their work?"
+        ],
+        "toAsk": [
+          "Which jurisdictions does the Kraków team cover, and which are the priority for the next monitoring year?",
+          "How are remediation actions tracked, and how often do findings repeat?",
+          "Is the role new, and how many junior analysts would I support?"
+        ]
+      }
+    },
+    {
+      "id": "volkswagen-financial-services-product-owner-aml-warszawa",
+      "title": "Product Owner AML",
+      "company": "Volkswagen Financial Services",
+      "location": "Warsaw, Poland (hybrid, 3 office days)",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://rocketjobs.pl/oferta-pracy/volkswagen-financial-services-product-owner-aml-warszawa-pm",
+      "description": "Owns the backlog of AML changes in a key regulatory programme at Volkswagen Bank, from requirement analysis through planning to implementation with analysts, architects and vendors. Asks for 4+ years as a PO, PM, BA or similar on AML, KYC or compliance projects, plus practical AML knowledge.",
+      "fit": 2,
+      "datePosted": "2026-11-04",
+      "verified": true,
+      "coverLetterDraft": "Dear Volkswagen Financial Services Team,\n\nAn AML Product Owner has to decide which regulatory changes come first and explain them to both compliance and IT. My experience is on the compliance side of that conversation, with growing responsibility for the technology.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and shaped automation improvements with cross-functional stakeholders. At J.P. Morgan and PwC I carried out the due diligence and risk rating work these systems support.\n\nI have not held the Product Owner title. I do bring first-hand AML knowledge, analytical training in Mathematics and Finance, and practice in turning requirements into working processes.\n\nI am a native Polish speaker, fluent in English, and have B1 German, progressing to B2, which may help in a German group.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you prioritise a backlog that mixes regulatory deadlines with business requests?",
+          "Which AMLR changes would affect a car finance bank most?",
+          "Walk us through turning a legal requirement into a user story with acceptance criteria.",
+          "A vendor will miss a regulatory deadline. What do you do?",
+          "How do you manage stakeholders without direct authority?",
+          "Describe a compliance process you helped automate and your part in it."
+        ],
+        "toAsk": [
+          "Which regulatory programme does this role support, and what are its main deadlines?",
+          "How are decisions divided between the Product Owner, the AML officer and the German parent?"
+        ]
+      }
+    },
+    {
+      "id": "eneba-fraud-operations-team-lead-47604313",
+      "title": "Fraud Operations Team Lead",
+      "company": "Eneba",
+      "location": "Remote (Lithuania-based company; confirm eligible countries)",
+      "placement": "remote-europe",
+      "tags": [
+        "ai-automation",
+        "qa",
+        "lead-plus"
+      ],
+      "url": "https://jobs.ashbyhq.com/eneba/47604313-9c13-477f-81d1-670a79982958",
+      "description": "Runs Eneba's frontline fraud team: coaching, capacity planning, SLAs, QA on review decisions and replacing manual steps with AI. Asks for 3+ years managing frontline fraud teams of 5-20 people and a card-payments fraud background, so it is adjacent to AML/KYC. Listed salary is EUR 45,600-55,000 a year.",
+      "fit": 1,
+      "datePosted": "2026-12-15",
+      "verified": true,
+      "coverLetterDraft": "Dear Eneba Hiring Team,\n\nYou want a team lead who sets a high quality bar and removes manual steps with AI. Those are the two things I focus on in compliance operations.\n\nAt Pliant, a payments fintech, I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and helped shape automation improvements across teams. At PwC I delivered internal AML/KYC training.\n\nMy investigations background is AML and KYC rather than chargebacks and account takeover, and I would want to be open about that. The operating skills carry over: clear procedures, consistent review decisions, sensible escalation and reporting based on numbers. I also bring a Mathematics degree, advanced Excel and SQL fundamentals.\n\nI am fluent in English and used to working with international teams.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which metrics would you review weekly for a fraud operations team, and what would trigger action?",
+          "How would you design QA for manual review decisions?",
+          "Explain how you would tell account takeover from friendly fraud.",
+          "Inflow doubles during a sale. How do you protect SLAs?",
+          "Which manual fraud-review step would you automate with AI first, and what are the risks?",
+          "Tell us about coaching someone who was underperforming."
+        ],
+        "toAsk": [
+          "How large is the team today, and which brands would it cover?",
+          "Which AI tools are already used in case review, and where do they fall short?",
+          "Which countries can the role be performed from?"
+        ]
+      }
+    },
+    {
+      "id": "qonto-staff-product-manager-fincrime-ad661aca",
+      "title": "Staff Product Manager - Fincrime",
+      "company": "Qonto",
+      "location": "Berlin, Germany (also Paris, London, Milan, Madrid, Barcelona, Belgrade)",
+      "placement": "berlin-based",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "startup"
+      ],
+      "url": "https://jobs.ashbyhq.com/qonto/ad661aca-d7bc-47a9-9bcb-e9d772ef6ee9",
+      "description": "First product manager for Qonto's new Investigation Tooling team, building a traceable, AI-supported case experience for fraud and financial crime investigations across Security, Operations and Compliance. Requires senior product management experience, which makes it a stretch from a compliance operations background.",
+      "fit": 1,
+      "datePosted": "2026-11-30",
+      "verified": true,
+      "coverLetterDraft": "Dear Qonto Hiring Team,\n\nYou are building investigation tooling from scratch for Security, Operations and Compliance. I have spent 8+ years as the kind of user this product is for, and now help build such tools.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and shaped automation improvements with cross-functional stakeholders. At J.P. Morgan and PwC I worked cases that had to stand up to later review.\n\nI have not held a formal product management title, so this would be a step across. What I offer is a precise understanding of where investigations fragment, what an auditable case needs and where AI can be trusted.\n\nIf the team is open to a domain expert moving into product, I would be glad to talk.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you define the first version of an investigation tool used by three different teams?",
+          "What makes a financial crime case auditable from alert to decision?",
+          "How would you measure success for internal tooling?",
+          "Where should an AI agent act alone in an investigation, and where must a human decide?",
+          "How do you protect the customer experience when an account is under review?",
+          "Describe aligning senior stakeholders who had conflicting priorities."
+        ],
+        "toAsk": [
+          "Which part of today's investigation process is the most fragmented?",
+          "Would you consider a fincrime domain expert without a formal PM title for this or a related role?"
+        ]
+      }
+    },
+    {
+      "id": "sii-senior-project-manager-aml-kyc-lodz",
+      "title": "Senior Project Manager with AML/KYC (f/m/x)",
+      "company": "Sii Polska (banking client)",
+      "location": "Łódź, Poland (hybrid, 2 office days)",
+      "placement": "poland",
+      "tags": [
+        "lead-plus",
+        "corporate"
+      ],
+      "url": "https://nofluffjobs.com/pl/job/senior-project-manager-with-aml-kyc-f-m-x-sii-polska-lodz",
+      "description": "Coordinates several parallel AML/KYC regulatory change projects at a bank, covering scope, risks, dependencies, governance and steering committee reporting. Asks for 8+ years of project management in financial services, so it suits a delivery profile more than a compliance operations one.",
+      "fit": 1,
+      "datePosted": "2026-12-14",
+      "verified": true,
+      "coverLetterDraft": "Dear Sii Hiring Team,\n\nAML/KYC change programmes need someone who can tell whether a planned process will work once analysts start using it. I would bring that knowledge to your banking client.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive automation of compliance workflows as part of an internal AI team. At Moonfare I co-led the firm's ongoing due-diligence review project and worked with cross-functional stakeholders on process improvements. At PwC I completed a six-month on-site client assignment in the Netherlands, and at J.P. Morgan I conducted due diligence for a global portfolio.\n\nMy 8+ years are in KYC, AML and financial operations, with project leadership as part of those roles rather than a dedicated project manager career. I would be glad to discuss whether that balance suits this assignment or a related one.\n\nI am a native Polish speaker and fluent in English.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you manage dependencies across several parallel AML/KYC workstreams?",
+          "What would you put in front of a steering committee when a regulatory deadline is at risk?",
+          "How do you turn an AMLR requirement into a delivery plan?",
+          "Describe the largest compliance project you have led and your exact role.",
+          "How do you handle a business unit that does not deliver its part?"
+        ],
+        "toAsk": [
+          "What stage is the client's AML/KYC programme at, and what must be delivered first?",
+          "How does the role divide responsibility with the client's own compliance and IT leads?"
+        ]
+      }
     }
   ]
 }
