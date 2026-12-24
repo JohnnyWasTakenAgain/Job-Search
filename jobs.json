@@ -3768,15 +3768,15 @@
       "title": "Senior AML/KYC Analyst",
       "company": "Sii (global bank client)",
       "location": "Kraków, Poland",
-      "url": "https://www.pracuj.pl/praca/senior-aml-kyc-analyst-f-m-x-krakow-wadowicka-12,oferta,1005105688",
-      "description": "Senior analyst supporting KYC and client onboarding teams for a global bank client; English working language. Listing valid until 21 Oct (per search snippet).",
+      "url": "https://nofluffjobs.com/pl/job/senior-aml-kyc-analyst-f-m-x-sii-polska-krakow",
+      "description": "Senior analyst providing production support to the KYC and client onboarding teams of a global bank client; English working language. Listing refreshed 17 Dec 2026.",
       "fit": 2,
       "placement": "poland",
       "tags": [
         "senior-specialist",
         "corporate"
       ],
-      "verified": false,
+      "verified": true,
       "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior AML/KYC Analyst role at Sii. I am a Compliance Operations Manager with 8+ years in KYC/AML across J.P. Morgan, PwC, Moonfare and Pliant, covering CDD/EDD, sanctions and PEP screening, adverse media, and four-eyes review.\n\nI have supported KYC reviews and onboarding across Corporate, Financial Institution and Publicly Traded clients at J.P. Morgan, which maps directly to a global bank client programme.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows, which has taught me how to raise quality and throughput without weakening controls. I would welcome the chance to discuss how this fits your team.\n\nKind regards,\n[Your Name]",
       "interviewPrep": {
         "expected": [
@@ -4409,11 +4409,11 @@
       "title": "Team Leader - Onboarding & Due Diligence",
       "company": "ZEN.COM",
       "location": "Poland (remote)",
-      "url": "https://czyjesteldorado.pl/praca/393556-team-leader-onboarding-due-diligence-poland-remote-zen-com",
+      "url": "https://pl.linkedin.com/jobs/view/4495502840",
       "description": "Lead the onboarding and due diligence team at a Polish payments fintech, handling complex KYC/KYB customers across jurisdictions. Asks for 4-6 years in AML/KYC/KYB or financial crime and 1-2 years as a team lead or supervisor.",
       "fit": 2,
       "datePosted": "2026-11-11",
-      "verified": false,
+      "verified": true,
       "placement": "poland",
       "tags": [
         "compliance-leadership",
@@ -8617,7 +8617,7 @@
       "title": "Kierownik / Kierowniczka Zespołu Operacji AML (AML Operations Team Manager)",
       "company": "Santander Consumer Bank S.A.",
       "location": "Wrocław (Fabryczna), Poland – hybrid",
-      "url": "https://pracodawcy.pracuj.pl/company/16964996?pid=1005216399",
+      "url": "https://pl.linkedin.com/jobs/view/4476511634",
       "description": "Hybrid team-manager role leading Santander Consumer Bank's AML operations team in Wrocław. It is accountable for the team's quality, timeliness and backlog targets and for planning the team's work.",
       "placement": "poland",
       "tags": [
@@ -8627,7 +8627,7 @@
       ],
       "fit": 2,
       "datePosted": "2026-12-08",
-      "verified": false,
+      "verified": true,
       "coverLetterDraft": "Szanowni Państwo,\n\nI am applying for the AML Operations Team Manager role in Wrocław. I have 8+ years in KYC, AML and financial operations, and my current work centres on running compliance operations to quality and SLA targets.\n\nAs Compliance Operations Manager at Pliant I own end-to-end KYC due diligence for corporate clients, including EDD, sanctions and PEP screening and escalations. As part of our internal AI team I am also automating compliance workflows, cutting manual effort without lowering review standards. At Moonfare I co-led an ongoing due diligence review project and worked with cross-functional teams on automation. At PwC I built AML risk ratings and trained colleagues on AML/KYC.\n\nI would bring the same approach to your team: clear four-eyes quality standards, calibration of case decisions, workload planning based on backlog data, and practical process improvements. I am a native Polish speaker, fluent in English, and comfortable working with group stakeholders.\n\nI would be glad to discuss how I could support your AML operations.\n\nZ wyrazami szacunku,\n[Your Name]",
       "interviewPrep": {
         "expected": [
@@ -10230,11 +10230,11 @@
         "lead-plus",
         "corporate"
       ],
-      "url": "https://group.bnpparibas/en/careers/job-offer/aml-kyi-team-leader-5",
-      "description": "Leads a team that checks investor due-diligence documentation against KYI/AML policy, prepares periodic review scopes and management reporting, and coaches direct reports; asks for 4+ years of AML/KYC experience in corporate financial services or the fund industry. A separate requisition from the AML/KYI Team Leader already listed, with a French-language update dated 1 Dec 2026; seen only via search snippets because the careers site blocked direct loads.",
+      "url": "https://pl.linkedin.com/jobs/view/4496762770",
+      "description": "Leads a team that checks investor due-diligence documentation against KYI/AML policy, prepares periodic review scopes and management reporting, and coaches direct reports; asks for 4+ years of AML/KYC experience in corporate financial services or the fund industry. A separate requisition from the AML/KYI Team Leader already listed.",
       "fit": 3,
       "datePosted": "2026-12-01",
-      "verified": false,
+      "verified": true,
       "coverLetterDraft": "Dear BNP Paribas Hiring Team,\n\nYour AML/KYI Team Leader role combines oversight of investor due diligence with day-to-day team leadership and coaching. That matches my last several years of work.\n\nAs Compliance Operations Manager at Pliant I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team automating compliance workflows. At Moonfare, a private-markets investment platform, I co-led the ongoing due-diligence review project and guided institutional investors through KYC/AML documentation, which is the fund-side investor work this team does. At J.P. Morgan I reviewed Corporate, Financial Institution and Publicly Traded clients across risk tiers under a four-eyes model, and at PwC I delivered internal AML/KYC training, which is how I approach coaching: clear standards, worked examples and regular feedback on real files.\n\nI bring 8+ years of KYC/AML experience, native Polish and fluent English. I would welcome the chance to discuss the role.\n\nBest regards,\n[Your Name]",
       "interviewPrep": {
         "expected": [
@@ -11130,6 +11130,254 @@
         "toAsk": [
           "What stage is the client's transformation programme at, and which KYC platform is involved?",
           "How does Capco support analysts who move from operations into consulting?"
+        ]
+      }
+    },
+    {
+      "id": "bybit-eu-amlo-payments-berlin-4495014891",
+      "title": "Anti-Money Laundering Officer (AMLO)",
+      "company": "Bybit EU (Bybit Payments)",
+      "location": "Berlin, Germany",
+      "placement": "berlin-based",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "url": "https://de.linkedin.com/jobs/view/4495014891",
+      "description": "Named AML key function holder for Bybit's Austrian payments entity: owns the AML/CFT framework, risk assessment, STR filing and outsourcing oversight, and reports to the board. Asks for 5+ years in AML/CFT and deep knowledge of Austrian AML law (FM-GwG); German is highly preferred.",
+      "fit": 2,
+      "datePosted": "2026-11-26",
+      "verified": true,
+      "coverLetterDraft": "Dear Bybit EU Hiring Team,\n\nAn AMLO needs to know how controls perform in daily operations as well as on paper. My 8+ years in KYC, AML and financial operations at global banks, fintechs and asset managers have been spent on that operational side.\n\nAt Pliant, a payments fintech, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows. The work covers EDD, AML and sanctions risk assessment, PEP and adverse media screening, and regulatory escalations. At PwC I built AML risk ratings and delivered internal AML/KYC training, both of which feature in this role.\n\nTwo points to be open about: I have not held a named AMLO appointment, and my regulatory experience is broader than Austrian FM-GwG, so I would need to build depth there before an FMA notification. My German is B1, progressing to B2.\n\nI would welcome a conversation about how you plan to staff and support the function.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you build the ML/TF risk assessment for a new payments entity linked to a crypto exchange?",
+          "How do you oversee outsourced AML functions without losing control of quality?",
+          "Walk us through your decision process for filing a suspicious transaction report.",
+          "Which typologies concern you most where fiat payments and crypto-assets meet?",
+          "Tell us about a time you held a compliance position against commercial pressure.",
+          "How would you close your knowledge gaps on FM-GwG before an FMA fit and proper review?"
+        ],
+        "toAsk": [
+          "Bybit Payments is an Austrian entity: how does a Berlin-based AMLO work with the FMA and the Vienna team?",
+          "Which AML services are shared at holding level, and what resources report directly to the AMLO?",
+          "What is the current licensing status of the payments entity?"
+        ]
+      }
+    },
+    {
+      "id": "bybit-eu-deputy-amlo-payments-berlin-4496914085",
+      "title": "Deputy AMLO Payments",
+      "company": "Bybit EU",
+      "location": "Berlin, Germany",
+      "placement": "berlin-based",
+      "tags": [
+        "compliance-leadership",
+        "qa",
+        "corporate"
+      ],
+      "url": "https://de.linkedin.com/jobs/view/4496914085",
+      "description": "Deputy to the MLRO at Bybit's Austrian group, covering CDD/EDD oversight, STR filing, independent QA reviews of KYC files and AML controls, and AFC KPIs. Asks for 4-6 years in AML/KYC and working knowledge of Austrian AML and MiFID II rules; the posting text describes the Bybit X investment firm although the title says Payments.",
+      "fit": 2,
+      "datePosted": "2026-12-02",
+      "verified": true,
+      "coverLetterDraft": "Dear Bybit EU Hiring Team,\n\nThe part of this role that stood out to me is the independent review of KYC/KYB files, onboarding decisions and AML controls. Judging whether due diligence is sound is what I have done for 8+ years.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients, apply the four-eyes principle and automate compliance workflows as part of an internal AI team. At Moonfare I co-led the firm's ongoing due-diligence review project. At J.P. Morgan I reviewed corporate, financial institution and listed clients across risk tiers, and at PwC I delivered AML/KYC training.\n\nI have not yet held a named deputy MLRO appointment, and I would need to deepen my knowledge of the Austrian FM-GwG and WAG 2018. My German is B1, progressing to B2, and my English is fluent.\n\nI would be glad to discuss how the deputy role divides between AML and MiFID II duties.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you design a quarterly QA review of KYC and KYB files?",
+          "Which KPIs and KRIs would you track for an AFC function?",
+          "How do you apply enhanced due diligence to a client with a complex ownership structure?",
+          "What would you do if you disagreed with the MLRO on filing a report?",
+          "How do AML monitoring and market abuse surveillance overlap for a derivatives business?"
+        ],
+        "toAsk": [
+          "The title refers to Payments but the text describes Bybit X: which entity would the appointment be for?",
+          "How is the role divided between AML duties and WAG 2018 compliance?",
+          "What did the last self-assessment against the group AML control standards show?"
+        ]
+      }
+    },
+    {
+      "id": "revolut-fcc-manager-sanctions-remote-poland-4501239558",
+      "title": "Financial Crime Compliance Manager (Sanctions)",
+      "company": "Revolut",
+      "location": "Poland (remote)",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://pl.linkedin.com/jobs/view/4501239558",
+      "description": "Second-line role owning sanctions policy, oversight of the screening framework and tool parameters, and advice on complex sanctions cases. Asks for 5+ years of FinCrime experience in sanctions and/or terrorism financing and exposure to the EEA sanctions regime.",
+      "fit": 2,
+      "datePosted": "2026-12-14",
+      "verified": true,
+      "coverLetterDraft": "Dear Revolut Hiring Team,\n\nSanctions screening depends on two things: well-set tool parameters and analysts who know what a true match looks like. I have worked on the second for 8+ years and increasingly on the systems behind it.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients, including sanctions risk assessment, PEP and adverse media screening and regulatory escalations. As part of an internal AI team I also drive automation of compliance workflows. Earlier, at J.P. Morgan and PwC, I assessed corporate and financial institution clients across risk tiers and delivered AML/KYC training.\n\nSanctions has been a core part of my KYC and AML work, not a standalone specialism, and I would like to be clear about that. I bring a practical view of how policy changes land in first-line operations, plus SQL fundamentals for looking at screening data.\n\nI would be glad to discuss how your second line works with the screening teams.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether a sanctions screening tool's parameters are set correctly?",
+          "Explain how ownership and control rules differ between the EU and OFAC.",
+          "How would you handle a new EU sanctions package that affects live customers?",
+          "Describe a complex sanctions case you worked on and how you reached a decision.",
+          "How do you challenge a first-line team while keeping the relationship working?"
+        ],
+        "toAsk": [
+          "How are screening parameter changes governed between the first and second line?",
+          "Which sanctions risks are growing fastest with Revolut's newer products?",
+          "How does this role divide work with the entity-level MLROs?"
+        ]
+      }
+    },
+    {
+      "id": "shell-financial-crime-compliance-specialist-krakow-r212287",
+      "title": "Financial Crime Compliance Specialist (EDD Senior Analyst)",
+      "company": "Shell",
+      "location": "Kraków, Poland",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Shell-Business-Operations-DOT/Financial-Crime-Compliance-Specialist_R212287",
+      "description": "Senior EDD analyst reviewing high-risk trading counterparties and advising commercial teams on onboarding and continuing relationships. Asks for significant KYC/AML experience with second-line exposure. Applications close 30 Dec 2026.",
+      "fit": 2,
+      "datePosted": "2026-11-30",
+      "verified": true,
+      "coverLetterDraft": "Dear Shell Hiring Team,\n\nEnhanced due diligence is useful only when it ends in a clear recommendation the business can act on. I have worked to that standard for 8+ years in KYC and AML.\n\nAt Pliant I lead end-to-end due diligence for corporate clients, covering EDD, sanctions risk, PEP and adverse media screening, and escalations. At J.P. Morgan I reviewed corporate, financial institution and publicly traded clients across several risk tiers. At PwC I built KYC profiles and AML risk ratings and completed a six-month client assignment in the Netherlands.\n\nMy background is in financial services, so commodity trading counterparties would be a new sector for me. The core questions are familiar: who owns the company, where the risk sits and what would mitigate it. I also bring experience in automating compliance workflows.\n\nI am a native Polish speaker and fluent in English, and I would welcome a conversation.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through an EDD review of a high-risk counterparty, from first request to recommendation.",
+          "How do you verify beneficial ownership in an opaque jurisdiction?",
+          "What red flags would you look for in a commodity trading intermediary?",
+          "How do you handle a commercial team pushing for a fast approval?",
+          "When would you accept a PEP relationship, and with what mitigants?"
+        ],
+        "toAsk": [
+          "How often do commercial teams challenge EDD recommendations, and who decides?",
+          "Which counterparty types or regions take most of the team's time?",
+          "Is there scope to improve or automate parts of the EDD process?"
+        ]
+      }
+    },
+    {
+      "id": "usbank-elavon-cqa-fcc-analyst-warsaw-2026-0036975",
+      "title": "Compliance Quality Assurance - Financial Crimes Compliance (CQA FCC) Analyst",
+      "company": "U.S. Bank (Elavon)",
+      "location": "Warsaw, Poland (hybrid, 3+ days onsite)",
+      "placement": "poland",
+      "tags": [
+        "qa",
+        "corporate"
+      ],
+      "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Warsaw-Poland/Compliance-Quality-Assurance---Financial-Crimes-Compliance--CQA-FCC--Analyst_2026-0036975",
+      "description": "Second-line QA role testing financial crime controls: planning reviews, running tests, analysing root causes and reporting findings. The posting asks only for basic to intermediate risk and compliance knowledge, so it may sit below the target seniority. Applications close 17 Jan 2027.",
+      "fit": 1,
+      "datePosted": "2026-12-01",
+      "verified": true,
+      "coverLetterDraft": "Dear U.S. Bank Hiring Team,\n\nTesting whether financial crime controls work is easier when you have run them yourself. I have 8+ years in KYC, AML and financial operations and would like to move closer to quality assurance.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients, apply the four-eyes principle and help automate compliance workflows. At Moonfare I co-led the ongoing due-diligence review project. At J.P. Morgan and PwC I worked through KYC files across risk tiers, so I know where documentation and reasoning tend to fail.\n\nI also bring advanced Excel, SQL fundamentals and an earlier career in data and reconciliation work, which helps when tracing exceptions to their cause.\n\nGiven my experience, I would like to understand the level of the role and the path towards lead analyst responsibilities. I am a native Polish speaker and fluent in English.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you plan a test of customer due diligence controls?",
+          "How do you decide whether an exception is isolated or systemic?",
+          "Describe a root cause analysis you carried out and what changed afterwards.",
+          "How do you report a finding that the business line disputes?",
+          "What makes a good set of work papers?"
+        ],
+        "toAsk": [
+          "What separates the Analyst from the CQA Lead Analyst role, and how do people progress?",
+          "Which financial crime reviews are planned for 2027?"
+        ]
+      }
+    },
+    {
+      "id": "melements-starszy-specjalista-compliance-ryzyko-poznan",
+      "title": "(Starszy) Specjalista / (Starsza) Specjalistka ds. compliance i ryzyka",
+      "company": "mElements S.A. (mBank Group, Paynow)",
+      "location": "Poznań, Poland",
+      "placement": "poland",
+      "tags": [
+        "senior-specialist"
+      ],
+      "url": "https://rocketjobs.pl/oferta-pracy/melements--starszy-specjalista-starsza-specjalistka-ds-compliance-i-ryzyka-poznan-prawo-specjalisci",
+      "description": "Compliance and risk role at mBank Group's payments fintech: internal policies, control monitoring, first-line support and reporting to KNF, UODO and GIIF, with room to specialise in AML/CFT or DORA. Asks for 3+ years in compliance, and the scope can be widened for more experienced candidates.",
+      "fit": 2,
+      "datePosted": "2026-12-22",
+      "verified": true,
+      "coverLetterDraft": "Dear mElements Hiring Team,\n\nYour posting says the role can grow for someone with more experience, particularly in AML/CFT. That is the area I would bring from day one.\n\nI have 8+ years in KYC, AML and financial operations. At Pliant, a payments fintech, I lead end-to-end KYC due diligence for corporate clients, handle regulatory escalations and drive AI-driven automation of compliance workflows. At Moonfare I helped shape automation improvements with cross-functional teams, and at PwC I delivered internal AML/KYC training.\n\nMy experience is strongest in AML/CFT and control design in daily operations. I have less direct exposure to DORA and to reporting to KNF, and I would want to build that quickly. I am used to turning regulatory requirements into processes that first-line teams can follow.\n\nI am a native Polish speaker and fluent in English. I would be glad to discuss how the scope could be shaped.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you check that a control at a payment institution is effective and still adequate?",
+          "Which obligations under the Polish payment services and AML acts matter most for a payment gateway?",
+          "How would you prepare a response to a KNF enquiry?",
+          "Describe a regulatory requirement you turned into a working process.",
+          "How do you support the first line without taking over its responsibility?"
+        ],
+        "toAsk": [
+          "How far could the scope extend for someone with a strong AML/CFT background?",
+          "How are compliance duties divided between mElements and mBank Group?",
+          "Which AML/CFT or DORA projects are planned for Paynow in 2027?"
+        ]
+      }
+    },
+    {
+      "id": "lemon-markets-afc-kyc-operations-specialist-berlin-79fc27ae",
+      "title": "AFC & KYC Operations Specialist (f/m/x)",
+      "company": "lemon.markets",
+      "location": "Berlin, Germany (hybrid, 4+ office days per month)",
+      "placement": "berlin-based",
+      "tags": [
+        "startup",
+        "ai-automation"
+      ],
+      "url": "https://jobs.ashbyhq.com/lemon-markets/79fc27ae-5108-4aa9-80cd-b4081da5cf65",
+      "description": "First-line role covering B2B KYC, EDD, transaction monitoring and investigations, with explicit ownership of process improvement and automation alongside Product and Engineering. Professional fluency in German is required, and the posting states no years of experience, so check the level.",
+      "fit": 1,
+      "datePosted": "2026-12-23",
+      "verified": true,
+      "coverLetterDraft": "Dear lemon.markets Team,\n\nYou are looking for someone who does the KYC work and also improves how it is done. That describes my current job.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients, including complex ownership structures, EDD and screening. As part of an internal AI team I also drive automation of compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and helped shape automation improvements, so investment platforms are familiar territory. At J.P. Morgan and PwC I covered corporate, financial institution and listed clients.\n\nOne point to raise early: the role requires professional German, and mine is B1, progressing to B2. My English is fluent. I would like to know how much of the daily work is in German and whether the level could be reached over time.\n\nI bring 8+ years of experience and would also be interested in how the role could grow as the function scales.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through KYC for a B2B client with a multi-layered ownership structure.",
+          "How would you decide which manual step in onboarding to automate first?",
+          "How do you document a source of wealth review so it stands up in an audit?",
+          "Describe a suspicious case you investigated and when you escalated it.",
+          "How do you work with engineers to turn a regulatory requirement into a feature?",
+          "How comfortable are you handling partner communication in German?"
+        ],
+        "toAsk": [
+          "How are KYC duties divided between lemon.markets and its partners?",
+          "Which AFC or KYC workflows do you most want to automate in 2027?",
+          "How does this role relate to the Senior Financial Crime Operations Specialist position?"
+        ]
+      }
+    },
+    {
+      "id": "ambior-consultant-banking-regulatory-compliance-kyc-berlin-14930887",
+      "title": "Consultant Banking – Regulatory Compliance & KYC (m/w/d)",
+      "company": "Ambior GmbH",
+      "location": "Berlin, Germany (also other German cities; 3+ days a week at client sites)",
+      "placement": "berlin-based",
+      "tags": [
+        "senior-specialist"
+      ],
+      "url": "https://www.stepstone.de/stellenangebote--Consultant-Banking-Regulatory-Compliance-KYC-m-w-d-Berlin-Stuttgart-Muenchen-Frankfurt-am-Main-Hamburg-Duesseldorf-Koeln-Hannover-Ambior-GmbH--14930887-inline.html",
+      "description": "Consulting role helping German banks implement AMLR, optimise KYC/CDD/AML processes and run gap analyses. Asks for several years of compliance, AML or KYC experience, business-fluent German and at least three days a week at client sites across Germany.",
+      "fit": 1,
+      "datePosted": "2026-12-23",
+      "verified": true,
+      "coverLetterDraft": "Dear Ambior Team,\n\nBanks preparing for the AMLR need people who know how a KYC review runs in practice. I have 8+ years of that experience at banks, fintechs and asset managers.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive automation of compliance workflows. At Moonfare I co-led the ongoing due-diligence review project. At J.P. Morgan I carried out due diligence across risk tiers, and at PwC I built AML risk ratings and completed a six-month on-site client assignment in the Netherlands, so working at a client's office is familiar.\n\nThe posting asks for business-fluent German. Mine is B1, progressing to B2, and I would rather say so now. If you have projects where English is the main language, I could contribute straight away on CDD reviews, customer risk ratings and process design.\n\nI would be glad to talk about where that might fit.\n\nBest regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "What are the main changes the AMLR brings for customer due diligence?",
+          "How would you structure an AMLR gap analysis at a regional bank?",
+          "How do you turn a regulatory requirement into a specification for the business?",
+          "Tell us about a KYC process you made faster without weakening control.",
+          "How would you win over a sceptical department at a client?"
+        ],
+        "toAsk": [
+          "Do any current projects run mainly in English?",
+          "What share of AMLR work is analysis compared with hands-on implementation?"
         ]
       }
     }
