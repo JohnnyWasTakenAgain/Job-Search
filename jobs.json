@@ -11380,6 +11380,135 @@
           "What share of AMLR work is analysis compared with hands-on implementation?"
         ]
       }
+    },
+    {
+      "id": "tp-teamleiter-betrugsbekaempfung-verdachtsmeldungen-berlin-4494135025",
+      "title": "Teamleiter Betrugsbekämpfung (m/w/d) mit Schwerpunkt Verdachtsmeldungen",
+      "company": "TP (recruiting for an unnamed US-headquartered financial services group)",
+      "location": "Berlin, Germany (hybrid, 3 office days)",
+      "url": "https://de.linkedin.com/jobs/view/4494135025",
+      "description": "Lead a specialist team handling complex fraud and money-laundering cases and filing suspicious activity reports via goAML, with ownership of quality KPIs, coaching and process improvement. Permanent contract directly with the client; fluent German and goAML filing experience expected. May overlap with the JPMorgan Chase SAR-filing team lead role already listed.",
+      "placement": "berlin-based",
+      "tags": [
+        "compliance-leadership",
+        "qa",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-24",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nThe Teamleiter role combines three things I want in my next position: complex financial crime cases, responsibility for quality, and developing a team.\n\nI have more than eight years of experience in KYC, AML and financial operations. At Pliant I am Compliance Operations Manager, leading end-to-end KYC due diligence for corporate clients and driving AI-based automation of compliance workflows. Regulatory escalations and the four-eyes principle are part of my regular work. At Moonfare I co-led the ongoing due-diligence review project, and at PwC I built AML risk ratings and delivered internal AML/KYC training.\n\nFor your client's team, I would focus on consistent case quality, clear root-cause analysis when standards slip, and practical process improvements that protect filing deadlines.\n\nTwo points to be open about: my German is at B1 and progressing to B2, and my background is stronger in due diligence and escalation than in goAML filing. I would welcome a conversation about how much each matters day to day.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you decide whether a case meets the threshold for a suspicious activity report.",
+          "What makes a SAR narrative useful to the FIU, and how would you review one written by your team?",
+          "How would you balance productivity and quality KPIs when the case backlog grows?",
+          "Tell us about a time you gave difficult feedback on someone's case work.",
+          "How do you run a root-cause analysis after repeated quality errors?",
+          "How comfortable are you working and writing in German?"
+        ],
+        "toAsk": [
+          "How large is the team today, and how is quality currently measured?",
+          "Which parts of case handling and SAR drafting are already automated, and what is planned next?",
+          "How are tasks split between this team and the MLRO function?"
+        ]
+      }
+    },
+    {
+      "id": "revolut-fincrime-quality-analyst-investigations-remote-4505207286",
+      "title": "FinCrime Quality Analyst (Investigations)",
+      "company": "Revolut",
+      "location": "Remote (Poland; also advertised in Lithuania)",
+      "url": "https://pl.linkedin.com/jobs/view/4505207286",
+      "description": "Quality-check the financial crime investigation work of compliance colleagues, give data-driven feedback and root-cause analysis, and coach new team members. Asks for 3+ years in financial crime investigations and C1 English; advertised at PLN 9,300-14,900 per month, so a step down in seniority from a manager role.",
+      "placement": "remote-europe",
+      "tags": [
+        "qa",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-24",
+      "verified": true,
+      "coverLetterDraft": "Dear Revolut Team,\n\nReviewing case work well means more than finding errors. The reviewer has to explain why a decision fell short and help the next one improve. That is why the FinCrime Quality Analyst role interests me.\n\nI bring more than eight years in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and work in an internal AI team that automates compliance workflows. At J.P. Morgan Chase I carried out due diligence across several risk tiers for corporate, financial institution and listed clients. At PwC I prepared AML risk ratings and delivered internal AML/KYC training.\n\nI am used to the four-eyes principle, to documenting decisions so that others can follow them, and to using data to separate one-off mistakes from process problems. Advanced Excel and SQL fundamentals help me find those patterns.\n\nI would be glad to discuss how your quality findings feed into procedures, training and tooling.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you quality-check a closed investigation, and what would make you fail it?",
+          "Which typologies would you expect to see in retail account investigations?",
+          "An analyst disagrees with your quality finding. What do you do?",
+          "How would you use error data to separate a training need from a procedural gap?",
+          "Tell us about a control or process you improved after spotting a recurring problem.",
+          "How do you keep your own reviews consistent over a high volume of cases?"
+        ],
+        "toAsk": [
+          "How are quality reviewers calibrated against each other across locations?",
+          "What share of quality checks is automated today?",
+          "What does progression from this role into quality control or FinCrime management look like?"
+        ]
+      }
+    },
+    {
+      "id": "zeb-senior-consultant-compliance-warsaw-4478802405",
+      "title": "(Senior) Consultant Compliance - Poland, Central Europe and DACH (f|m|x)",
+      "company": "zeb consulting",
+      "location": "Warsaw, Poland",
+      "url": "https://pl.linkedin.com/jobs/view/4478802405",
+      "description": "Advise banks and other financial firms on compliance strategy, regulatory gap analysis, control environments and automated compliance processes, growing into leading project streams. Consulting role covering broader compliance as well as AML; German at C1/C2 is a plus rather than a requirement.",
+      "placement": "poland",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-19",
+      "verified": true,
+      "coverLetterDraft": "Dear zeb Team,\n\nYour role connects regulatory requirements with the way compliance work is actually done, including automated processes and modern technology. That is the part of compliance I enjoy most.\n\nI have more than eight years of experience in KYC, AML and financial operations at banks, fintechs and asset managers. At Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-based automation of compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and shaped automation improvements with several departments. At PwC I worked on AML risk ratings, including a six-month on-site client assignment in the Netherlands.\n\nThis gives me an operational view that clients can use: which controls hold up in practice, where manual effort builds up, and what a realistic rollout needs. I hold a Master's degree in Finance and Accounting. Polish is my native language, my English is fluent and my German is at B1, progressing to B2.\n\nI would be pleased to discuss your current projects in Poland and the DACH region.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you structure a regulatory gap analysis for a mid-sized bank?",
+          "What are the main changes the EU AML package brings for customer due diligence?",
+          "Describe a compliance process you helped automate and how you kept control quality.",
+          "How would you present an uncomfortable finding to a client's management?",
+          "How deep is your knowledge outside AML, for example MiFID II?",
+          "Tell us about working on site with a client under time pressure."
+        ],
+        "toAsk": [
+          "What share of the Warsaw team's projects is AML or financial crime compared with other compliance topics?",
+          "How much of the project work runs in German, and how much travel is involved?",
+          "Which compliance technology or automation projects are you delivering at the moment?"
+        ]
+      }
+    },
+    {
+      "id": "michaelpage-senior-compliance-aml-spezialist-interim-7164661",
+      "title": "Senior Compliance & AML Spezialist (m/w/d) – 6-month interim",
+      "company": "Confidential asset manager (via Michael Page)",
+      "location": "Germany (interim, high remote share; no city given)",
+      "url": "https://www.michaelpage.de/job-detail/senior-compliance-aml-spezialist-mwd/ref/jn-122026-7164661",
+      "description": "Six-month interim project supporting daily AML and securities (WpHG) compliance, the risk analysis and implementation of EBA and MaRisk requirements. Requires 5-7 years in compliance and very good German; check whether working from outside Germany is possible.",
+      "placement": "remote-europe",
+      "tags": [
+        "senior-specialist"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-14",
+      "verified": true,
+      "coverLetterDraft": "Dear Michael Page Team,\n\nI am writing about the interim Senior Compliance & AML Spezialist project.\n\nI have more than eight years of experience in KYC, AML and financial operations, including work for asset managers and investment firms. At Pliant I lead end-to-end KYC due diligence for corporate clients. At Moonfare, a private-equity investment platform, I co-led the ongoing due-diligence review project and guided institutional clients through KYC/AML documentation. At PwC I prepared AML risk ratings for individuals and legal entities, which is relevant to the risk analysis you describe.\n\nI can take on operational AML work quickly: customer due diligence and EDD, PEP and adverse media screening, sanctions risk assessment and escalations. I also look for ways to reduce manual effort while keeping decisions traceable.\n\nTo be clear about fit, my strength is AML rather than WpHG compliance, and my German is at B1, progressing to B2. If the project's focus is on the AML side, I would be glad to talk.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you support an AML risk analysis for an asset manager?",
+          "Which EBA guidelines have you applied in practice, and how?",
+          "What experience do you have with WpHG compliance and MaRisk?",
+          "How do you become productive in the first two weeks of an interim project?",
+          "Can you run daily compliance work and documentation in German?"
+        ],
+        "toAsk": [
+          "How is the work split between AML and WpHG compliance?",
+          "Is the project covering a vacancy, an audit finding or a regulatory deadline?",
+          "Is an extension or a permanent position possible, and are there limits on where I can work from?"
+        ]
+      }
     }
   ]
 }
