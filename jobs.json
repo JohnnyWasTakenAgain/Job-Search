@@ -12556,6 +12556,198 @@
           "What tools does the team use for testing and reporting?"
         ]
       }
+    },
+    {
+      "id": "instant-impact-quality-assurance-analyst-kyc-krakow-4505305096",
+      "title": "Quality Assurance Analyst (AML/KYC)",
+      "company": "Instant Impact (recruiting for an unnamed global financial services firm)",
+      "location": "Kraków, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4505305096",
+      "description": "Runs quality assurance reviews of complex onboarding, periodic review and trigger-event KYC files, gives structured feedback to analysts, and acts as an escalation point for the QA team. Coaching, calibration sessions and AML policy review are part of the role.",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 3,
+      "datePosted": "2026-12-29",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Quality Assurance Analyst role in Kraków. Reviewing complex KYC files, explaining findings clearly and helping analysts improve is the work I want to focus on next.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients under the four-eyes principle, and I help automate compliance workflows as part of an internal AI team. At Moonfare, I co-led the firm's ongoing due-diligence review project and guided institutional clients through KYC and AML documentation. At PwC, I built KYC profiles and AML risk ratings for individuals and legal entities, and delivered internal AML/KYC training.\n\nThat mix fits your client's work with private equity houses, investment managers and institutions: I know how these files are built, where they tend to go wrong, and how to give feedback an analyst can act on.\n\nI am fluent in English and a native Polish speaker.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through how you would review a periodic review file for a fund with a layered ownership structure.",
+          "How do you separate a critical finding from a minor documentation gap?",
+          "An analyst disagrees with your QA finding. How do you handle it?",
+          "How do you keep several reviewers consistent in calibration sessions?",
+          "Tell us about a recurring error you spotted and how you fixed its root cause.",
+          "How have you coached or trained colleagues on AML/KYC topics?"
+        ],
+        "toAsk": [
+          "How are QA samples selected, and does the approach differ for onboarding, periodic and trigger-event files?",
+          "How do QA findings feed back into policy, training and tooling?",
+          "How is the QA team split between local, regional and global projects?"
+        ]
+      }
+    },
+    {
+      "id": "pko-bp-ekspert-analiz-systemowych-aml-warszawa-4505589647",
+      "title": "Ekspertka / Ekspert ds. analiz systemowych (AML/CFT)",
+      "company": "PKO Bank Polski",
+      "location": "Warsaw, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4505589647",
+      "description": "Expert role in PKO's AML/CFT department: performs checker reviews and internal quality controls of AML analyses, handles the most complex transaction and sanctions cases, and supports the team on methodology. Requires 5+ years in AML/CFT, transaction monitoring or risk analysis.",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 3,
+      "datePosted": "2026-12-28",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Expert role in your AML/CFT department. Checking the quality of colleagues' analyses, and improving the process behind them, is the direction I am taking my career in.\n\nI have more than eight years of experience in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients, apply the four-eyes principle, and help automate compliance workflows as part of an internal AI team. At Moonfare, I co-led the firm's ongoing due-diligence review project. At PwC, I prepared AML risk ratings and delivered internal AML/KYC training.\n\nMy strongest area is CDD, EDD, sanctions and risk assessment, backed by advanced Excel and a mathematics degree. I would bring that analytical approach to transaction analyses and to the control of their quality.\n\nI am a native Polish speaker and fluent in English.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you check whether the conclusion of an AML analysis is justified by the evidence?",
+          "Describe an unusual transaction pattern and how you would investigate it.",
+          "What must a notification to the GIIF contain, and when is the threshold for one met?",
+          "How do you clear or escalate a complex sanctions hit?",
+          "How do you tell an experienced colleague that their analysis has a serious gap?",
+          "How would you judge whether a transaction monitoring scenario is effective?"
+        ],
+        "toAsk": [
+          "What share of the role is checker and quality control work, and what share is your own casework?",
+          "How are quality results used to improve monitoring scenarios and procedures?",
+          "Is the team planning automation or AI support for alert analysis?"
+        ]
+      }
+    },
+    {
+      "id": "pko-bp-starszy-specjalista-analiz-zlozonych-aml-warszawa-4505592539",
+      "title": "Starsza specjalistka / Starszy specjalista ds. analiz złożonych (AML/CFT)",
+      "company": "PKO Bank Polski",
+      "location": "Warsaw, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4505592539",
+      "description": "Runs in-depth AML/CFT analyses of transactions and clients, including correspondent banking, handles cases escalated from the first line, and prepares material for GIIF notifications. Also updates procedures and supports less experienced analysts; 3+ years of experience required.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-28",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior Specialist role in complex AML analyses. I enjoy cases where the answer is not obvious and the reasoning has to stand up to later review.\n\nAt Pliant, I lead end-to-end KYC due diligence for corporate clients, including escalations, and help automate compliance workflows. At PwC, I built KYC profiles and AML risk ratings for individuals and legal entities, and completed a six-month client assignment in the Netherlands. At State Street, I prepared investment-activity reconciliations and resolved discrepancies with brokers and investment managers, which trained me to work through large data sets carefully.\n\nMy background is strongest in CDD, EDD, sanctions and risk assessment. I have not specialised in correspondent banking, but I know the client-risk side well and would build on it quickly.\n\nI am a native Polish speaker, fluent in English, and work confidently in Excel.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "What are the main money laundering risks in correspondent banking?",
+          "How would you structure an in-depth analysis of a client escalated by the first line?",
+          "When would you recommend ending a business relationship?",
+          "How do you prepare material for a GIIF notification?",
+          "Tell us about helping a less experienced colleague with a difficult case."
+        ],
+        "toAsk": [
+          "What types of cases reach this team most often from the first line?",
+          "How is work divided between this team and the system-analysis verification team?",
+          "How much of the role is casework compared with procedures and product opinions?"
+        ]
+      }
+    },
+    {
+      "id": "pko-bp-starszy-specjalista-weryfikacji-analiz-systemowych-aml-warszawa-4505586830",
+      "title": "Starsza specjalistka / Starszy specjalista ds. weryfikacji analiz systemowych (AML/CFT)",
+      "company": "PKO Bank Polski",
+      "location": "Warsaw, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4505586830",
+      "description": "Investigates AML/CFT cases escalated from the first line, checks transactions against sanctions, and prepares analyses for GIIF notifications and enhanced client monitoring. Also improves AML processes and procedures and supports junior colleagues; 3+ years of experience required.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-28",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior Specialist role in the verification of system-generated AML analyses. The mix of case investigation, sanctions checks and process improvement matches how I already work.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and help build AI-driven automation of compliance workflows. This has shown me both what systems do well and where a human decision is still needed. At Moonfare, I co-led the ongoing due-diligence review project and helped shape automation improvements. At PwC, I prepared AML risk ratings for individuals and legal entities.\n\nI bring solid knowledge of CDD, EDD, PEP and sanctions screening, advanced Excel, and degrees in mathematics and in finance and accounting.\n\nI am a native Polish speaker and fluent in English.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you assess an alert passed on by the first line of defence?",
+          "What information would you gather before recommending enhanced monitoring?",
+          "How do you distinguish a true sanctions match from a false positive?",
+          "Describe an AML process you improved and how you measured the result.",
+          "How do you prioritise when several complex cases are due at once?"
+        ],
+        "toAsk": [
+          "What are the most common reasons for escalation from the first line?",
+          "How does the team feed its findings back into the monitoring system's rules?",
+          "What does progression to the Expert role look like?"
+        ]
+      }
+    },
+    {
+      "id": "revolut-fincrime-quality-analyst-fraud-escalations-poland-4506234181",
+      "title": "FinCrime Quality Analyst (Fraud Escalations)",
+      "company": "Revolut",
+      "location": "Poland (Kraków or remote)",
+      "url": "https://www.linkedin.com/jobs/view/4506234181",
+      "description": "Quality-checks fraud escalation cases, gives root-cause feedback to analysts and compliance teams, and coaches new team members. Asks for 3+ years in FinCrime processes or 2+ years in fraud, plus experience with regulated complaints or disputes; listed pay is PLN 7,500-12,000 per month.",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-29",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the FinCrime Quality Analyst role. Reviewing case decisions, finding the root cause of errors and turning them into useful feedback is the part of financial crime work I want to do more of.\n\nAt Pliant, I lead end-to-end KYC due diligence for corporate clients under the four-eyes principle, and drive automation of compliance workflows as part of an internal AI team. At Moonfare, I co-led the firm's ongoing due-diligence review project. At PwC, I delivered internal AML/KYC training, so coaching new colleagues would be familiar ground.\n\nMy background is in KYC, AML, sanctions and escalation management more than in fraud disputes. The review skills carry over: testing whether the evidence supports the decision, and whether the procedure itself needs to change. A mathematics degree, advanced Excel and SQL fundamentals support the data-driven side.\n\nI am fluent in English and a native Polish speaker.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you quality-check a fraud escalation case from start to finish?",
+          "What is the difference between an agent error and a procedure error, and why does it matter?",
+          "How do you find the root cause behind a rising error rate?",
+          "What do you know about the rules on fraud reimbursement and disputes?",
+          "Tell us about difficult feedback you gave and how it was received.",
+          "How would you use data to decide which cases to sample?"
+        ],
+        "toAsk": [
+          "How are quality scores calibrated across locations?",
+          "How much of the case review is already automated, and what stays with analysts?",
+          "How do findings from this team change fraud procedures or controls?"
+        ]
+      }
+    },
+    {
+      "id": "worldline-odd-risk-remediation-analyst-warsaw-4506699615",
+      "title": "ODD Risk Remediation Analyst",
+      "company": "Worldline",
+      "location": "Warsaw, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4506699615",
+      "description": "Reviews existing merchants through periodic and event-driven due diligence: KYC updates, AML risk assessment, sanctions and card-scheme checks. Includes quality checks, gap analysis and coaching of less experienced colleagues; 4+ years of similar experience required.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-28",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the ODD Risk Remediation Analyst role in Warsaw. Ongoing due diligence is where I have some of my most relevant experience: at Moonfare, I co-led the firm's ongoing due-diligence review project and helped shape automation improvements with cross-functional stakeholders.\n\nToday, as Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients in a payments business and work on AI-driven automation of compliance workflows. Earlier, at PwC, I built KYC profiles and AML risk ratings for individuals and legal entities, and delivered internal AML/KYC training.\n\nYour posting asks for people who identify shortcomings, take ownership of improvements and guide less experienced colleagues. That is how I like to work, alongside careful casework. Card-scheme rules are the area where I would have the most to learn.\n\nI am fluent in English and a native Polish speaker, with intermediate German.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How does a periodic review differ from an event-driven review?",
+          "Which merchant behaviours would make you raise a risk rating?",
+          "How do you handle a merchant who does not provide the requested KYC documents?",
+          "Describe a gap you found in a due-diligence process and what you did about it.",
+          "How do you balance review quality with a remediation backlog?"
+        ],
+        "toAsk": [
+          "How large is the current remediation backlog, and what is driving it?",
+          "Which markets would this role cover, and do any need a further language?",
+          "How do quality check results shape the team's procedures?"
+        ]
+      }
     }
   ]
 }
