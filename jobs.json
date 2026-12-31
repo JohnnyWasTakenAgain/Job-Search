@@ -12748,6 +12748,319 @@
           "How do quality check results shape the team's procedures?"
         ]
       }
+    },
+    {
+      "id": "silent-eight-ai-solutions-consultant-poland-8692210",
+      "title": "AI Solutions Consultant",
+      "company": "Silent Eight",
+      "location": "Remote (anywhere in Poland)",
+      "url": "https://silenteight.teamtailor.com/jobs/8692210-ai-solutions-consultant",
+      "description": "Senior role at a vendor that automates AML and sanctions decisions for global banks: uncover customer problems, then design and build AI solutions for them. Requires substantial hands-on experience building complex AI systems; AML/FinCrime background is a plus. B2B, PLN 25,000-35,000 net per month.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "startup"
+      ],
+      "fit": 2,
+      "datePosted": "2026-11-09",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the AI Solutions Consultant role in Poland. Your customers are financial crime teams, and I have worked in those teams for more than eight years.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows within an internal AI team. Earlier KYC and AML roles at J.P. Morgan Chase, PwC and Moonfare showed me how alerts, risk ratings and client files are handled at scale, and what a reviewer needs before trusting an automated decision.\n\nAt PwC I also completed a six-month on-site client assignment in the Netherlands and delivered AML/KYC training, so working directly with clients is familiar ground.\n\nMy strength is the problem side: finding where a compliance process really breaks and defining a solution that will stand up to audit. I would welcome a conversation about the automation work I have done and how it compares with the build depth you need.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Describe an AI system or workflow you built yourself. What did you decide, and what failed the first time?",
+          "How would you run a first discovery conversation with a bank whose sanctions alert backlog is growing?",
+          "How do you make an AI-supported AML decision explainable to an auditor or regulator?",
+          "When is an agentic workflow the wrong answer to a compliance problem?",
+          "Tell us about a client whose real problem differed from the one they first described."
+        ],
+        "toAsk": [
+          "How is the work split between discovery, prototyping and production delivery with engineering?",
+          "Which compliance decisions are customers asking you to automate next, beyond alert handling?",
+          "How do you judge whether a consultant has succeeded after the first six months?"
+        ]
+      }
+    },
+    {
+      "id": "ing-hubs-customer-journey-expert-fraud-process-katowice-47825002816",
+      "title": "Customer Journey Expert | Global Fraud Process Management",
+      "company": "ING Hubs Poland",
+      "location": "Katowice, Poland",
+      "url": "https://careers.ing.com/en/job/katowice/customer-journey-expert-global-fraud-process-management/3121/47825002816",
+      "description": "Designs and harmonises ING's global end-to-end fraud management processes across countries, owns their governance, and uses data and automation to improve them. Fraud expertise is an advantage, not a requirement. PLN 13,000-20,000.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-16",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Customer Journey Expert role in Global Fraud Process Management. You ask for strong process management first and fraud expertise second, and that matches my profile.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows. At Moonfare I co-led the ongoing due-diligence review project and helped shape automation improvements with stakeholders from several functions, without formal authority over them.\n\nI also know large-bank operations from the inside. At J.P. Morgan Chase I conducted due diligence across several risk tiers for a global portfolio, where one standard had to work for very different client types.\n\nMy background is in KYC and AML rather than fraud operations. The process questions are closely related: clear ownership, documented controls, sensible escalation and evidence that the process works. I speak native Polish and fluent English, and I would be glad to discuss how you plan to harmonise the country processes.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you map one global fraud process when countries work differently today?",
+          "Give an example of driving a change without formal authority.",
+          "Which metrics show that a fraud management process is performing well?",
+          "Describe a process you improved using automation or data.",
+          "How do you handle a local regulatory requirement that conflicts with the global standard?"
+        ],
+        "toAsk": [
+          "Which countries have adopted the global fraud processes, and where is the resistance?",
+          "Who decides when a country may deviate from the global standard?",
+          "Which process steps do you see as the first candidates for automation?"
+        ]
+      }
+    },
+    {
+      "id": "ing-hubs-fraud-product-expert-requirements-katowice-47825002944",
+      "title": "Fraud Management Product Expert - Requirements Management",
+      "company": "ING Hubs Poland",
+      "location": "Katowice, Poland",
+      "url": "https://careers.ing.com/en/job/katowice/fraud-management-product-expert-requirements-management/3121/47825002944",
+      "description": "Analyses regulatory requirements across ING countries, turns them into clear business and process requirements for fraud management, and monitors their implementation with Compliance, Legal and local fraud teams. PLN 13,000-20,000.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-16",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Fraud Management Product Expert role in requirements management. Turning regulation into steps that an operations team can follow has been part of my work for more than eight years.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and help automate compliance workflows, which means stating requirements precisely enough for a system to apply them. At Moonfare I co-led the ongoing due-diligence review project and worked with several functions on process improvements. At PwC I built AML risk ratings and trained colleagues on AML/KYC requirements.\n\nMy regulatory experience is in KYC, AML and sanctions rather than fraud. The method carries over: read the rule, find the gap in the current process, agree a practical interpretation with Compliance and Legal, and check that the change is actually adopted.\n\nI am a native Polish speaker with fluent English and would welcome the chance to discuss your current regulatory priorities.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you turn a regulatory text into a testable business requirement?",
+          "Describe a gap analysis you carried out and what changed as a result.",
+          "How would the Payment Services Regulation affect fraud management processes?",
+          "What do you do when Legal and operations interpret a requirement differently?",
+          "How do you confirm that a regulatory change has been adopted in practice?"
+        ],
+        "toAsk": [
+          "Which regulatory changes will take most of this role’s time in 2027?",
+          "How are local variations from the global requirement recorded and approved?",
+          "How does this role work with the End-to-End Process Management team day to day?"
+        ]
+      }
+    },
+    {
+      "id": "ing-hubs-fraud-product-senior-specialist-katowice-warsaw-47658755072",
+      "title": "Fraud Management Product Senior Specialist/Expert",
+      "company": "ING Hubs Poland",
+      "location": "Katowice or Warsaw, Poland",
+      "url": "https://careers.ing.com/en/job/katowice/fraud-management-product-senior-specialist-expert/3121/47658755072",
+      "description": "Shares ownership of ING's global fraud detection product: gap analyses across countries, improvement roadmaps, and translating fraud, risk and regulatory needs into backlog items. Fraud detection or data management experience expected. PLN 9,600-18,000.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-10",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Fraud Management Product Senior Specialist/Expert role. I would bring the view of someone who has worked with financial crime controls daily and has helped automate them.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows as part of an internal AI team. That work consists largely of turning an operational or regulatory need into something a product team can build. Before that I handled KYC and AML cases at J.P. Morgan Chase and PwC, and I maintained and corrected fund data at Thomson Reuters (Refinitiv).\n\nI have not owned a fraud detection product, and I would rather say so plainly. What I offer is financial crime knowledge, data discipline, SQL fundamentals and experience aligning stakeholders with different priorities.\n\nI speak native Polish and fluent English. I would be glad to discuss where the detection roadmap most needs input from risk and KYC.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you prioritise detection requirements from several countries?",
+          "What trade-offs exist between fraud losses, false positives and customer friction?",
+          "How have you turned an operational problem into a backlog item?",
+          "What do you know about RiskShield or comparable detection platforms?",
+          "Describe working with engineers on a control that had to meet a regulatory requirement."
+        ],
+        "toAsk": [
+          "How is product ownership divided within the new Global Detection Area?",
+          "Which data sources are you planning to integrate next?",
+          "How do KYC signals feed into fraud detection today?"
+        ]
+      }
+    },
+    {
+      "id": "bearingpoint-senior-consultant-compliance-management-berlin-14748790",
+      "title": "(Senior) Consultant | Compliance Management (m/w/d)",
+      "company": "BearingPoint GmbH",
+      "location": "Berlin (also Düsseldorf, Frankfurt, Hamburg, Leipzig, München, Stuttgart, Walldorf)",
+      "url": "https://www.stepstone.de/stellenangebote--Senior-Consultant-Compliance-Management-m-w-d-Frankfurt-am-Main-Berlin-Muenchen-Duesseldorf-Hamburg-Duesseldorf-Leipzig-Stuttgart-Walldorf-BearingPoint-GmbH--14748790-inline.html",
+      "description": "Advises banks on compliance operating models and financial crime risk, from impact analysis to implementation, with a digital compliance focus covering process digitalisation with cloud, AI and big data. Asks for at least 2 years of experience and very good German.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-29",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the (Senior) Consultant role in Compliance Management in Berlin. Your digital compliance focus is close to my current work.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows within an internal AI team. I therefore know both sides of a compliance transformation: what the regulation demands and what the team running the process can sustain.\n\nMy client-facing experience comes from PwC, where I built KYC profiles and AML risk ratings, delivered internal training and completed a six-month on-site assignment in the Netherlands. At J.P. Morgan Chase I worked on corporate, financial institution and publicly traded clients across risk tiers.\n\nI speak fluent English and native Polish. My German is at B1 and progressing to B2, so I would like to clarify early which projects that would suit. I would be glad to discuss how my operational background could support your banking clients.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether a bank’s compliance function is ready for a new regulation?",
+          "Where does AI add value in a compliance process, and where would you advise against it?",
+          "Describe a compliance process you redesigned and the result.",
+          "How do you handle a client team that resists a new operating model?",
+          "How comfortable are you running workshops in German?"
+        ],
+        "toAsk": [
+          "What share of the Berlin team’s projects concerns financial crime rather than wider compliance?",
+          "Which AI or automation solutions have you put into production at clients?",
+          "Are there projects run mainly in English?"
+        ]
+      }
+    },
+    {
+      "id": "dkb-fraud-credit-card-product-manager-berlin-14935518",
+      "title": "Fraud Credit Card Product Manager (m/w/d)",
+      "company": "Deutsche Kreditbank AG (DKB)",
+      "location": "Berlin, Germany",
+      "url": "https://www.stepstone.de/stellenangebote--Fraud-Credit-Card-Product-Manager-m-w-d-Berlin-Deutsche-Kreditbank-AG-DKB--14935518-inline.html",
+      "description": "Sets the vision and priorities for DKB's fraud management platform, with a focus on credit cards, real-time detection and AI-supported solutions, and gives functional leadership to the fraud product team. Requires several years steering a product backlog or interdisciplinary team. Posting is in German.",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-24",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Fraud Credit Card Product Manager role in Berlin. It combines financial crime prevention, AI-supported tooling and functional team leadership, which is the direction I am taking my career.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows as part of an internal AI team. There I weigh business value, technical feasibility and regulatory requirements against each other. At Moonfare I co-led the ongoing due-diligence review project and shaped automation improvements with several functions.\n\nMy background is in KYC and AML operations rather than formal product management or card fraud. I would bring more than eight years of financial crime experience, SQL fundamentals and a user's view of what makes detection tooling workable for the people handling cases.\n\nI speak fluent English and my German is at B1, progressing to B2. I would welcome a conversation about the platform's priorities and the profile you need.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you prioritise between a new fraud rule set and a machine learning model?",
+          "How do you balance detection rates against declined genuine card payments?",
+          "Describe leading a team functionally without line management authority.",
+          "What regulatory requirements shape a real-time fraud detection platform?",
+          "How would you bring a new fraud use case from idea to production?"
+        ],
+        "toAsk": [
+          "How much of the detection today is rule-based, and how much relies on machine learning?",
+          "Which parts of the platform are run by external partners?",
+          "How large is the fraud product team, and what does functional leadership include?"
+        ]
+      }
+    },
+    {
+      "id": "antal-it-business-analyst-kyc-krakow-2026-12",
+      "title": "IT Business Analyst with KYC",
+      "company": "Antal (for an unnamed client)",
+      "location": "Kraków, Poland (hybrid, 6 office days per month)",
+      "url": "https://justjoin.it/job-offer/antal-sp-z-o-o--it-business-analyst-with-kyc-krakow-analytics",
+      "description": "Leads delivery of global client-onboarding projects for institutional clients, covering KYC requirements, workflow optimisation, data models and system integrations. Needs hands-on KYC experience plus end-to-end requirements engineering. B2B contract.",
+      "tags": [
+        "senior-specialist"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-21",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the IT Business Analyst with KYC role in Kraków. I would bring direct experience of the onboarding workflows your client wants to improve.\n\nAt J.P. Morgan Chase I conducted due diligence for corporate, financial institution and publicly traded clients across several risk tiers. At Moonfare I guided institutional clients through KYC/AML documentation and helped shape automation improvements with stakeholders from different functions. At Pliant I now lead end-to-end KYC for corporate clients and drive AI-driven automation of compliance workflows, which involves explaining business needs clearly to technical colleagues.\n\nI have SQL fundamentals and an analytical background, with a degree in mathematics and a master's in finance and accounting. My route into analysis has been through compliance operations rather than a formal IT role, so I know from experience which requirements matter to the people using the system.\n\nI speak native Polish and fluent English, and I would be glad to discuss the project in more detail.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Walk us through onboarding an institutional client, including the KYC steps.",
+          "How do you gather requirements from stakeholders who disagree?",
+          "Describe a workflow change you specified and saw through to delivery.",
+          "What is your experience with SQL, BPMN and API-based integrations?",
+          "How would you test a change to a KYC workflow before release?"
+        ],
+        "toAsk": [
+          "Which onboarding platform is involved, and is this a replacement or an extension?",
+          "Who owns KYC policy decisions on the project?",
+          "How long is the contract planned for, and can it be extended?"
+        ]
+      }
+    },
+    {
+      "id": "s-payment-fraudmanager-payment-berlin-14765524",
+      "title": "Fraudmanager (m/w/d) Payment",
+      "company": "S-Payment GmbH (DSV-Gruppe)",
+      "location": "Berlin (also Hamburg, Stuttgart, Frankfurt)",
+      "url": "https://www.stepstone.de/stellenangebote--Fraudmanager-m-w-d-Payment-Hamburg-Stuttgart-Berlin-Frankfurt-M-S-Payment-GmbH-Ein-Unternehmen-der-DSV-Gruppe--14765524-inline.html",
+      "description": "Runs payment fraud prevention projects for the Sparkassen group and develops its fraud detection solutions, including evaluating machine learning and real-time monitoring. Asks for several years of project experience in fraud prevention. Posting is in German.",
+      "tags": [
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-18",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Fraudmanager Payment role in Berlin. The position links financial crime prevention with better detection technology, which is where I have focused my recent work.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows within an internal AI team. At Moonfare I co-led the ongoing due-diligence review project and coordinated improvements with several functions. Both roles required me to keep projects moving between operations, technology and compliance.\n\nMy experience is in KYC, AML and sanctions screening rather than payment fraud projects. I would bring a strong understanding of financial crime risk, solid data analysis skills with Excel and SQL fundamentals, and practical experience of introducing automation into a regulated process.\n\nI speak fluent English and my German is at B1, progressing to B2. I would be glad to discuss whether this combination fits your team.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which payment fraud patterns do you consider most relevant in e-commerce today?",
+          "Describe a project you managed across IT, legal and external partners.",
+          "How would you evaluate a machine learning solution for fraud detection?",
+          "How do you define requirements for a detection system used by many institutions?",
+          "How do you keep a project on track when partners have different priorities?"
+        ],
+        "toAsk": [
+          "How are fraud detection requirements collected from the individual Sparkassen?",
+          "Which machine learning or real-time monitoring projects are planned for 2027?",
+          "How much of the daily work is in German?"
+        ]
+      }
+    },
+    {
+      "id": "astek-senior-data-analyst-data-sourcing-aml-warsaw-2026-12",
+      "title": "Senior Data Analyst / Data Sourcing Specialist (AML)",
+      "company": "ASTEK Polska (financial-sector client)",
+      "location": "Warsaw, Gdańsk or Gdynia, Poland (hybrid)",
+      "url": "https://justjoin.it/job-offer/astek-polska-senior-data-analyst-data-sourcing-specialist-aml--warszawa-mazowieckie--data",
+      "description": "Identifies and assesses financial crime data sources for an AMLR implementation programme and turns regulatory needs into data specifications. Asks for at least 7 years in data analysis, sourcing or data management. B2B, PLN 1,000-1,130 net per day.",
+      "tags": [
+        "senior-specialist"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-18",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior Data Analyst / Data Sourcing Specialist (AML) role. An AMLR programme needs people who understand why a data field matters to a KYC file or a risk rating, and I have worked with those files for more than eight years.\n\nAt Pliant I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows. At Thomson Reuters (Refinitiv) I maintained internal data files, verified fund-holdings data and resolved discrepancies. At State Street I prepared reconciliations and followed breaks through to resolution with brokers and investment managers.\n\nMy data experience is on the analysis and quality side rather than data architecture, and I have SQL fundamentals. My stronger contribution would be translating AML and KYC requirements into precise data needs and judging whether a source is fit for purpose.\n\nI speak native Polish and fluent English, and I would be glad to discuss how the workstream is organised.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you identify the authoritative source for a KYC data element held in several systems?",
+          "Explain source-to-target mapping and data lineage with an example.",
+          "Which customer data requirements change under the AMLR?",
+          "How do you assess whether data quality is good enough for regulatory reporting?",
+          "Describe a complex data discrepancy you resolved."
+        ],
+        "toAsk": [
+          "Which AMLR data requirements are proving hardest to source?",
+          "How are responsibilities split between data sourcing and data governance?",
+          "At what stage is the programme, and what must be ready by July 2027?"
+        ]
+      }
+    },
+    {
+      "id": "protiviti-senior-manager-regulatory-compliance-berlin-2026",
+      "title": "Senior Manager (w/m/d) - Regulatory Compliance",
+      "company": "Protiviti",
+      "location": "Berlin (also Frankfurt, Düsseldorf, München)",
+      "url": "https://www.remotely.de/job/protiviti-senior-manager-wmd-regulatory-compliance",
+      "description": "Leads advisory work on financial crime safeguards for banks and FinTechs, including new approaches to analysing and monitoring compliance risk. Asks for (deputy) money laundering officer experience, very good German and frequent travel.",
+      "tags": [
+        "compliance-leadership",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-11-02",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior Manager Regulatory Compliance role in Berlin. Helping institutions build controls against financial crime, and using better technology to run them, is the work I want to do more of.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows within an internal AI team. At PwC I built KYC profiles and AML risk ratings, delivered AML/KYC training and completed a six-month on-site client assignment in the Netherlands. At J.P. Morgan Chase I handled due diligence for corporate and financial institution clients across several risk tiers.\n\nI have not held a formal (deputy) MLRO appointment. I would bring more than eight years of operational experience in the controls an MLRO relies on: EDD, sanctions and PEP screening, risk assessment and regulatory escalation.\n\nI speak fluent English and native Polish, and my German is at B1, progressing to B2. I would be glad to discuss which client projects this background would suit.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess whether a bank’s AML safeguards are adequate?",
+          "What experience do you have with the duties of a (deputy) money laundering officer?",
+          "How would you introduce a new transaction monitoring approach at a client?",
+          "Describe leading a team through a demanding remediation or implementation project.",
+          "How will the EU AML Regulation change what your clients need in 2027?"
+        ],
+        "toAsk": [
+          "What is the current mix of advisory, implementation and interim MLRO work?",
+          "How large is the Berlin team, and who would I lead?",
+          "Which AMLR topics are clients asking about most?"
+        ]
+      }
     }
   ]
 }
