@@ -13061,6 +13061,136 @@
           "Which AMLR topics are clients asking about most?"
         ]
       }
+    },
+    {
+      "id": "credit-agricole-menedzer-zespolu-analiz-transakcji-aml-wroclaw-1005295302",
+      "title": "Menadżerka / Menadżer Zespołu Analiz Transakcji AML",
+      "company": "Credit Agricole Bank Polska S.A.",
+      "location": "Wrocław, Poland (hybrid, 2 office days/week)",
+      "url": "https://www.pracuj.pl/praca/menadzerka-menadzer-zespolu-analiz-transakcji-aml-wroclaw,oferta,1005295302",
+      "description": "Manages the first-line AML transaction analyst team: alert quality and timeliness, escalation decisions, and process improvement and automation. Republished on 30 December after the earlier posting expired; open until 29 January 2027, and asks for prior experience managing an AML alert team.",
+      "tags": [
+        "compliance-leadership",
+        "ai-automation",
+        "lead-plus"
+      ],
+      "fit": 3,
+      "datePosted": "2026-12-30",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the role of manager of the AML Transaction Analysis team in Wrocław. It combines responsibility for analysts' work, alert quality and process automation, which is the direction my career has taken.\n\nI have more than eight years of experience in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows within an internal AI team. At Moonfare, I co-led the ongoing due-diligence review project and shaped automation improvements with stakeholders from several functions. At PwC, I prepared AML risk ratings and delivered internal AML/KYC training.\n\nMy background is strongest in due diligence, risk assessment, screening and escalation. I would bring this, together with practical automation experience, to improving how first-line alerts are prioritised, reviewed and documented.\n\nPolish is my native language and I am fluent in English. I would welcome a conversation about the team's priorities.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you organise analysts' work when alert volumes exceed capacity?",
+          "Which measures would you use to monitor the quality and timeliness of alert handling?",
+          "Describe a complex case where you had to decide whether to escalate.",
+          "Which parts of first-line alert analysis would you automate first, and what would you leave to analysts?",
+          "Tell us about a time you developed or coached a colleague whose work needed improvement.",
+          "How do you keep procedures and the team up to date when AML regulation changes?"
+        ],
+        "toAsk": [
+          "How large is the team, and what are its current alert volumes and backlog?",
+          "Which automation initiatives are already planned for transaction analysis?",
+          "How are responsibilities split between this first-line team and the second line?"
+        ]
+      }
+    },
+    {
+      "id": "havi-senior-governance-compliance-manager-krakow-1005292402",
+      "title": "Senior Governance & Compliance Manager",
+      "company": "HAVI Global Business Services",
+      "location": "Kraków, Poland (hybrid)",
+      "url": "https://www.pracuj.pl/praca/senior-governance-compliance-manager-krakow-wadowicka-3-a,oferta,1005292402",
+      "description": "Owns HAVI's global governance framework and policy lifecycle, with a remit to use AI, analytics and automation to improve governance processes. This is corporate compliance outside financial services with no AML/KYC focus; it asks for 5+ years in compliance, risk or legal and a degree in law, compliance or a related field.",
+      "tags": [
+        "ai-automation",
+        "lead-plus",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-29",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior Governance & Compliance Manager role in Kraków. Your aim of building compliance into processes by design, and using AI and automation to do it, matches the work I do today.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows as part of an internal AI team. This means translating regulatory requirements into steps that people and systems can follow. At Moonfare, I co-led the firm's ongoing due-diligence review project and worked with cross-functional stakeholders on automation improvements. At PwC, I also delivered internal compliance training.\n\nMy experience comes from financial-sector compliance rather than corporate policy governance, and my degrees are in finance, accounting and mathematics. I would bring more than eight years of work in regulated environments, a structured approach to risk and controls, and hands-on automation experience.\n\nI am a native Polish speaker and fluent in English. I would be glad to discuss how this could support your governance framework.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you assess the maturity of a global policy framework in your first months?",
+          "Give an example of turning a regulatory requirement into a practical business process.",
+          "Where can AI or automation improve governance, and which controls would you put around it?",
+          "How would you handle a local entity that asks for a waiver from a global policy?",
+          "Tell us about a time you influenced senior stakeholders without direct authority.",
+          "How does your financial-sector compliance experience transfer to a supply chain business?"
+        ],
+        "toAsk": [
+          "Which parts of the policy lifecycle are still manual, and which tools are in place today?",
+          "How are exceptions and local deviations currently approved and tracked?",
+          "Does the role have direct reports, or does it lead through cross-functional projects?"
+        ]
+      }
+    },
+    {
+      "id": "b2bnetwork-senior-data-steward-amlr-data-quality-uplift-gdansk",
+      "title": "Senior Data Governance / Data Steward Specialist for AMLR Programme Implementation – Data Quality Uplift worktrack",
+      "company": "B2Bnetwork (unnamed client)",
+      "location": "Gdańsk, Warsaw or Łódź, Poland (hybrid, 3 office days/week, B2B contract)",
+      "url": "https://nofluffjobs.com/pl/job/senior-data-governance-data-steward-specialist-for-amlr-programme-implementation-data-quality-uplift-worktrack-b2bnetwork-gdansk",
+      "description": "Sets up data governance, lineage and data quality controls for data used in an AMLR implementation programme. The core requirements are data governance and stewardship, with KYC and financial crime knowledge as a supporting skill; open until 20 January 2027.",
+      "tags": [
+        "senior-specialist"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-21",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Senior Data Governance / Data Steward role in the AMLR Data Quality Uplift worktrack. I would bring the perspective of someone who has used and checked KYC and AML data throughout my career.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows, where incomplete or inconsistent data quickly becomes visible. Earlier, as a Data Analyst at Thomson Reuters (Refinitiv), I maintained and optimised internal data files, verified fund-holdings data and resolved discrepancies. At State Street, I prepared reconciliations and resolved differences with brokers and investment managers.\n\nI have not held a dedicated data governance title, and formal lineage documentation would be an area to build on. My strengths are data verification, reconciliation, SQL fundamentals and a practical understanding of which customer data matters for due diligence and risk assessment.\n\nI am fluent in English and a native Polish speaker. I would welcome a discussion about the worktrack.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which customer data elements would you treat as critical for AMLR, and why?",
+          "How would you define data quality rules and thresholds for KYC data?",
+          "Walk us through documenting lineage from a source system to a regulatory report.",
+          "Describe a data discrepancy you investigated and how you found the root cause.",
+          "How would you agree data ownership between business and technology teams?",
+          "When would you recommend formal risk acceptance instead of remediation?"
+        ],
+        "toAsk": [
+          "How does this worktrack divide responsibilities with the data sourcing and information sharing worktracks?",
+          "Which critical data elements and source systems are in scope first?",
+          "What is the expected contract length, and who takes over the controls afterwards?"
+        ]
+      }
+    },
+    {
+      "id": "dkb-fraud-tech-analyst-data-technology-berlin-14923088",
+      "title": "Fraud Tech Analyst Data & Technology (m/w/d)",
+      "company": "Deutsche Kreditbank AG (DKB)",
+      "location": "Berlin, Germany (flexible/mobile work)",
+      "url": "https://www.stepstone.de/stellenangebote--Fraud-Tech-Analyst-Data-Technology-m-w-d-Berlin-Deutsche-Kreditbank-AG-DKB--14923088-inline.html",
+      "description": "Translates fraud processes into requirements for developers and AI teams on a cloud-based fraud management platform, and analyses data to improve rules and models. Republished on 18 December after the earlier posting was removed; asks for very good SQL and Python and C1 German.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-18",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Hiring Team,\n\nI am applying for the Fraud Tech Analyst role in Berlin. The position sits between specialist teams, developers and AI teams, which is close to how I work today.\n\nAs Compliance Operations Manager at Pliant, I lead KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows within an internal AI team. At Moonfare, I worked with cross-functional stakeholders on automation improvements while co-leading the ongoing due-diligence review project. As a Data Analyst at Thomson Reuters (Refinitiv), I verified fund-holdings data and resolved discrepancies.\n\nMy focus has been KYC, AML and sanctions rather than fraud detection. I have SQL fundamentals and advanced Excel skills, and would need to deepen my technical knowledge of Python and event streaming. In return, I offer a clear understanding of financial crime risk and experience in turning specialist processes into automation requirements.\n\nI am fluent in English, and my German is at B1, progressing to B2. I would be glad to discuss whether this profile could fit your team.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How do you turn a manual fraud or compliance process into requirements for developers?",
+          "How would you check data quality after a new service is integrated?",
+          "Which KPIs would you use to judge a fraud detection rule?",
+          "How would you use SQL or Python to look for unusual transaction patterns?",
+          "Describe a disagreement between specialists and technical teams that you helped resolve.",
+          "How do you balance fraud detection against false positives for customers?"
+        ],
+        "toAsk": [
+          "Which parts of the fraud management platform are still to be integrated?",
+          "How do the AI teams and fraud specialists decide which use cases to build first?",
+          "How much of the daily work and documentation is in German?"
+        ]
+      }
     }
   ]
 }
