@@ -13191,6 +13191,169 @@
           "How much of the daily work and documentation is in German?"
         ]
       }
+    },
+    {
+      "id": "n26-senior-product-manager-screening-alerts-platform-berlin-8500440",
+      "title": "Senior Product Manager - Screening & Alerts Platform",
+      "company": "N26",
+      "location": "Berlin, Germany",
+      "url": "https://n26.com/en-eu/careers/positions/8500440",
+      "description": "Owns N26's sanctions, PEP and adverse media screening and its financial crime alerts platform, including false-positive reduction, AI-assisted classification and automated case creation. Asks for significant senior product management experience, which is the main gap against a compliance operations background.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist"
+      ],
+      "fit": 2,
+      "datePosted": "2027-01-01",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear N26 Hiring Team,\n\nI am applying for the Senior Product Manager role on the Screening & Alerts Platform. I have spent more than eight years working with the processes this platform supports.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows as part of an internal AI team. At Moonfare, I helped shape automation improvements with cross-functional stakeholders. My KYC and AML work at J.P. Morgan and PwC covered corporate, financial institution and listed clients across several risk tiers.\n\nI have not held a product manager title, and I want to be clear about that. What I offer is a practitioner's view of PEP, sanctions and adverse media screening: what an analyst needs to close an alert, and what evidence compliance needs to rely on a control. I also bring SQL fundamentals and a mathematics degree.\n\nI would welcome a conversation about how that domain knowledge could support your roadmap.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you reduce false positives in sanctions and PEP screening without lowering risk coverage?",
+          "How would you measure the quality of a fuzzy name-matching engine, including precision and recall?",
+          "Where would you use AI to classify authority requests, and where must a human decide?",
+          "How do you turn a regulatory screening requirement into a testable, auditable control?",
+          "Tell us about a compliance workflow you helped automate and how you judged whether it worked.",
+          "How do you prioritise when Compliance, Operations and Engineering want different things?"
+        ],
+        "toAsk": [
+          "Is a screening provider migration already decided, or would this role make that choice?",
+          "How much of today's case creation still relies on manual CSV work, and what has blocked its replacement?",
+          "How open are you to a candidate whose depth is in compliance operations rather than formal product management?"
+        ]
+      }
+    },
+    {
+      "id": "pko-bp-ekspert-analiz-zlozonych-aml-4505802271",
+      "title": "Ekspertka / Ekspert ds. analiz złożonych (AML/CFT)",
+      "company": "PKO Bank Polski",
+      "location": "Warsaw, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4505802271",
+      "description": "Expert role in the AML/CFT department: runs and reviews complex transaction and sanctions analyses, including correspondent banking, supports colleagues on difficult cases and improves monitoring processes and procedures. Requires at least 5 years in AML/CFT, experience checking the quality of analyses, and English at B2.",
+      "tags": [
+        "qa",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 2,
+      "datePosted": "2026-12-28",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear PKO Bank Polski Recruitment Team,\n\nI am applying for the expert role in complex AML/CFT analysis. It combines casework, review of analyses and process improvement, which is the mix I am looking for.\n\nI have more than eight years of experience in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end due diligence for corporate clients and drive AI-driven automation of compliance workflows. At J.P. Morgan, I conducted due diligence on corporate, financial institution and publicly traded clients across several risk tiers. At PwC, I built AML risk ratings and delivered internal AML/KYC training.\n\nMy skills include enhanced due diligence, sanctions risk assessment, the four-eyes principle and regulatory escalation. My strongest experience is in KYC and risk assessment rather than correspondent banking transaction analysis, so that is where I would expect to deepen my knowledge first.\n\nI am a native Polish speaker and fluent in English. I would be glad to discuss how I could support the team.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "What red flags would you look for in correspondent banking transactions?",
+          "How do you decide whether a case justifies a notification to GIIF?",
+          "How do you check the quality of another analyst's case, and how do you give feedback?",
+          "Walk us through a possible sanctions match that was difficult to resolve.",
+          "How would you assess whether transaction monitoring scenarios are effective?",
+          "Describe a process or procedure you improved and the result."
+        ],
+        "toAsk": [
+          "How is the work split between own cases, quality review and procedure updates?",
+          "Which monitoring changes are planned in preparation for the EU AML Regulation?",
+          "What are the most common quality problems in analyses escalated from the first line?"
+        ]
+      }
+    },
+    {
+      "id": "exxeta-regulatory-compliance-consultant-to-senior-manager-berlin-156675175",
+      "title": "Regulatory & Compliance – Consultant to Senior Manager (all genders)",
+      "company": "Exxeta",
+      "location": "Berlin, Germany (also 11 other German cities; nationwide client travel)",
+      "url": "https://www.xing.com/jobs/berlin-regulatory-compliance-consultant-to-senior-manager-all-genders-156675175",
+      "description": "Advises banks and financial service providers on anti-financial crime, KYC/CDD, sanctions and the EU AML package, and helps implement digital solutions such as AI and AML tools. Open from Consultant to Senior Manager level; requires fluent German and English and willingness to travel.",
+      "tags": [
+        "ai-automation",
+        "lead-plus"
+      ],
+      "fit": 2,
+      "datePosted": "2026-09-28",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Exxeta Team,\n\nI am applying for your Regulatory & Compliance team in Berlin, at a level that reflects project responsibility in anti-financial crime.\n\nI bring more than eight years in KYC, AML and financial operations across banks, fintechs and asset managers. As Compliance Operations Manager at Pliant, I lead corporate KYC due diligence and drive AI-driven automation of compliance workflows within an internal AI team. At Moonfare, I co-led the ongoing due-diligence review project and worked with stakeholders on automation improvements.\n\nI also know client work. At PwC, I built KYC profiles and AML risk ratings, delivered training and completed a six-month on-site assignment in the Netherlands.\n\nYour posting asks for fluent German. Mine is B1, progressing to B2, so I would like to ask early whether English-language projects are possible while I continue to improve. I speak fluent English and native Polish.\n\nI would be glad to discuss where my practical experience could help your clients.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "Which parts of the EU AML package will change banks' KYC processes the most?",
+          "How would you run a gap analysis of a bank's customer due diligence process?",
+          "Describe an AI or automation project in compliance and the controls you put around it.",
+          "How would you handle a client who disagrees with your risk assessment?",
+          "Tell us about a work package you led and how you kept it on schedule.",
+          "How would you work with a client team in German?"
+        ],
+        "toAsk": [
+          "Which anti-financial crime projects are currently staffed from Berlin?",
+          "Are there projects where English is the working language?",
+          "How do you decide the entry level for someone with industry rather than mainly consulting experience?"
+        ]
+      }
+    },
+    {
+      "id": "exxeta-regulatory-compliance-director-berlin-156675362",
+      "title": "Regulatory & Compliance – Director (all genders)",
+      "company": "Exxeta",
+      "location": "Berlin, Germany (also 11 other German cities; nationwide client travel)",
+      "url": "https://www.xing.com/jobs/berlin-regulatory-compliance-director-all-genders-156675362",
+      "description": "Leads consulting mandates on AFC/AML, IT compliance and capital markets regulation, with responsibility for building teams, winning business and developing offers such as AI-supported compliance tools. A stretch role: requires fluent German and several years of relevant project experience, ideally in consulting.",
+      "tags": [
+        "compliance-leadership",
+        "ai-automation",
+        "lead-plus"
+      ],
+      "fit": 1,
+      "datePosted": "2026-08-19",
+      "placement": "berlin-based",
+      "verified": true,
+      "coverLetterDraft": "Dear Exxeta Team,\n\nI am interested in the Director role in Regulatory & Compliance because it links anti-financial crime expertise with AI-supported compliance tools and team development.\n\nI have more than eight years of experience in KYC, AML and financial operations. As Compliance Operations Manager at Pliant, I lead end-to-end corporate KYC due diligence and drive AI-driven automation of compliance workflows as part of an internal AI team. At Moonfare, I co-led the firm's ongoing due-diligence review project. At PwC, I delivered AML/KYC training and spent six months on site with a client in the Netherlands.\n\nThis would be a step up. I have not yet carried commercial responsibility for a consulting portfolio, and my German is B1, progressing to B2. If the Director scope is not the right match, I would also welcome a conversation about a manager-level position in the same team.\n\nI would bring first-hand knowledge of how compliance teams work and what makes automation usable for them.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you develop an AML advisory offer around the EU AML package?",
+          "What makes an AI-supported compliance tool acceptable to a bank's auditors and regulator?",
+          "How do you win and keep the trust of a management board on a regulatory topic?",
+          "How would you build and develop a consulting team?",
+          "Describe a complex compliance project you steered from analysis to go-live.",
+          "What experience do you have with budgets, proposals or revenue targets?"
+        ],
+        "toAsk": [
+          "What revenue and team-size targets come with the role in the first year?",
+          "Which AI-supported compliance tools has Exxeta already delivered for banks?",
+          "How is responsibility split between AFC, DORA and capital markets topics?"
+        ]
+      }
+    },
+    {
+      "id": "ubs-senior-client-lifecycle-specialist-german-krakow-4505806178",
+      "title": "Senior Client Lifecycle Specialist with German",
+      "company": "UBS",
+      "location": "Kraków or Wrocław, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4505806178",
+      "description": "Subject matter expert for complex client maintenance and offboarding across several European locations, covering documentation review, risk escalation, coaching, and process optimisation and automation. Client lifecycle work rather than core AML; requires excellent written and spoken German.",
+      "tags": [
+        "ai-automation",
+        "senior-specialist",
+        "corporate"
+      ],
+      "fit": 1,
+      "datePosted": "2026-12-28",
+      "placement": "poland",
+      "verified": true,
+      "coverLetterDraft": "Dear UBS Recruitment Team,\n\nI am applying for the Senior Client Lifecycle Specialist role. It combines complex client documentation, risk awareness and process improvement, which are central to my current work.\n\nAs Compliance Operations Manager at Pliant, I lead end-to-end KYC due diligence for corporate clients and drive AI-driven automation of compliance workflows. At Moonfare, I guided institutional clients through KYC/AML documentation and co-led the ongoing due-diligence review project. At J.P. Morgan, I handled due diligence for corporate, financial institution and publicly traded clients worldwide.\n\nI am used to resolving data and documentation discrepancies, escalating risks and sharing knowledge, including AML/KYC training I delivered at PwC.\n\nThe role asks for excellent German. My level is B1, progressing to B2, so I would like to understand how much of the daily work depends on it. I am a native Polish speaker and fluent in English.\n\nI would be pleased to discuss whether my experience fits the team's needs.\n\nKind regards,\n[Your Name]",
+      "interviewPrep": {
+        "expected": [
+          "How would you handle an offboarding request with incomplete or conflicting client documents?",
+          "What control gaps do you look for in client maintenance processes?",
+          "Describe a process you made more efficient while keeping quality high.",
+          "How do you validate the output of an AI tool before using it in client work?",
+          "Tell us about a time you coached a colleague through a complex case.",
+          "Can you explain a documentation issue to a client in German?"
+        ],
+        "toAsk": [
+          "Which client locations does the team cover, and how much of the work is in German?",
+          "Which maintenance or offboarding steps are planned for automation?",
+          "How does this team share responsibility with the KYC function?"
+        ]
+      }
     }
   ]
 }
